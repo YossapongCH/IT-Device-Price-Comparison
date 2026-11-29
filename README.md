@@ -19,6 +19,20 @@ Skill: collect-prices  (คุมขั้นตอนทั้งหมด)
         └─► Agent 3: db-loader         บันทึกรุ่นที่ผ่าน → output/products.xlsx
 ```
 
+### งานหา spec (ตาราง notebook_specs / smartphone_specs)
+
+```
+คุณพิมพ์สั่ง: "/collect-specs หมวด notebook รุ่นที่ยังไม่มี spec"
+        │
+        ▼
+Skill: collect-specs
+        │
+        ├─► spec-researcher   หาหน้า spec ผู้ผลิต + ร้านค้า → output/specs/*.json (ทุกค่ามีแหล่งอ้างอิง)
+        ├─► spec-validator    ตรวจครบ/รูปแบบ/ถูกรุ่นย่อย/ตรงแหล่ง → output/reports/*_report.json
+        │        └─ ไม่ผ่าน → ตีกลับให้ spec-researcher (เกิน 5 รอบถามผู้ใช้)
+        └─► db-loader         scripts/save_specs.py → ชีต notebook_specs / smartphone_specs
+```
+
 ## ไฟล์แต่ละตัวคืออะไร
 
 | ไฟล์ | คืออะไร | แก้เมื่อไร |
@@ -28,6 +42,11 @@ Skill: collect-prices  (คุมขั้นตอนทั้งหมด)
 | `.claude/agents/price-collector.md` | **Agent 1** บทบาท + วิธีเก็บข้อมูล | ปรับวิธีหาข้อมูล |
 | `.claude/agents/data-validator.md` | **Agent 2** เกณฑ์ตรวจ | ปรับเกณฑ์ เช่น ช่วงราคา |
 | `.claude/agents/db-loader.md` | **Agent 3** สั่งรันสคริปต์บันทึก | เปลี่ยนที่เก็บข้อมูล |
+| `.claude/skills/collect-specs/SKILL.md` | **คู่มือขั้นตอนงานหา spec** | อยากเปลี่ยนขั้นตอนหา spec |
+| `.claude/skills/collect-specs/spec_schema.md` | **แบบฟอร์มตาราง spec** notebook_specs / smartphone_specs | อยากเพิ่ม/ลดช่อง spec |
+| `.claude/agents/spec-researcher.md` | Agent หา spec จากเว็บผู้ผลิตและร้านค้า | ปรับวิธีหา spec |
+| `.claude/agents/spec-validator.md` | Agent ตรวจ spec | ปรับเกณฑ์ตรวจ spec |
+| `scripts/save_specs.py` | สคริปต์บันทึก spec ลง Excel | เพิ่มช่องใน spec_schema แล้วต้องเพิ่มคอลัมน์ตรงนี้ด้วย |
 | `scripts/save_to_excel.py` | สคริปต์บันทึกลง Excel (ส่วนเดียวที่เป็นโค้ด) | เพิ่มช่องใน schema แล้วต้องเพิ่มคอลัมน์ตรงนี้ด้วย |
 | `output/products.xlsx` | **ผลลัพธ์** ชีต notebook / smartphone / price_history | ไม่ต้องแก้ เปิดดูได้เลย |
 

@@ -1,6 +1,6 @@
 ---
 name: db-loader
-description: Agent 3 - นำข้อมูลสินค้าที่ผ่านการตรวจจาก data-validator บันทึกลงฐานข้อมูล (ตอนนี้คือไฟล์ output/products.xlsx) ใช้หลัง data-validator ตรวจเสร็จ
+description: Agent 3 - นำข้อมูลสินค้าที่ผ่านการตรวจจาก data-validator หรือ spec ที่ผ่าน spec-validator บันทึกลงฐานข้อมูล (ตอนนี้คือไฟล์ output/products.xlsx) ใช้หลังการตรวจเสร็จ
 tools: Read, Glob, PowerShell
 model: haiku
 ---
@@ -18,6 +18,15 @@ model: haiku
 3. สคริปต์จะบันทึกเฉพาะรุ่นที่อยู่ในรายการ `passed` ลงไฟล์ `output/products.xlsx`
    - ชีต `notebook` / `smartphone`: ข้อมูลล่าสุดของแต่ละรุ่น (รุ่นเดิมจะถูกอัปเดต ไม่ซ้ำ)
    - ชีต `price_history`: ราคาทุกครั้งที่เก็บ ไว้ดูราคาย้อนหลัง
+
+## ถ้าเป็นงาน spec (จาก skill `collect-specs`)
+ไฟล์ข้อมูลจะอยู่ที่ `output/specs/...json` ให้รันสคริปต์นี้แทน:
+
+   ```
+   python scripts/save_specs.py <ไฟล์ข้อมูล> <ไฟล์รายงาน>
+   ```
+
+สคริปต์จะบันทึกเฉพาะ SKU ที่อยู่ใน `passed` ลงชีต `notebook_specs` / `smartphone_specs` (1 แถวต่อ 1 SKU)
 
 ## กฎ
 - ใช้สคริปต์เท่านั้น ห้ามแก้ไฟล์ Excel หรือไฟล์ข้อมูลเอง
