@@ -1,0 +1,12 @@
+# ไฟล์ล็อกตอนเปิด Excel ค้าง
+~$*.xlsx
+
+# การตั้งค่า Claude Code ส่วนตัวของแต่ละเครื่อง
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+
+# ไฟล์ export ภายในบริษัท (ห้ามขึ้น repo)
+export_*.xlsx
