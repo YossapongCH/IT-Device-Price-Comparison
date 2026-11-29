@@ -10,17 +10,17 @@ skill นี้คุมงานทั้งกระบวนการ โด�
 
 ## ก่อนเริ่ม: ต้องได้ 2 อย่าง
 1. **หมวด**: `notebook` หรือ `smartphone`
-2. **รุ่นที่จะหา** แบบใดแบบหนึ่ง
-   - ผู้ใช้ระบุชื่อรุ่น / SKU / รหัสรุ่นมาเอง
-   - หรือ "รุ่นที่ยังไม่มี spec": อ่านไฟล์ `output/raw/*_<หมวด>_*.json` ทั้งหมด รวม `sku`, `brand`, `model`
-     และ `url` (เป็น `known_urls`) ของแต่ละ SKU แล้วตัดรุ่นที่มีอยู่ในชีต spec แล้วออก
-     (เช็กด้วย `python scripts/save_specs.py --list <หมวด>`)
+2. **รุ่นที่จะหา** ต้องมาจากรายการสินค้าหลัก `input/product_list.csv` เสมอ (SKU = `ProductCode`)
+   - ดึงรุ่นที่ยังไม่มี spec: `python scripts/product_list.py pending <หมวด> --limit <จำนวน> [--brand <แบรนด์>]`
+   - ผู้ใช้ระบุ SKU มาเอง: เช็กด้วย `python scripts/product_list.py lookup <SKU>` ถ้าได้ `not_in_master` ให้แจ้งผู้ใช้ ห้ามหาเอง
+   - ผู้ใช้ระบุแค่ชื่อรุ่น: หาใน `pending` ว่าตรงกับ SKU ไหน ถ้าไม่ชัดให้ถามผู้ใช้
    - ถ้าไม่บอกจำนวน ให้ทำไม่เกิน 5 รุ่นต่อครั้ง
+   - ถ้าไม่มีไฟล์ `input/product_list.csv` ให้หยุดและขอไฟล์จากผู้ใช้
 
 ## ขั้นตอน
 
 ### 1. ค้นหา → agent `spec-researcher`
-ส่ง หมวด, รายการรุ่น (`sku`, `brand`, `model`, `known_urls`) และชื่อไฟล์ผลลัพธ์
+ส่ง หมวด, รายการรุ่นจาก `product_list.py` (`sku`, `brand`, `model`, `product_name`, และ `url` เป็น `known_urls`) และชื่อไฟล์ผลลัพธ์
 `output/specs/<หมวด>_specs_<YYYY-MM-DD>.json` (ถ้ามีไฟล์ชื่อนี้แล้ว ต่อท้าย `_b`, `_c` ห้ามเขียนทับ)
 
 ### 2. ตรวจสอบ → agent `spec-validator` (วนตีกลับจนกว่าจะถูก)

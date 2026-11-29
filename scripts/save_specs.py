@@ -6,8 +6,10 @@
 
 ตัวเลือก:
     --excel <path>   ใช้ไฟล์ Excel อื่นแทน output/products.xlsx (ไว้ทดสอบ)
+    --master <path>  ใช้รายการสินค้าหลักอื่นแทน input/product_list.csv
 
 - บันทึกเฉพาะ SKU ที่อยู่ใน "passed" ของไฟล์รายงาน
+- SKU ต้องมีอยู่ใน input/product_list.csv (รายการสินค้าหลัก) และหมวดต้องตรงกัน ไม่งั้นจะข้าม
 - 1 แถวต่อ 1 sku (ถ้ามีอยู่แล้วจะอัปเดตแถวเดิม) ชีตอื่นในไฟล์ไม่ถูกแตะ
 """
 
@@ -18,6 +20,8 @@ from pathlib import Path
 
 from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Font, PatternFill
+
+from product_list import DEFAULT_MASTER, load_master
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_EXCEL = PROJECT_DIR / "output" / "products.xlsx"
@@ -112,19 +116,21 @@ def existing_skus(path: Path, category: str) -> list[str]:
 
 
 def parse_args(argv: list[str]):
-    excel = DEFAULT_EXCEL
+    excel, master = DEFAULT_EXCEL, DEFAULT_MASTER
     args = []
     it = iter(argv)
     for a in it:
         if a == "--excel":
             excel = Path(next(it, ""))
+        elif a == "--master":
+            master = Path(next(it, ""))
         else:
             args.append(a)
-    return excel, args
+    return excel, master, args
 
 
 def main() -> int:
-    excel, args = parse_args(sys.argv[1:])
+    excel, master_path, args = parse_args(sys.argv[1:])
 
     if len(args) == 2 and args[0] == "--list":
         if args[1] not in COLUMNS:
@@ -150,6 +156,7 @@ def main() -> int:
         return 1
 
     passed = {str(s) for s in report.get("passed", [])}
+    master = load_master(master_path)
     wb = open_workbook(excel)
     ws = get_sheet(wb, sheet_name(category), COLUMNS[category])
     header = [c.value for c in ws[1]]
@@ -163,12 +170,19 @@ def main() -> int:
     saved_at = datetime.now().astimezone().isoformat(timespec="seconds")
     data_file = Path(data_path).as_posix()
     added = updated = skipped = 0
+    rejected = []
     for item in data.get("items", []):
         sku = item.get("sku")
         if sku is None or str(sku) not in passed:
             skipped += 1
             continue
-        record = {**item, "collected_at": data.get("collected_at"),
+        sku = str(sku).strip()
+        m = master.get(sku)
+        if m is None or m["category"] != category:
+            why = "ไม่มีในรายการสินค้าหลัก" if m is None else f"หมวดในรายการหลักคือ {m['category']}"
+            rejected.append(f"{sku} ({why})")
+            continue
+        record = {**item, "sku": sku, "collected_at": data.get("collected_at"),
                   "saved_at": saved_at, "data_file": data_file}
         values = [to_cell(record.get(col)) for col in header]
         if str(sku) in row_by_sku:
@@ -191,6 +205,8 @@ def main() -> int:
 
     print(f"{sheet_name(category)}: บันทึกใหม่ {added} รุ่น | อัปเดต {updated} รุ่น | "
           f"ข้าม (ไม่ผ่านการตรวจ) {skipped} รุ่น")
+    if rejected:
+        print(f"ไม่บันทึก {len(rejected)} รุ่น เพราะ SKU ไม่ตรงรายการสินค้าหลัก: " + ", ".join(rejected))
     print(f"ไฟล์: {excel}")
     return 0
 
