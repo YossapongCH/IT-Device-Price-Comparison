@@ -1,0 +1,12 @@
+{
+  "shop": "studio7",
+  "category": "notebook",
+  "collected_at": "2026-11-29T11:23:12+07:00",
+  "source_url": "https://www.studio7thailand.com/",
+  "items": [],
+  "not_found": [
+    { "sku": "199276055408", "model": "Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA Luna Gray", "reason": "ค้นในเว็บร้านแล้วไม่เจอ: Studio 7 ขายเฉพาะ Mac (Apple Premium Partner) ไม่มีหมวด notebook Windows / ไม่มีแบรนด์ Lenovo; WebSearch site:studio7thailand.com ไม่พบ" },
+    { "sku": "821844103494", "model": "HP HyperX OMEN 15-ga0093TX Black", "reason": "ค้นในเว็บร้านแล้วไม่เจอ: Studio 7 ไม่มีแบรนด์ HP ในเมนู/หน้าแรก; WebSearch site:studio7thailand.com ไม่พบ" },
+    { "sku": "4711636670982", "model": "Asus TUF Gaming 16 FX610JM-TU036W Off Black", "reason": "ค้นในเว็บร้านแล้วไม่เจอ: Studio 7 ไม่มีแบรนด์ Asus ในเมนู/หน้าแรก; WebSearch site:studio7thailand.com ไม่พบ" }
+  ]
+}

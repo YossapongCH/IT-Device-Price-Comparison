@@ -1,0 +1,12 @@
+{
+  "data_file": "output/raw/tgfone_smartphone_2026-11-29.json",
+  "checked_at": "2026-11-29T11:27:00+07:00",
+  "passed": [],
+  "failed": [],
+  "warnings": [
+    "items ว่าง: not_found 2 รายการ (OPPO Find X10 12+512GB Glow Coral SKU 6942675421114, OPPO Reno16 12+512GB Twilight Violet SKU 6942675411931)",
+    "ร้านมีรุ่นใกล้เคียงที่ไม่ได้บันทึกเป็น item: Find X10 12/256GB Glow Coral 43,999 (/product/detail/5914), Find X10 12/512GB Mist Grey 49,999 (/product/detail/5917), Reno 16 12/256GB Twilight Violet 23,999 หมดสต็อก (/product/detail/5626) ควรพิจารณาให้ schema รองรับ 'variant ใกล้เคียง' เพื่อใช้เทียบราคา",
+    "ข้อสังเกต cross-shop: TG Fone ระบุว่าสี Glow Coral มีเฉพาะ 256GB ขัดกับ Banana/Advice ที่ลง 12+512GB Glow Coral; ราคา 12/512 Mist Grey (49,999) เท่ากับที่ Banana/Advice ลง",
+    "collected_at 2026-11-29T11:23:26+07:00 สมเหตุสมผล"
+  ]
+}

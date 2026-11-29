@@ -1,0 +1,11 @@
+{
+  "data_file": "output/raw/speedcom_smartphone_2026-11-29.json",
+  "checked_at": "2026-11-29T11:27:00+07:00",
+  "passed": [],
+  "failed": [],
+  "warnings": [
+    "items ว่าง: not_found 2 รายการ (OPPO Find X10 12+512GB Glow Coral SKU 6942675421114, OPPO Reno16 12+512GB Twilight Violet SKU 6942675411931)",
+    "collected_at = 2026-11-29T12:00:00+07:00 อยู่ในอนาคต (เวลาตรวจจริงประมาณ 11:27) และเป็นเลขกลมพอดี น่าจะไม่ใช่เวลาเก็บจริง",
+    "reason ของ not_found มีรายละเอียดดี (ระบุคำค้นและผล 404) ร้านมีแค่ Reno16 F (8+256GB) ซึ่งเป็นคนละรุ่น"
+  ]
+}

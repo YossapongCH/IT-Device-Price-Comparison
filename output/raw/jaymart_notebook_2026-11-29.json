@@ -1,0 +1,24 @@
+{
+  "shop": "jaymart",
+  "category": "notebook",
+  "collected_at": "2026-11-29T11:22:58+07:00",
+  "source_url": "https://jaymartstore.com/search",
+  "items": [],
+  "not_found": [
+    {
+      "sku": "199276055408",
+      "model": "Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA Luna Gray",
+      "reason": "WebSearch site:jaymartstore.com returned no Jaymart listing; the shop search page is JavaScript-rendered and WebFetch gets only the page title, with no products"
+    },
+    {
+      "sku": "821844103494",
+      "model": "HP HyperX OMEN 15-ga0093TX Black",
+      "reason": "WebSearch site:jaymartstore.com returned no Jaymart listing; the shop search page is JavaScript-rendered and WebFetch gets only the page title, with no products"
+    },
+    {
+      "sku": "4711636670982",
+      "model": "Asus TUF Gaming 16 FX610JM-TU036W Off Black",
+      "reason": "WebSearch site:jaymartstore.com returned no Jaymart listing; the shop search page is JavaScript-rendered and WebFetch gets only the page title, with no products"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "shop": "advice",
+  "category": "smartphone",
+  "collected_at": "2026-11-29T11:23:18+07:00",
+  "source_url": "https://www.advice.co.th/product/smartphone/smartphone-oppo",
+  "items": [
+    {
+      "url": "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-x10-12plus512gb-glow-coral",
+      "sku": "6942675421114",
+      "brand": "OPPO",
+      "model": "OPPO Find X10 (12+512GB) Glow Coral",
+      "price_regular": null,
+      "price_sale": 49999,
+      "in_stock": false,
+      "warranty": "1 ปี",
+      "chipset": "MediaTek Dimensity 9600M",
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "display_size_inch": 6.59,
+      "color": "Glow Coral",
+      "display_type": "Flexible AMOLED",
+      "refresh_rate_hz": 144,
+      "main_camera_mp": 200,
+      "front_camera_mp": 50,
+      "battery_mah": 8000,
+      "charging_w": null,
+      "network_5g": null,
+      "os": "ColorOS 17 (Android 17)"
+    }
+  ],
+  "not_found": [
+    {
+      "sku": "6942675411931",
+      "model": "OPPO Reno16 (12+512GB) Twilight Violet 5G",
+      "reason": "ค้นในเว็บร้านแล้วไม่เจอ: หน้าหมวด OPPO ของ Advice ไม่มี Reno16 เลย, WebSearch ไม่พบหน้าสินค้า, หน้าค้นหาของร้านโหลดด้วย JavaScript (ไม่มีข้อมูล), URL ตามรูปแบบร้านเปิดได้แต่ไม่ใช่หน้าสินค้า; เจอเพียงบทความข่าว advice.co.th/article/news-review/6033 ที่กล่าวถึงรุ่น 8+256 และ 12+256 (ไม่มีรุ่น 512GB)"
+    }
+  ]
+}

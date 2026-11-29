@@ -1,0 +1,13 @@
+{
+  "data_file": "output/raw/jaymart_smartphone_2026-11-29.json",
+  "checked_at": "2026-11-29T11:27:00+07:00",
+  "passed": [],
+  "failed": [],
+  "warnings": [
+    "items ว่าง: not_found 2 รายการ (OPPO Find X10 12+512GB Glow Coral SKU 6942675421114, OPPO Reno16 12+512GB Twilight Violet SKU 6942675411931)",
+    "Reno16: ร้านมีหน้า 'OPPO Reno 16 5G 12/512GB' จริง (https://jaymartstore.com/products/3Gq97nAMbsAWClySuUdz8Ky9eGD) แต่อ่านราคา/สีไม่ได้เพราะ render ด้วย JavaScript จึงเป็นปัญหาการเข้าถึง ไม่ใช่ร้านไม่มี ควรเก็บซ้ำด้วยเบราว์เซอร์",
+    "source_url เป็นหน้าสินค้า Reno16 ไม่ใช่หน้ารายการ/ค้นหา",
+    "reason เป็นภาษาอังกฤษ ขณะที่ร้านอื่นเป็นภาษาไทย",
+    "collected_at 2026-11-29T11:22:58+07:00 สมเหตุสมผล"
+  ]
+}

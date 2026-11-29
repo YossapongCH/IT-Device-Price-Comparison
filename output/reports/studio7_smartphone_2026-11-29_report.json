@@ -1,0 +1,11 @@
+{
+  "data_file": "output/raw/studio7_smartphone_2026-11-29.json",
+  "checked_at": "2026-11-29T11:27:00+07:00",
+  "passed": [],
+  "failed": [],
+  "warnings": [
+    "items ว่าง: not_found 2 รายการ (OPPO Find X10 SKU 6942675421114, OPPO Reno16 SKU 6942675411931)",
+    "Studio 7 ขายเฉพาะ iPhone (หน้า /collection/oppo แสดง 'ไม่พบผลิตภัณฑ์') ควรตัดร้านนี้ออกจากการเก็บ smartphone Android",
+    "collected_at 2026-11-29T11:23:12+07:00 สมเหตุสมผล"
+  ]
+}

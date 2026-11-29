@@ -1,0 +1,11 @@
+{
+  "shop": "studio7",
+  "category": "smartphone",
+  "collected_at": "2026-11-29T11:23:12+07:00",
+  "source_url": "https://www.studio7thailand.com/collection/oppo",
+  "items": [],
+  "not_found": [
+    { "sku": "6942675421114", "model": "OPPO Find X10 (12+512GB) Glow Coral 5G", "reason": "ค้นในเว็บร้านแล้วไม่เจอ: หน้า /collection/oppo แสดง 'ไม่พบผลิตภัณฑ์', เมนูมีแค่ iPhone ไม่มีหมวด Android; WebSearch site:studio7thailand.com ไม่พบ (ไม่เห็น variant อื่นของรุ่นนี้)" },
+    { "sku": "6942675411931", "model": "OPPO Reno16 (12+512GB) Twilight Violet 5G", "reason": "ค้นในเว็บร้านแล้วไม่เจอ: หน้า /collection/oppo แสดง 'ไม่พบผลิตภัณฑ์', เมนูมีแค่ iPhone ไม่มีหมวด Android; WebSearch site:studio7thailand.com ไม่พบ (ไม่เห็น variant อื่นของรุ่นนี้)" }
+  ]
+}

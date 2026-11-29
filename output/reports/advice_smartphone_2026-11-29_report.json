@@ -1,0 +1,16 @@
+{
+  "data_file": "output/raw/advice_smartphone_2026-11-29.json",
+  "checked_at": "2026-11-29T11:27:00+07:00",
+  "passed": [
+    "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-x10-12plus512gb-glow-coral"
+  ],
+  "failed": [],
+  "warnings": [
+    "not_found 1 รายการ: OPPO Reno16 (12+512GB) Twilight Violet 5G (SKU 6942675411931)",
+    "Find X10: charging_w และ network_5g เป็น null (Banana ระบุ 80W และ 5G = true; ชื่อรุ่นที่ Banana มี '5G'); price_regular = null",
+    "Find X10 Glow Coral 12+512GB: TG Fone รายงานว่าสี Glow Coral มีเฉพาะ 12/256GB ควรยืนยันว่ารุ่นนี้มีจริง (ข้อมูลตรงกับ Banana ทั้ง SKU และราคา 49,999, หมดสต็อกทั้งสองร้าน)",
+    "Cross-shop SKU 6942675421114: chipset, ram_gb, storage_gb, display_size_inch ตรงกับ Banana ไม่พบความขัดแย้ง; os เขียนต่างแบบ ('ColorOS 17 (Android 17)' vs 'ColorOS 17')",
+    "source_url เป็นหน้าหมวด OPPO สมเหตุสมผล",
+    "collected_at 2026-11-29T11:23:18+07:00 สมเหตุสมผล"
+  ]
+}

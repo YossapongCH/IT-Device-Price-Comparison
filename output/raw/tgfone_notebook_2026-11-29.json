@@ -1,0 +1,12 @@
+{
+  "shop": "tgfone",
+  "category": "notebook",
+  "collected_at": "2026-11-29T11:23:26+07:00",
+  "source_url": "https://www.tgfone.com/product/search/?cate=&str_search=Lenovo&page=0&sort=0&limit=60",
+  "items": [],
+  "not_found": [
+    { "sku": "199276055408", "model": "Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA Luna Gray", "reason": "ค้นในเว็บร้าน (str_search=Lenovo) ได้ 0 รายการ; ร้านไม่มีหมวด notebook ทั่วไป (มีแค่ Mac)" },
+    { "sku": "821844103494", "model": "HP HyperX OMEN 15-ga0093TX Black", "reason": "ค้นในเว็บร้าน (str_search=OMEN) ได้ 0 รายการ; ร้านไม่มีหมวด notebook ทั่วไป" },
+    { "sku": "4711636670982", "model": "Asus TUF Gaming 16 FX610JM-TU036W Off Black", "reason": "ค้นในเว็บร้าน (str_search=TUF) ได้ 0 รายการ; ร้านไม่มีหมวด notebook ทั่วไป" }
+  ]
+}

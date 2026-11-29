@@ -1,0 +1,19 @@
+{
+  "shop": "speedcom",
+  "category": "smartphone",
+  "collected_at": "2026-11-29T12:00:00+07:00",
+  "source_url": "https://speedcom.co.th/search?q=oppo",
+  "items": [],
+  "not_found": [
+    {
+      "sku": "6942675421114",
+      "model": "OPPO Find X10 (12+512GB) Glow Coral 5G",
+      "reason": "ค้นในเว็บร้านแล้วไม่เจอ (search 'find x10' = 0 results, /products/6942675421114 = 404)"
+    },
+    {
+      "sku": "6942675411931",
+      "model": "OPPO Reno16 (12+512GB) Twilight Violet 5G",
+      "reason": "ค้นในเว็บร้านแล้วไม่เจอ (/products/6942675411931 = 404); search 'reno16' เจอเฉพาะรุ่นอื่น OPPO Reno16 F (8+256GB) สีม่วง https://speedcom.co.th/products/6942675410200"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "shop": "jaymart",
+  "category": "smartphone",
+  "collected_at": "2026-11-29T11:22:58+07:00",
+  "source_url": "https://jaymartstore.com/products/3Gq97nAMbsAWClySuUdz8Ky9eGD",
+  "items": [],
+  "not_found": [
+    {
+      "sku": "6942675421114",
+      "model": "OPPO Find X10 (12+512GB) Glow Coral 5G",
+      "reason": "WebSearch site:jaymartstore.com returned no Jaymart listing; the shop search page is JavaScript-rendered and WebFetch gets only the page title, with no products"
+    },
+    {
+      "sku": "6942675411931",
+      "model": "OPPO Reno16 (12+512GB) Twilight Violet 5G",
+      "reason": "The known page https://jaymartstore.com/products/3Gq97nAMbsAWClySuUdz8Ky9eGD opens, but it is JavaScript-rendered: WebFetch gets only the title 'OPPO Reno 16 5G 12/512GB | Jaymart', with no price, color or specs and no embedded JSON. The color variant (Twilight Violet) could not be confirmed, and no price could be read."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "shop": "speedcom",
+  "category": "notebook",
+  "collected_at": "2026-11-29T12:00:00+07:00",
+  "source_url": "https://speedcom.co.th/search",
+  "items": [
+    {
+      "url": "https://speedcom.co.th/products/hp-hypex-omen-15-ga0093tx",
+      "sku": "821844103494",
+      "brand": "HP",
+      "model": "HP HyperX OMEN 15-ga0093TX Core i9 Gen14 Shadow Black",
+      "price_regular": 74990,
+      "price_sale": 63490,
+      "in_stock": null,
+      "warranty": "2 ปี Onsite + Perfect Warranty 1 ปี",
+      "cpu": "Intel Core i9-14900HX",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "display_size_inch": 15.3,
+      "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU 8GB GDDR7",
+      "storage_type": "SSD PCIe Gen4 NVMe M.2",
+      "display_resolution": "2880x1800",
+      "refresh_rate_hz": 120,
+      "weight_kg": 2.21,
+      "battery_wh": 70,
+      "os": "Windows 11 Home Single Language"
+    }
+  ],
+  "not_found": [
+    {
+      "sku": "199276055408",
+      "model": "Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA Luna Gray",
+      "reason": "ค้นในเว็บร้านแล้วไม่เจอ (search 83V7007HTA = 0 results); เจอเฉพาะรุ่นอื่น 16IMH10-83V70012TA (Ultra 9) https://speedcom.co.th/products/lenovo-ideapad-slim-5-16imh10-83v70012ta"
+    },
+    {
+      "sku": "4711636670982",
+      "model": "Asus TUF Gaming 16 FX610JM-TU036W Off Black",
+      "reason": "ค้นในเว็บร้านแล้วไม่เจอ (search FX610JM-TU036W / FX610 = 0 results); มีแค่ TUF F16 FX608 series"
+    }
+  ]
+}

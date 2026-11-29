@@ -1,0 +1,11 @@
+{
+  "shop": "tgfone",
+  "category": "smartphone",
+  "collected_at": "2026-11-29T11:23:26+07:00",
+  "source_url": "https://www.tgfone.com/product/search/?cate=&str_search=Find%20X10&page=0&sort=0&limit=60",
+  "items": [],
+  "not_found": [
+    { "sku": "6942675421114", "model": "OPPO Find X10 (12+512GB) Glow Coral 5G", "reason": "ร้านมีแค่ Find X10 12/256GB Glow Coral (฿43,999, /product/detail/5914, รหัส 6942675420964) และ 12/512GB สี Mist Grey (฿49,999, /product/detail/5917); หน้า spec ระบุสี Glow Coral มีเฉพาะรุ่น 256GB ไม่มีตัวเลือก 12/512GB Glow Coral" },
+    { "sku": "6942675411931", "model": "OPPO Reno16 (12+512GB) Twilight Violet 5G", "reason": "ค้นในเว็บร้าน (Reno16 = 0 รายการ, Reno = 26 รายการ) มี Reno 16 5G แค่ 8/256GB และ 12/256GB (รวม 12/256GB Twilight Violet ฿23,999 หมดสต็อก, /product/detail/5626) ไม่มี 12/512GB" }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "data_file": "output/raw/bananait_smartphone_2026-11-29.json",
+  "checked_at": "2026-11-29T11:27:00+07:00",
+  "passed": [
+    "https://www.bnn.in.th/th/p/oppo-smartphone-find-x10-12512-glow-coral-5g-f-6942675421114_z7gy78",
+    "https://www.bnn.in.th/th/p/oppo-smartphone-reno16-12512-twilight-violet-5g-f-6942675411931_dynpww"
+  ],
+  "failed": [],
+  "warnings": [
+    "OPPO Find X10 Glow Coral 12+512GB: TG Fone รายงานว่าสี Glow Coral มีเฉพาะรุ่น 12/256GB (12/512GB มีแค่ Mist Grey) แต่ Banana และ Advice ต่างลงรุ่น 12+512 Glow Coral SKU 6942675421114 ราคา 49,999 และหมดสต็อกทั้งคู่ ควรยืนยันว่ารุ่น/สีนี้มีขายจริง (ยังไม่ได้เปิดหน้าตรวจ เพราะครบโควตา 3 หน้าแล้ว)",
+    "Find X10: price_regular = null และ in_stock = false (ไม่บังคับ ไม่ทำให้ไม่ผ่าน)",
+    "Cross-shop SKU 6942675421114: spec หลัก (chipset, ram_gb, storage_gb, display_size_inch) ตรงกับ Advice ทุกช่อง; ช่องไม่บังคับ charging_w (80) และ network_5g (true) ที่นี่มีค่า แต่ Advice เป็น null ไม่ขัดกัน",
+    "OPPO Reno16 12+512GB: price_sale 22,999 ถูกกว่า Reno 16 12/256GB Twilight Violet ที่ TG Fone (23,999) ทั้งที่ความจุมากกว่า อาจเป็นโปรโมชันของร้าน ควรตรวจซ้ำ (ไม่มีร้านอื่นเก็บรุ่นนี้ได้มาเทียบ; Jaymart มีหน้ารุ่น 12/512GB แต่อ่านราคาไม่ได้)",
+    "Reno16: in_stock = null",
+    "รูปแบบ os ไม่สม่ำเสมอ: Find X10 = 'ColorOS 17' แต่ Reno16 = 'Android 16' (ควรกำหนดรูปแบบเดียวกัน)",
+    "source_url เป็นหน้าสินค้าตัวแรก ไม่ใช่หน้ารายการสินค้าตาม schema",
+    "collected_at 2026-11-29T11:22:44+07:00 สมเหตุสมผล"
+  ]
+}

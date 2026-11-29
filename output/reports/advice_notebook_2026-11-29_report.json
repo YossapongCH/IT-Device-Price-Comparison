@@ -1,0 +1,24 @@
+{
+  "data_file": "output/raw/advice_notebook_2026-11-29.json",
+  "checked_at": "2026-11-29T11:27:00+07:00",
+  "passed": [
+    "https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-5-16imh10-83v7007hta-luna-grey-",
+    "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-hp/notebook-hp-hyperx-omen-15-ga0093tx-shadow-black-",
+    "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-f16-fx610jm-tu036w-off-black-"
+  ],
+  "failed": [],
+  "warnings": [
+    "display_resolution เป็นชื่อเรียก ไม่ใช่ 'WIDTHxHEIGHT': Lenovo = 'WUXGA', Asus TUF = 'WUXGA', HP OMEN = '3K' (ควรเป็น 1920x1200, 1920x1200, 2880x1800 ตามที่ Banana/Speedcom ระบุ); หน้า Advice ระบุแค่ 'WUXGA' ไม่มีตัวเลข จึงควรแปลงค่าตามตารางมาตรฐานหรือใส่ null",
+    "weight_kg และ battery_wh เป็น null ทั้ง 3 รุ่น; refresh_rate_hz ของ Lenovo เป็น null (Banana ระบุ 60)",
+    "storage_type เป็นแค่ 'SSD' ทุกรุ่น (ร้านอื่นระบุละเอียดกว่า เช่น 'SSD M.2 PCIe 4.0 NVMe')",
+    "warranty เป็นรหัส '2-2-2' / '2-2-1' ซึ่งอ่านไม่เข้าใจถ้าไม่รู้ระบบของ Advice ควรแปลงเป็นข้อความ",
+    "เปิดหน้า Lenovo ตรวจแล้ว: ราคา 25,990 (ราคาเฉพาะออนไลน์) / 33,990, Core Ultra 5 135H, 16GB, 512GB, 16.0 นิ้ว WUXGA, สินค้าหมด ตรงกับข้อมูล (in_stock=false ถูกต้อง)",
+    "Cross-shop SKU 199276055408 (Lenovo): price_sale 25,990 ต่ำกว่า Banana 30,990 อยู่ 5,000 (ตรวจแล้วถูกต้องตามหน้าเว็บ) แต่สินค้าหมด",
+    "Cross-shop SKU 4711636670982 (Asus TUF): price_regular 55,990 vs Banana 65,990, price_sale 53,990 vs Banana 59,990 (Banana ตรวจแล้วถูกต้องตามหน้าเว็บ จึงเป็นราคาต่างกันจริงระหว่างร้าน)",
+    "Cross-shop SKU 821844103494 (HP OMEN): price_regular 74,990 ตรงกับ Speedcom แต่ Banana 76,490",
+    "Cross-shop spec (cpu/ram_gb/storage_gb/display_size_inch/gpu) ตรงกับ Banana และ Speedcom ทุก SKU; cpu เขียนต่างแบบ ('Intel Core Ultra 5 Processor 135H', 'Intel Core i7-14650HX Processor') ควรตัดคำว่า 'Processor' ให้เป็นรูปแบบเดียวกัน",
+    "in_stock ของ Asus TUF เป็น null",
+    "URL ทุกรายการลงท้ายด้วย '-' (ตามรูปแบบ slug ของ Advice เปิดได้จริงอย่างน้อย 1 หน้า)",
+    "collected_at 2026-11-29T11:23:18+07:00 สมเหตุสมผล"
+  ]
+}

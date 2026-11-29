@@ -1,0 +1,11 @@
+{
+  "data_file": "output/raw/tgfone_notebook_2026-11-29.json",
+  "checked_at": "2026-11-29T11:27:00+07:00",
+  "passed": [],
+  "failed": [],
+  "warnings": [
+    "items ว่าง: not_found 3 รายการ (Lenovo SKU 199276055408, HP OMEN SKU 821844103494, Asus TUF SKU 4711636670982)",
+    "TG Fone ไม่มีหมวด notebook Windows (มีแค่ Mac) ควรตัดร้านนี้ออกจากรายการเก็บ notebook ที่ไม่ใช่ Apple เพื่อประหยัดเวลา",
+    "collected_at 2026-11-29T11:23:26+07:00 สมเหตุสมผล"
+  ]
+}

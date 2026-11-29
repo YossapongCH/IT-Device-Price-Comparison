@@ -1,0 +1,21 @@
+{
+  "data_file": "output/raw/bananait_notebook_2026-11-29.json",
+  "checked_at": "2026-11-29T11:27:00+07:00",
+  "passed": [
+    "https://www.bnn.in.th/th/p/lenovo-notebook-ideapad-slim-5i-16imh10-83v7007hta-luna-grey-199276055408_d2lwey",
+    "https://www.bnn.in.th/th/p/hp-notebook-hyperx-omen-15-ga0093tx-black-a-821844103494_dynq52",
+    "https://www.bnn.in.th/th/p/asus-notebook-tuf-gaming-16-fx610jm-tu036w-off-black-4711636670982_d124jl"
+  ],
+  "failed": [],
+  "warnings": [
+    "in_stock เป็น null ทั้ง 3 รุ่น (ไม่บังคับ) แต่หน้า Asus TUF (เปิดตรวจแล้ว) มีปุ่ม 'หยิบใส่ตะกร้า'/'ซื้อสินค้า' และข้อความ 'มีจำหน่ายแล้วที่ BaNANA' จึงน่าจะเป็น true; collector ควรอ่านสถานะปุ่มซื้อ",
+    "เปิดหน้า Asus TUF FX610JM-TU036W ตรวจแล้ว: ราคา 59,990 / 65,990, i7-14650HX, 16GB, 512GB, RTX 5060, 16.0 นิ้ว 1920x1200 144Hz ตรงกับข้อมูล",
+    "Cross-shop SKU 4711636670982 (Asus TUF): price_regular ที่นี่ 65,990 แต่ Advice 55,990 (ต่าง 10,000) และ price_sale 59,990 vs Advice 53,990; ตรวจหน้า Banana แล้วตรงตามเว็บ จึงเป็นราคาที่ร้านตั้งต่างกันจริง ไม่ใช่ข้อมูลผิด",
+    "Cross-shop SKU 199276055408 (Lenovo IdeaPad Slim 5): price_sale 30,990 สูงกว่า Advice 25,990 (ต่าง 5,000) แม้ price_regular เท่ากัน 33,990; หน้า Advice ตรวจแล้วเป็นราคาเฉพาะออนไลน์ 25,990 จริง",
+    "Cross-shop SKU 821844103494 (HP OMEN 15): price_regular ที่นี่ 76,490 แต่ Advice และ Speedcom 74,990; price_sale 69,990 เท่ากับ Advice แต่ Speedcom 63,490 (pre-order)",
+    "Cross-shop spec (cpu/ram_gb/storage_gb/display_size_inch) ของทั้ง 3 SKU ตรงกับ Advice และ Speedcom ทุกช่อง ไม่พบความขัดแย้ง",
+    "ชื่อรุ่นต่างกันเล็กน้อยระหว่างร้าน: 'TUF Gaming 16' (Banana) vs 'TUF Gaming F16' (Advice); 'Luna Gray' ใน model แต่ URL เป็น 'luna-grey'; URL Lenovo มีคำว่า 'slim-5i' แต่ model เป็น 'Slim 5' (ไม่กระทบการตรวจ)",
+    "source_url เป็นหน้าสินค้าตัวแรก ไม่ใช่หน้ารายการสินค้าตาม schema",
+    "collected_at 2026-11-29T11:22:44+07:00 สมเหตุสมผล (ก่อนเวลาตรวจ, วันเดียวกับชื่อไฟล์)"
+  ]
+}

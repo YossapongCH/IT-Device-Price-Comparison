@@ -1,0 +1,17 @@
+{
+  "data_file": "output/raw/speedcom_notebook_2026-11-29.json",
+  "checked_at": "2026-11-29T11:27:00+07:00",
+  "passed": [
+    "https://speedcom.co.th/products/hp-hypex-omen-15-ga0093tx"
+  ],
+  "failed": [],
+  "warnings": [
+    "collected_at = 2026-11-29T12:00:00+07:00 อยู่ในอนาคต (เวลาตรวจจริงประมาณ 11:27) และเป็นเลขกลมพอดี น่าจะเป็นค่าที่ใส่เองหรือปัดเศษ ไม่ใช่เวลาที่เก็บข้อมูลจริง collector ควรใช้เวลาจริงของเครื่อง",
+    "not_found 2 รายการ: Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA (SKU 199276055408), Asus TUF Gaming 16 FX610JM-TU036W (SKU 4711636670982)",
+    "เปิดหน้า HP OMEN ตรวจแล้ว: ราคา 63,490 / 74,990, i9-14900HX, 16GB, 512GB, RTX 5070 8GB, 15.3 นิ้ว 2880x1800 120Hz ตรงกับข้อมูล; หน้าเว็บระบุ 'อยู่ระหว่างการสั่งจองล่วงหน้า' (pre-order) จึงควรบันทึกไว้ เพราะราคา 63,490 ต่ำกว่า Banana/Advice (69,990) อยู่ 6,500",
+    "in_stock = null สถานะ pre-order ยังไม่มีช่องรองรับใน schema",
+    "Cross-shop SKU 821844103494: spec ตรงกับ Banana และ Advice ทุกช่อง; price_regular 74,990 ตรงกับ Advice แต่ Banana 76,490",
+    "URL slug มีคำผิดของร้านเอง ('hypex' แทน 'hyperx') แต่เป็นโดเมน speedcom.co.th และเปิดได้จริง",
+    "source_url 'https://speedcom.co.th/search' ไม่มีคำค้น ไม่ช่วยให้ย้อนตรวจได้"
+  ]
+}
