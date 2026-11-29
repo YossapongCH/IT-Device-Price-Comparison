@@ -1,0 +1,86 @@
+erDiagram
+    Product_Group ||--o{ IT_Device_List : "Group_ID"
+    IT_Device_List ||--o| notebook_specs : "product_id = product_code"
+    IT_Device_List ||--o| smartphone_specs : "product_id = product_code"
+    CPU_benchmark |o--o{ notebook_specs : "cpuName = cpu_benchmark_name"
+    smartphone_benchmark |o--o{ smartphone_specs : "model = benchmark_model"
+
+    Product_Group {
+        TEXT Group_ID PK "1 / 2"
+        TEXT Group_name "notebook / smartphone"
+    }
+
+    IT_Device_List {
+        TEXT product_id PK "ProductCode"
+        TEXT Product_name
+        TEXT Brand
+        TEXT Model
+        INTEGER Price_Advice
+        INTEGER Price_JIB
+        INTEGER Price_IT_City
+        INTEGER Price_Jaymart
+        INTEGER Price_TG_Phone
+        TEXT Group_id FK "-> Product_Group"
+    }
+
+    notebook_specs {
+        TEXT product_code PK,FK "-> IT_Device_List"
+        TEXT cpu "NOT NULL"
+        TEXT cpu_benchmark_name FK "nullable -> CPU_benchmark"
+        INTEGER ram_gb "NOT NULL"
+        INTEGER storage_gb "NOT NULL"
+        REAL display_size_inch "NOT NULL"
+        TEXT gpu
+        TEXT storage_type
+        TEXT display_resolution "WIDTHxHEIGHT"
+        INTEGER refresh_rate_hz
+        REAL weight_kg
+        REAL battery_wh
+        TEXT os
+    }
+
+    smartphone_specs {
+        TEXT product_code PK,FK "-> IT_Device_List"
+        TEXT chipset "NOT NULL"
+        TEXT benchmark_model FK "nullable -> smartphone_benchmark"
+        INTEGER ram_gb "NOT NULL"
+        INTEGER storage_gb "NOT NULL"
+        REAL display_size_inch "NOT NULL"
+        TEXT display_type
+        INTEGER refresh_rate_hz
+        REAL main_camera_mp
+        REAL front_camera_mp
+        INTEGER battery_mah
+        INTEGER charging_w
+        BOOLEAN network_5g
+        TEXT os
+    }
+
+    CPU_benchmark {
+        TEXT cpuName PK
+        REAL price
+        INTEGER cpuMark
+        REAL cpuValue
+        INTEGER threadMark
+        REAL threadValue
+        INTEGER TDP
+        REAL powerPerf
+        INTEGER cores
+        INTEGER testDate
+        TEXT socket
+        TEXT category
+    }
+
+    smartphone_benchmark {
+        TEXT model PK
+        TEXT price "INR text"
+        INTEGER rating
+        TEXT sim
+        TEXT processor
+        TEXT ram
+        TEXT battery
+        TEXT display
+        TEXT camera
+        TEXT card
+        TEXT os
+    }
