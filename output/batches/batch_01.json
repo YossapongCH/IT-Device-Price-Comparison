@@ -1,0 +1,525 @@
+{
+ "batch": 1,
+ "items": [
+  {
+   "Product_Code": "6942711307822",
+   "Product_Name": "สมาร์ทโฟน Huawei Pura 90s Pro Max (12+512GB) Graphite Black",
+   "Model": "Huawei Pura 90s Promax (12+512GB) (HMS)",
+   "Brand": "HUAWEI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276134370",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion Pro 5 16ADR10-83LT009CTA Eclipse Black",
+   "Model": "83LT002YTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199275064630",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 15IWC11-83RR003VTA Luna Gray",
+   "Model": "83RR003VTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199274168933",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga 7 2-in-1 14IPH11-83TC0020TA Luna Gray",
+   "Model": "Yoga 7 2-in-1",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276663108",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15IAX11-83VK004BTA Eclipse Black",
+   "Model": "83VK004BTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276028372",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga 7 2-in-1 14IPH11-83TC0051TA Luna Gray",
+   "Model": "83TC0051TA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636520683",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Zephyrus G16 GU606AX-TB082WA Gray",
+   "Model": "90NR0PE2-M004A0",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636520362",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Zephyrus G16 GU606AR-TB056WA Gray",
+   "Model": "GU606AR-TB056WA",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636509060",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Zephyrus Duo 16 GX651AX-SR006WA Stellar Grey",
+   "Model": "90NR0NT2-M00090",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636219952",
+   "Product_Name": "โน๊ตบุ๊ค Asus ExpertBook P3 PM3606CKA-MB0263WS Misty Gray",
+   "Model": "90NX0981-M00960",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636530651",
+   "Product_Name": "โน๊ตบุ๊ค Asus ExpertBook P3 PM3606CHA-MB0173WS Misty Gray",
+   "Model": "PM3606CHA-MB0173WS",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636535243",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G18 G815LW-SA270W Volt Green",
+   "Model": "G815LW-SA270W",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711377486040",
+   "Product_Name": "โน๊ตบุ๊ค MSI Prestige N16 Flip AI+ C1XMT-202THY Platinum Gray",
+   "Model": "9S7-262111-202",
+   "Brand": "MSI",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711081468981",
+   "Product_Name": "โน๊ตบุ๊ค Asus Zenbook Flip UX363EA-HP701WS Grey",
+   "Model": "UX363EA-HP701WS",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099235369",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+256GB) Violet Shadow (5G)",
+   "Model": "Samsung Z Fold8 Ultra (12+256) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675411931",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (12+512GB) Twilight Violet (5G)",
+   "Model": "OPPO Reno16 (12+512) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276663566",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15IAX11-83VK004CTA Glacier White",
+   "Model": "83VK004CTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "821844723029",
+   "Product_Name": "โน๊ตบุ๊ค HP HyperX OMEN 16-am2067TX Black",
+   "Model": "D9TW1PA#AKL",
+   "Brand": "HP",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276028396",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga Pro 7 15ASH11-83W50006TA Thunder Gray",
+   "Model": "83W50006TA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "196388335244",
+   "Product_Name": "ปากกาพร้อมคีย์บอร์ด Microsoft Sig Flex KB+Pen SC Thai Black (8YU-00019) (Pro11/13)",
+   "Model": "8YU-00019",
+   "Brand": "MICROSOFT",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199274109318",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga Slim 7 14IPH11-83QM0010TA Luna Gray",
+   "Model": "83QM0010TA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "821844103494",
+   "Product_Name": "โน๊ตบุ๊ค HP HyperX OMEN 15-ga0093TX Black",
+   "Model": "D81KPPA#AKL",
+   "Brand": "HP",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276133427",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15AHP11-83Q70069TA Eclipse Black",
+   "Model": "83Q70069TA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276055408",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA Luna Gray",
+   "Model": "83V7007HTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636670982",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming 16 FX610JM-TU036W Off Black",
+   "Model": "90NR0QT1-M00260",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675421114",
+   "Product_Name": "สมาร์ทโฟน OPPO Find X10 (12+512GB) Glow Coral 5G",
+   "Model": "OPPO Find X10 (12+512) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "9S7-15Q342-059",
+   "Product_Name": "โน๊ตบุ๊ค MSI Cyborg 15 B2RWFKG-059TH Black",
+   "Model": "B2RWFKG-059TH",
+   "Brand": "MSI",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932204547705",
+   "Product_Name": "สมาร์ทโฟน vivo X300 Pro (12+256GB) Dune Brown (5G)",
+   "Model": "vivo X300 Pro (12+256GB) (5G) F+",
+   "Brand": "VIVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764452107",
+   "Product_Name": "สมาร์ทโฟน Realme 14 Pro (12+512GB) Suede Grey (5G)",
+   "Model": "Realme 14 Pro (12+512) (5G) F+",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764452169",
+   "Product_Name": "สมาร์ทโฟน Realme 14 Pro (12+512GB) Pearl White (5G)",
+   "Model": "Realme 14 Pro (12+512) (5G) F+",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199273149674",
+   "Product_Name": "แท็บเล็ต Lenovo Tab Legion ZAH20007TH Wi-Fi (16+512GB) Black",
+   "Model": "Tablet Tab Legion Wi-Fi (16+512GB)",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276030160",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 7 16IAX10-83KY007LTA Glacier White",
+   "Model": "83KY007LTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199274108250",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16AKP10-83HY008UTA Gray",
+   "Model": "83HY008UTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942711313908",
+   "Product_Name": "แท็บเล็ต Huawei MatePad Air Wi-Fi (8+256GB) White",
+   "Model": "HUAWEI MatePad Air (8+256GB) White (HMS)",
+   "Brand": "HUAWEI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932204520296",
+   "Product_Name": "สมาร์ทโฟน vivo X300 FE (12+512GB) Glow White (5G)",
+   "Model": "vivo X300 FE (12+512GB) (5G) F+",
+   "Brand": "VIVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941487218431",
+   "Product_Name": "แท็บเล็ต Huawei MatePad 10.4 Wi-Fi (4+128) Midnight Grey (HMS)",
+   "Model": "Huawei MatePad 10.4 (4+128)",
+   "Brand": "HUAWEI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636487689",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A16 FA608UP-QT024W Volt Green",
+   "Model": "90NR0KT1-M008V0",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932554486341",
+   "Product_Name": "สมาร์ทโฟน Xiaomi 17 (12+512GB) Alpine Pink (5G)",
+   "Model": "Xiaomi 17 (12+512GB) (5G) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932554486389",
+   "Product_Name": "สมาร์ทโฟน Xiaomi 17 (12+512GB) Black (5G)",
+   "Model": "Xiaomi 17 (12+512GB) (5G) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942103165825",
+   "Product_Name": "แท็บเล็ต Huawei MatePad 11.5 2025 Wi-Fi (8+256) Violet",
+   "Model": "Huawei MatePad 11.5 (8+256GB) 2025",
+   "Brand": "HUAWEI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099423865",
+   "Product_Name": "แท็บเล็ต Samsung Galaxy Tab S12+ 5G (12+256GB) Gray",
+   "Model": "Samsung S12+ (12+256) (Spen) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675410637",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Twilight Violet (5G)",
+   "Model": "OPPO Reno16F (8+128) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675410606",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Dream Purple (5G)",
+   "Model": "OPPO Reno16F (8+128) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675410217",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+256GB) Pop White (5G)",
+   "Model": "OPPO Reno16F (8+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636399845",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S14 D3407GA-OLED719WA Silver",
+   "Model": "90NB17L2-M004L0",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711474993595",
+   "Product_Name": "โน๊ตบุ๊ค Acer Swift Go 16 AI SFG16-I71-708E Gray",
+   "Model": "NX.JY2ST.002",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932204538925",
+   "Product_Name": "สมาร์ทโฟน vivo X300 FE Photographer Kit (12+512GB) Luxe Black (5G)",
+   "Model": "vivo X300 FE Photographer Kit (12+512GB) (5G) F+",
+   "Brand": "VIVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "DC15250I5162",
+   "Product_Name": "โน๊ตบุ๊ค Dell 15 DC15250I5162 Silver",
+   "Model": "DC15250I5162D7",
+   "Brand": "DELL",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636520720",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G16 G614PP-TS138W Gray",
+   "Model": "90NR0L67-M006K0",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636637466",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A14 FA401EA-RG048WA Gray",
+   "Model": "90NR0PM1-M003W0",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  }
+ ],
+ "chunks": {
+  "specs_nb1": [
+   "199276134370",
+   "199275064630",
+   "199274168933",
+   "199276663108",
+   "199276028372",
+   "4711636520683",
+   "4711636520362",
+   "4711636509060"
+  ],
+  "specs_nb2": [
+   "4711636219952",
+   "4711636530651",
+   "4711636535243",
+   "4711377486040",
+   "4711081468981",
+   "199276663566",
+   "821844723029",
+   "199276028396"
+  ],
+  "specs_nb3": [
+   "196388335244",
+   "199274109318",
+   "821844103494",
+   "199276133427",
+   "199276055408",
+   "4711636670982",
+   "9S7-15Q342-059",
+   "199276030160"
+  ],
+  "specs_nb4": [
+   "199274108250",
+   "4711636487689",
+   "4711636399845",
+   "4711474993595",
+   "DC15250I5162",
+   "4711636520720",
+   "4711636637466"
+  ],
+  "specs_ph1": [
+   "6942711307822",
+   "8806099235369",
+   "6942675411931",
+   "6942675421114",
+   "6932204547705",
+   "6941764452107",
+   "6941764452169",
+   "199273149674"
+  ],
+  "specs_ph2": [
+   "6942711313908",
+   "6932204520296",
+   "6941487218431",
+   "6932554486341",
+   "6932554486389",
+   "6942103165825",
+   "8806099423865",
+   "6942675410637"
+  ],
+  "specs_ph3": [
+   "6942675410606",
+   "6942675410217",
+   "6932204538925"
+  ],
+  "prices_h1": [
+   "6942711307822",
+   "199276134370",
+   "199275064630",
+   "199274168933",
+   "199276663108",
+   "199276028372",
+   "4711636520683",
+   "4711636520362",
+   "4711636509060",
+   "4711636219952",
+   "4711636530651",
+   "4711636535243",
+   "4711377486040",
+   "4711081468981",
+   "8806099235369",
+   "6942675411931",
+   "199276663566",
+   "821844723029",
+   "199276028396",
+   "196388335244",
+   "199274109318",
+   "821844103494",
+   "199276133427",
+   "199276055408",
+   "4711636670982"
+  ],
+  "prices_h2": [
+   "6942675421114",
+   "9S7-15Q342-059",
+   "6932204547705",
+   "6941764452107",
+   "6941764452169",
+   "199273149674",
+   "199276030160",
+   "199274108250",
+   "6942711313908",
+   "6932204520296",
+   "6941487218431",
+   "4711636487689",
+   "6932554486341",
+   "6932554486389",
+   "6942103165825",
+   "8806099423865",
+   "6942675410637",
+   "6942675410606",
+   "6942675410217",
+   "4711636399845",
+   "4711474993595",
+   "6932204538925",
+   "DC15250I5162",
+   "4711636520720",
+   "4711636637466"
+  ]
+ }
+}

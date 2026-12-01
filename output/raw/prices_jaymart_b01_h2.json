@@ -1,0 +1,218 @@
+{
+ "collected_at": "2026-12-01T00:00:00+07:00",
+ "shop": "jaymartstore.com",
+ "column": "Jaymart_Price",
+ "items": [
+  {
+   "Product_Code": "6942675421114",
+   "Jaymart_Price": 49999,
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3KfS9b4VsCvNOlTDZMdxQ8flGjE"
+   },
+   "notes": [
+    "OPPO Find X10 12/512GB SKU Glow Coral stock 0",
+    "out_of_stock"
+   ]
+  },
+  {
+   "Product_Code": "9S7-15Q342-059",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no matching MSI model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)"
+   ]
+  },
+  {
+   "Product_Code": "6932204547705",
+   "Jaymart_Price": 36999,
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3IA3Qz19R7TWsXqRsUK70ycPvqF"
+   },
+   "notes": [
+    "Vivo X300 Pro 5G 12/256GB SKU Dune Brown in stock"
+   ]
+  },
+  {
+   "Product_Code": "6941764452107",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no Realme 14 Pro (only realme 14 / 15 Pro / 16 Pro) on search 'realme'"
+   ]
+  },
+  {
+   "Product_Code": "6941764452169",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no Realme 14 Pro (only realme 14 / 15 Pro / 16 Pro) on search 'realme'"
+   ]
+  },
+  {
+   "Product_Code": "199273149674",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)"
+   ]
+  },
+  {
+   "Product_Code": "199276030160",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)"
+   ]
+  },
+  {
+   "Product_Code": "199274108250",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)"
+   ]
+  },
+  {
+   "Product_Code": "6942711313908",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no MatePad Air on search 'matepad'"
+   ]
+  },
+  {
+   "Product_Code": "6932204520296",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "variant_missing: VIVO X300 FE 5G 12/512GB listing has no colour SKUs, Glow White not confirmable, https://jaymartstore.com/products/3DKnnGJJ0FZwnnxO0fiivwrJpUr"
+   ]
+  },
+  {
+   "Product_Code": "6941487218431",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no MatePad 10.4 on search 'matepad'"
+   ]
+  },
+  {
+   "Product_Code": "4711636487689",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)"
+   ]
+  },
+  {
+   "Product_Code": "6932554486341",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: Xiaomi 17 not listed (only 17T / 17T Pro) on search 'xiaomi 17'"
+   ]
+  },
+  {
+   "Product_Code": "6932554486389",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: Xiaomi 17 not listed (only 17T / 17T Pro) on search 'xiaomi 17'"
+   ]
+  },
+  {
+   "Product_Code": "6942103165825",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "variant_missing: Jaymart MatePad 11.5 (2025) WiFi 8/256GB only has Gray/Blue SKUs (no Violet), https://jaymartstore.com/products/huawei-matepad-115-2025-wifi-256gb"
+   ]
+  },
+  {
+   "Product_Code": "8806099423865",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no Galaxy Tab S12+ (searched 's12','tab s12','samsung tab')"
+   ]
+  },
+  {
+   "Product_Code": "6942675410637",
+   "Jaymart_Price": 17499,
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3F1Ht8BC1icxMgA0811o0pLRmpm"
+   },
+   "notes": [
+    "OPPO Reno 16F 5G 8/128GB SKU Twilight Violet promo price (list 17999)"
+   ]
+  },
+  {
+   "Product_Code": "6942675410606",
+   "Jaymart_Price": 17499,
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3F1Ht8BC1icxMgA0811o0pLRmpm"
+   },
+   "notes": [
+    "OPPO Reno 16F 5G 8/128GB SKU Dream Purple promo price (list 17999)"
+   ]
+  },
+  {
+   "Product_Code": "6942675410217",
+   "Jaymart_Price": 18499,
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3F1JQg6DUU857yljHycEv2YvCqS"
+   },
+   "notes": [
+    "OPPO Reno 16F 5G 8/256GB SKU Pop White promo price (list 18999)"
+   ]
+  },
+  {
+   "Product_Code": "4711636399845",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)"
+   ]
+  },
+  {
+   "Product_Code": "4711474993595",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no matching ACER model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)"
+   ]
+  },
+  {
+   "Product_Code": "6932204538925",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "variant_missing: only VIVO X300 FE Photographer Kit 12/256GB listed (no 12/512GB kit), https://jaymartstore.com/products/3DKpUgSHeSuepThfweojUnse2cW"
+   ]
+  },
+  {
+   "Product_Code": "DC15250I5162",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no matching DELL model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)"
+   ]
+  },
+  {
+   "Product_Code": "4711636520720",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)"
+   ]
+  },
+  {
+   "Product_Code": "4711636637466",
+   "Jaymart_Price": null,
+   "sources": {},
+   "notes": [
+    "not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)"
+   ]
+  }
+ ]
+}

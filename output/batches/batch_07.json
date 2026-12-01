@@ -1,0 +1,323 @@
+{
+ "batch": 7,
+ "items": [
+  {
+   "Product_Code": "8806099451714",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน Samsung Galaxy A07s (4+64GB) Light Violet",
+   "Model": "Samsung A07s (4+64)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806097690894",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy A07 (4+64GB) Light Violet",
+   "Model": "Samsung A07 (4+64)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764490772",
+   "Product_Name": "สมาร์ทโฟน Realme C100i (4+128GB) Dawn Purple",
+   "Model": "Realme C100i (4+128)",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932204547217",
+   "Product_Name": "สมาร์ทโฟน vivo V80 Lite (6+256GB) Afterglow Pink 5G",
+   "Model": "Vivo V80 Lite (6+256GB) (5G) F+",
+   "Brand": "VIVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764490659",
+   "Product_Name": "สมาร์ทโฟน Realme C100i (4+128GB) Dusk Gray",
+   "Model": "Realme C100i (4+128)",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636368803",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook Go 15 M1504FA-BQ317WA Black",
+   "Model": "90NB0ZR2-M071C0",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6902176171307",
+   "Product_Name": "สมาร์ทโฟน ZTE Nubia V80 Design (4+256GB) Pale Amber",
+   "Model": "V80 Design (4+256GB)",
+   "Brand": "ZTE",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947107979",
+   "Product_Name": "แท็บเล็ต Infinix Xpad 30E (4+128GB) Deep Blue",
+   "Model": "Infinix Xpad 30E (4+128)",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947113093",
+   "Product_Name": "แท็บเล็ต Infinix Xpad 30E (4+128GB) Dreamy Purple",
+   "Model": "Infinix Xpad 30E (4+128)",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932204547200",
+   "Product_Name": "สมาร์ทโฟน vivo V80 Lite (6+128GB) Afterglow Pink 5G",
+   "Model": "Vivo V80 Lite (6+128GB) (5G) F+",
+   "Brand": "VIVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947116568",
+   "Product_Name": "สมาร์ทโฟน Infinix SMART 20 (4+128GB) Polaris Titanium",
+   "Model": "Infinix Smart20 (4+128)",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947116537",
+   "Product_Name": "สมาร์ทโฟน Infinix SMART 20 (4+128GB) Shadow Black",
+   "Model": "Infinix Smart20 (4+128)",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764489059",
+   "Product_Name": "สมาร์ทโฟน Realme C100 (4+128GB) Sprouting Green (5G)",
+   "Model": "Realme C100 (4+128) (5G)",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6939093013274",
+   "Product_Name": "แท็บเล็ต Xiaomi Redmi Pad 2 9.7 LTE (4+64GB) Silver",
+   "Model": "Xiaomi Redmi Pad 2 LTE 9.7 (4+64GB) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932554429126",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi A7 (3+64GB) Sky Blue",
+   "Model": "Xiaomi Redmi A7 (3+64)",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "196388542468",
+   "Product_Name": "เมาส์บลูทูธ Microsoft Arc Mouse SC Bluetooth Ocean (EP2-32756)",
+   "Model": "EP2-32756",
+   "Brand": "MICROSOFT",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "196388542956",
+   "Product_Name": "เมาส์บลูทูธ Microsoft Arc Mouse SC Bluetooth Violet (EP2-32832)",
+   "Model": "EP2-32832",
+   "Brand": "MICROSOFT",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932554432348",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi A7 (3+64GB) Orchid Purple",
+   "Model": "Xiaomi Redmi A7 (3+64)",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932554429102",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi A7 (3+64GB) Black",
+   "Model": "Xiaomi Redmi A7 (3+64)",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099451530",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy A08 (4+128GB) Silver",
+   "Model": "Samsung A08 (4+128)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6939093009185",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi Note 17 (6+128GB) Celestial Purple",
+   "Model": "Xiaomi Redmi Note 17 (6+128) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6971759902614",
+   "Product_Name": "แท็บเล็ต Honor Pad X7 LTE (4+128) Gray",
+   "Model": "Honor Pad X7 LTE (4+128GB)",
+   "Brand": "HONOR",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947116612",
+   "Product_Name": "สมาร์ทโฟน Infinix SMART 20 (4+64GB) Sunlike Orange",
+   "Model": "Infinix Smart20 (4+64)",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947116551",
+   "Product_Name": "สมาร์ทโฟน Infinix SMART 20 (4+64GB) Polaris Titanium",
+   "Model": "Infinix Smart20 (4+64)",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947116520",
+   "Product_Name": "สมาร์ทโฟน Infinix SMART 20 (4+64GB) Shadow Black",
+   "Model": "Infinix Smart20 (4+64)",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806097658009",
+   "Product_Name": "แท็บเล็ต Samsung Galaxy Tab S10 Lite Wi-Fi (6+128GB) Coral Red",
+   "Model": "Samsung S10 Lite Wi-Fi (6+128) (Spen)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6936520880041",
+   "Product_Name": "สมาร์ทโฟน Honor X5c Plus (4+128GB) Meteor Silver",
+   "Model": "Honor X5c Plus (4+128GB) F+",
+   "Brand": "HONOR",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942785102286",
+   "Product_Name": "สมาร์ทโฟน Honor X7e (6+128GB) Orange",
+   "Model": "Honor X7e (6+128) F+",
+   "Brand": "HONOR",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942785102262",
+   "Product_Name": "สมาร์ทโฟน Honor X7e (6+128GB) Black",
+   "Model": "Honor X7e (6+128) F+",
+   "Brand": "HONOR",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6939093007693",
+   "Product_Name": "แท็บเล็ต Xiaomi Redmi Pad 2 9.7 Wi-Fi (4+64GB) Silver",
+   "Model": "Xiaomi Redmi Pad 2 Wi-Fi 9.7 (4+64GB) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6939093007563",
+   "Product_Name": "แท็บเล็ต Xiaomi Redmi Pad 2 9.7 Wi-Fi (4+64GB) Graphite Gray",
+   "Model": "Xiaomi Redmi Pad 2 Wi-Fi 9.7 (4+64GB) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764489257",
+   "Product_Name": "สมาร์ทโฟน Realme C100 (4+128GB) Blooming Purple (5G)",
+   "Model": "Realme C100 (4+128) (5G)",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6939093026007",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi Note 17 (6+256GB) Celestial Purple (5G)",
+   "Model": "Xiaomi Redmi Note 17 (6+256) (5G) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "DC14250R7162",
+   "Product_Name": "โน๊ตบุ๊ค Dell 14 DC14250R7162 Silver",
+   "Model": "DC14250R7162",
+   "Brand": "DELL",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  }
+ ],
+ "chunks": {
+  "specs_nb1": [
+   "4711636368803",
+   "196388542468",
+   "196388542956",
+   "DC14250R7162"
+  ],
+  "specs_ph1": [
+   "8806099451714",
+   "8806097690894",
+   "6941764490772",
+   "6932204547217",
+   "6941764490659",
+   "6902176171307",
+   "4894947107979",
+   "4894947113093"
+  ],
+  "specs_ph2": [
+   "6932204547200",
+   "4894947116568",
+   "4894947116537",
+   "6941764489059",
+   "6939093013274",
+   "6932554429126",
+   "6932554432348",
+   "6932554429102"
+  ],
+  "specs_ph3": [
+   "8806099451530",
+   "6939093009185",
+   "6971759902614",
+   "4894947116612",
+   "4894947116551",
+   "4894947116520",
+   "8806097658009",
+   "6936520880041"
+  ],
+  "specs_ph4": [
+   "6942785102286",
+   "6942785102262",
+   "6939093007693",
+   "6939093007563",
+   "6941764489257",
+   "6939093026007"
+  ]
+ }
+}

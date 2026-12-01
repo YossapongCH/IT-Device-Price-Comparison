@@ -1,0 +1,16 @@
+{
+  "data_file": "output/raw/smartphone_specs_b02_c3.json",
+  "checked_at": "2026-12-01T13:00:00+07:00",
+  "round": 1,
+  "passed": ["6942675412013", "6936520894451", "8806099048501", "8806097881131", "8806097881629", "6936520893607", "6942675412006", "8806099048068"],
+  "failed": [],
+  "unresolved": [],
+  "history": ["รอบ 1: ผ่านทั้ง 8 สินค้า"],
+  "warnings": [
+    "Honor MagicPad 4: rear 13MP ยืนยันจาก notebookcheck (ไม่ใช่ 12); front 9MP ตาม notebookcheck; charging 66W มาจาก GSMArena/แหล่งรอง (notebookcheck review ว่า up to 67W) หน้า honor.com โหลดด้วย JS อ่านไม่ได้",
+    "Honor 600 Lite: chipset Dimensity 7100 Elite และ front 16MP ยืนยันจากหลายแหล่ง (GSMArena ข่าว, beebom, currys); honor.com/sg ยืนยัน 108MP, 6520mAh, 45W, MagicOS 10",
+    "Galaxy A57: samsung.com/ae ยืนยัน 5000mAh, front 12MP, 6.7in 120Hz, One UI 8.5; charging 45W (หน้า Samsung แนะนำที่ชาร์จ 45W) และชื่อชิป Exynos 1680 ไม่อยู่บนหน้า Samsung (มาจาก GSMArena เปิดซ้ำไม่ได้)",
+    "Galaxy S26 Ultra: samsung.com/sa_en ยืนยัน SD 8 Elite Gen 5, front 12MP, 6.9in; battery 5000mAh และ 60W ไม่ปรากฏบนหน้า Samsung (ใช้ GSMArena ตาม collector) จึงยืนยันไม่ได้โดยตรง",
+    "Reno16 (8+256 และ 12+256): oppo.com/th ตรงทุกค่า (แต่ source ของ 2 รายการเป็นหน้า oppo.com/in + บทความ th)"
+  ]
+}

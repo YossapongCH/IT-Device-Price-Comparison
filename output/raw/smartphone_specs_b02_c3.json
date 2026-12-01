@@ -1,0 +1,240 @@
+﻿{
+    "collected_at":  "2026-12-01T12:00:00+07:00",
+    "items":  [
+                  {
+                      "Product_Code":  "6942675412013",
+                      "Product_Name":  "สมาร์ทโฟน OPPO Reno16 (12+256GB) Pop White (5G)",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6942675412013",
+                                    "chipset":  "Snapdragon 7 Gen 4",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.32,
+                                    "display_type":  "AMOLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  50,
+                                    "battery_mah":  6700,
+                                    "charging_w":  80,
+                                    "network_5g":  true,
+                                    "os":  "ColorOS 16"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.oppo.com/in/smartphones/series-reno/reno16/specs/",
+                                                    "https://www.oppo.com/th/articles/reno16-series/leading-budget-phone-for-long-battery-life-and-fast-charging-oppo-reno16/"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "front camera/size from OPPO India page; Thai page confirms 6.32in, 6700mAh, 80W"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520894451",
+                      "Product_Name":  "แท็บเล็ต Honor MagicPad 4 Wi-Fi (12+256GB) Gray",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6936520894451",
+                                    "chipset":  "Snapdragon 8 Gen 5",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  12.3,
+                                    "display_type":  "OLED",
+                                    "refresh_rate_hz":  165,
+                                    "main_camera_mp":  13,
+                                    "front_camera_mp":  9,
+                                    "battery_mah":  10100,
+                                    "charging_w":  66,
+                                    "network_5g":  false,
+                                    "os":  "MagicOS 10"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.gsmarena.com/honor_magicpad4-ampp-14511.php",
+                                                    "https://www.notebookcheck.net/A-mega-tablet-with-a-12-3-inch-OLED-screen-and-a-no-brainer-price-Honor-MagicPad-4-review.1303952.0.html"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "tablet Wi-Fi only; rear camera 13MP per Currys/Smartprix (TechRadar says 12MP); 66W only from GSMArena"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048501",
+                      "Product_Name":  "สมาร์ทโฟน Samsung Galaxy A57 (12+256GB) Awesome Gray 5G",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "8806099048501",
+                                    "chipset":  "Exynos 1680",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.7,
+                                    "display_type":  "Super AMOLED Plus",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  12,
+                                    "battery_mah":  5000,
+                                    "charging_w":  45,
+                                    "network_5g":  true,
+                                    "os":  "One UI 8.5"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.samsung.com/ae/business/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzapmea/",
+                                                    "https://www.gsmarena.com/samsung_galaxy_a57_5g-14379.php"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "charging 45W from GSMArena/Samsung FAQ (spec sheet gives no wattage); chipset name from GSMArena"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881131",
+                      "Product_Name":  "สมาร์ทโฟน Samsung Galaxy S26 Ultra (12+512GB) Black (5G)",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "8806097881131",
+                                    "chipset":  "Snapdragon 8 Elite Gen 5",
+                                    "ram_gb":  12,
+                                    "storage_gb":  512,
+                                    "display_size_inch":  6.9,
+                                    "display_type":  "Dynamic AMOLED 2X",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  200,
+                                    "front_camera_mp":  12,
+                                    "battery_mah":  5000,
+                                    "charging_w":  60,
+                                    "network_5g":  true,
+                                    "os":  "One UI 8.5"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.samsung.com/sa_en/smartphones/galaxy-s26-ultra/compare/",
+                                                    "https://www.gsmarena.com/samsung_galaxy_s26_ultra_5g-14320.php"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "battery 5000mAh and 60W from GSMArena review; Samsung page lacks them"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881629",
+                      "Product_Name":  "สมาร์ทโฟน Samsung Galaxy S26 Ultra (12+256GB) Sky Blue (5G)",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "8806097881629",
+                                    "chipset":  "Snapdragon 8 Elite Gen 5",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.9,
+                                    "display_type":  "Dynamic AMOLED 2X",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  200,
+                                    "front_camera_mp":  12,
+                                    "battery_mah":  5000,
+                                    "charging_w":  60,
+                                    "network_5g":  true,
+                                    "os":  "One UI 8.5"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.samsung.com/sa_en/smartphones/galaxy-s26-ultra/compare/",
+                                                    "https://www.gsmarena.com/samsung_galaxy_s26_ultra_5g-14320.php"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "battery 5000mAh and 60W from GSMArena review; Samsung page lacks them"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520893607",
+                      "Product_Name":  "สมาร์ทโฟน Honor 600 Lite (8+256GB) Velvet Black (5G)",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6936520893607",
+                                    "chipset":  "Dimensity 7100 Elite",
+                                    "ram_gb":  8,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.6,
+                                    "display_type":  "AMOLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  108,
+                                    "front_camera_mp":  16,
+                                    "battery_mah":  6520,
+                                    "charging_w":  45,
+                                    "network_5g":  true,
+                                    "os":  "MagicOS 10"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.honor.com/sg/phones/honor-600-lite",
+                                                    "https://www.gsmarena.com/honor_600_lite-14522.php"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "chipset and front camera from GSMArena snippet; honor.com page lacks them"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412006",
+                      "Product_Name":  "สมาร์ทโฟน OPPO Reno16 (8+256GB) Dream Purple (5G)",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6942675412006",
+                                    "chipset":  "Snapdragon 7 Gen 4",
+                                    "ram_gb":  8,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.32,
+                                    "display_type":  "AMOLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  50,
+                                    "battery_mah":  6700,
+                                    "charging_w":  80,
+                                    "network_5g":  true,
+                                    "os":  "ColorOS 16"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.oppo.com/in/smartphones/series-reno/reno16/specs/",
+                                                    "https://www.oppo.com/th/articles/reno16-series/leading-budget-phone-for-long-battery-life-and-fast-charging-oppo-reno16/"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "front camera/size from OPPO India page; Thai page confirms 6.32in, 6700mAh, 80W"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048068",
+                      "Product_Name":  "สมาร์ทโฟน Samsung Galaxy A57 (12+256GB) Awesome Lilac 5G",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "8806099048068",
+                                    "chipset":  "Exynos 1680",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.7,
+                                    "display_type":  "Super AMOLED Plus",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  12,
+                                    "battery_mah":  5000,
+                                    "charging_w":  45,
+                                    "network_5g":  true,
+                                    "os":  "One UI 8.5"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.samsung.com/ae/business/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzapmea/",
+                                                    "https://www.gsmarena.com/samsung_galaxy_a57_5g-14379.php"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "charging 45W from GSMArena/Samsung FAQ (spec sheet gives no wattage); chipset name from GSMArena"
+                                ]
+                  }
+              ],
+    "not_found":  [
+
+                  ]
+}

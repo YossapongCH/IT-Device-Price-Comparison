@@ -1,0 +1,256 @@
+{
+ "collected_at": "2026-12-01T20:25:51+07:00",
+ "items": [
+  {
+   "Product_Code": "4711636497183",
+   "product_id": "4711636497183",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S14 D3407KA-OLED511WA Gray",
+   "Brand": "ASUS",
+   "Model": "90NB16P1-M000F0",
+   "Product_Group_ID": 1,
+   "Group_id": 1,
+   "specs": {
+    "product_code": "4711636497183",
+    "cpu": "AMD Ryzen AI 5 330",
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "display_size_inch": 14,
+    "gpu": "AMD Radeon Graphics",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1200",
+    "refresh_rate_hz": 60,
+    "weight_kg": 1.4,
+    "battery_wh": 70
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/th/p/asus-notebook-vivobook-s14-d3407ka-oled511wa-gray-a-4711636497183_zpxp7x?verify=1",
+     "https://www.jib.co.th/web/product/readProduct/84538"
+    ]
+   },
+   "notes": [
+    "refresh_rate_hz from JIB (not on BNN)",
+    "BNN marketing text says FHD+; spec table 1920x1200 used"
+   ]
+  },
+  {
+   "Product_Code": "9S7-14T235-281",
+   "product_id": "9S7-14T235-281",
+   "Product_Name": "โน๊ตบุ๊ค MSI Prestige 14 Flip AI+ 281THY The Starry Night",
+   "Brand": "MSI",
+   "Model": "Night-281THY",
+   "Product_Group_ID": 1,
+   "Group_id": 1,
+   "specs": {
+    "product_code": "9S7-14T235-281",
+    "cpu": "Intel Core Ultra X9 378H",
+    "ram_gb": 32,
+    "storage_gb": 1024,
+    "display_size_inch": 14,
+    "gpu": "Intel Arc B390 Graphics",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1200",
+    "refresh_rate_hz": null,
+    "weight_kg": 1.37,
+    "battery_wh": 81
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/th/p/msi-notebook-prestige-14-flip-ai-281thy-starry-night-i-9s7-14t235-281_dynk6w?verify=1",
+     "https://storage-asset.msi.com/specSheet/th/bnp/Prestige%2014%20Flip%20AI%2B%20The%20Starry%20Night-281THY.pdf"
+    ]
+   },
+   "notes": [
+    "refresh_rate_hz not found on BNN, MSI TH spec sheet, JIB, Advice",
+    "MSI spec sheet names GPU 'Intel Arc GPU B390'; BNN value kept",
+    "round 2: gpu corrected per validator report"
+   ]
+  },
+  {
+   "Product_Code": "9S7-15A341-232",
+   "product_id": "9S7-15A341-232",
+   "Product_Name": "โน๊ตบุ๊ค MSI Prestige 16 AI+ Evo B2VMG-232TH Stellar Gray",
+   "Brand": "MSI",
+   "Model": "Prestige 16 AI+ Evo B2VMG-232TH",
+   "Product_Group_ID": 1,
+   "Group_id": 1,
+   "specs": {
+    "product_code": "9S7-15A341-232",
+    "cpu": "Intel Core Ultra 7 258V",
+    "ram_gb": 32,
+    "storage_gb": 512,
+    "display_size_inch": 16,
+    "gpu": "Intel Arc 140V Graphics",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "3840x2400",
+    "refresh_rate_hz": null,
+    "weight_kg": 1.5,
+    "battery_wh": 99.9
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/th/p/msi-notebook-prestige-16-ai-evo-b2vmg-232th-stellar-gray-9s7-15a341-232_dynve6?verify=1",
+     "https://storage-asset.msi.com/specSheet/th/bnp/Prestige%2016%20AI%2B%20Evo%20B2VMG-232TH.pdf",
+     "https://www.jib.co.th/web/product/readProduct/85790"
+    ]
+   },
+   "notes": [
+    "refresh_rate_hz not found on BNN, MSI TH spec sheet, JIB (family-page value not used)",
+    "storage_type PCIe 4.0 from MSI sheet/JIB",
+    "MSI spec sheet names GPU 'Intel Arc 140V GPU'; BNN value kept",
+    "round 2: gpu corrected per validator report"
+   ]
+  },
+  {
+   "Product_Code": "199275064623",
+   "product_id": "199275064623",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 15IWC11-83RR003UTA Luna Gray",
+   "Brand": "LENOVO",
+   "Model": "83RR003UTA",
+   "Product_Group_ID": 1,
+   "Group_id": 1,
+   "specs": {
+    "product_code": "199275064623",
+    "cpu": "Intel Core 3 304",
+    "ram_gb": 8,
+    "storage_gb": 512,
+    "display_size_inch": 15.3,
+    "gpu": "Intel Graphics",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1200",
+    "refresh_rate_hz": 60,
+    "weight_kg": 1.59,
+    "battery_wh": 50
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/th/p/lenovo-notebook-ideapad-slim-3-15iwc11-83rr003uta-grey-199275064623_dm5kl1?verify=1"
+    ]
+   },
+   "notes": [
+    "BNN FAQ says 15.6 inch; spec table 15.3 used"
+   ]
+  },
+  {
+   "Product_Code": "199276812964",
+   "product_id": "199276812964",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 14IWC11-83RQ0078TA Luna Gray",
+   "Brand": "LENOVO",
+   "Model": "83RQ0078TA",
+   "Product_Group_ID": 1,
+   "Group_id": 1,
+   "specs": {
+    "product_code": "199276812964",
+    "cpu": "Intel Core 5 320",
+    "ram_gb": 8,
+    "storage_gb": 512,
+    "display_size_inch": 14,
+    "gpu": "Intel Graphics",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1200",
+    "refresh_rate_hz": 60,
+    "weight_kg": 1.39,
+    "battery_wh": 50
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/th/p/lenovo-notebook-ideapad-slim-3-15iwc11-83rq0078ta-luna-grey-199276812964_zj12nw?verify=1"
+    ]
+   },
+   "notes": [
+    "BNN URL slug says 15iwc11 but page title/SKU is 14IWC11-83RQ0078TA"
+   ]
+  },
+  {
+   "Product_Code": "4711636685535",
+   "product_id": "4711636685535",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming F16 FX607VJR-TU297W Mecha Gray",
+   "Brand": "ASUS",
+   "Model": "90NR0MZ6-M00K50",
+   "Product_Group_ID": 1,
+   "Group_id": 1,
+   "specs": {
+    "product_code": "4711636685535",
+    "cpu": "Intel Core 5 205H",
+    "ram_gb": 8,
+    "storage_gb": 512,
+    "display_size_inch": 16,
+    "gpu": "NVIDIA GeForce RTX 3050",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1200",
+    "refresh_rate_hz": 144,
+    "weight_kg": 2.2,
+    "battery_wh": 56
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/th/p/asus-notebook-tuf-gaming-f16-fx607vjr-tu297w-mecha-gray-4711636685535_z7g01w?verify=1"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "Product_Code": "4711636562027",
+   "product_id": "4711636562027",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S16 S3607AA-OLED503WA Gray",
+   "Brand": "ASUS",
+   "Model": "90NB1732-M00720",
+   "Product_Group_ID": 1,
+   "Group_id": 1,
+   "specs": {
+    "product_code": "4711636562027",
+    "cpu": "Intel Core Ultra 5 325",
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "display_size_inch": 16,
+    "gpu": "Intel Graphics",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1200",
+    "refresh_rate_hz": 60,
+    "weight_kg": 1.7,
+    "battery_wh": 70
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/th/p/asus-notebook-vivobook-s16-s3607aa-oled503wa-gray-4711636562027_d2lgy2?verify=1",
+     "https://www.jib.co.th/web/product/readProduct/85599"
+    ]
+   },
+   "notes": [
+    "refresh_rate_hz from JIB (not on BNN)"
+   ]
+  },
+  {
+   "Product_Code": "4711636219914",
+   "product_id": "4711636219914",
+   "Product_Name": "โน๊ตบุ๊ค Asus ExpertBook P5 P5405CSA-NZ0320WS Gray",
+   "Brand": "ASUS",
+   "Model": "P5405CSA-NZ0320WS",
+   "Product_Group_ID": 1,
+   "Group_id": 1,
+   "specs": {
+    "product_code": "4711636219914",
+    "cpu": "Intel Core Ultra 5 226V",
+    "ram_gb": 16,
+    "storage_gb": 1024,
+    "display_size_inch": 14,
+    "gpu": "Intel Arc 130V Graphics",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "2560x1600",
+    "refresh_rate_hz": 144,
+    "weight_kg": 1.27,
+    "battery_wh": 63
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/th/p/asus-notebook-expertbook-p5405csa-nz0320ws-grey-4711636219914_dn8jyl?verify=1",
+     "https://www.jib.co.th/web/product/readProduct/80035"
+    ]
+   },
+   "notes": [
+    "refresh_rate_hz from JIB (not on BNN)"
+   ]
+  }
+ ],
+ "not_found": []
+}

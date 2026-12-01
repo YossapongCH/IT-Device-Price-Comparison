@@ -1,0 +1,182 @@
+{
+  "collected_at": "2026-12-01T11:57:46+07:00",
+  "items": [
+    {
+      "Product_Code": "4711636494007",
+      "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A16 FA608UHI-TU124W Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636494007",
+        "cpu": "AMD Ryzen 7 260",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5050 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": 144,
+        "weight_kg": 2.2,
+        "battery_wh": 90
+      },
+      "sources": { "specs": ["https://www.bnn.in.th/en/p/notebook/gaming-notebook/asus-gaming-notebook/asus-notebook-tuf-gaming-a16-fa608uhi-tu124w-gray-a-4711636494007_zj1vp5"] },
+      "notes": ["Model column is ASUS part number 90NR0KS1-M009F0; bnn page for this Product_Code is FA608UHI-TU124W (matches Product_Name)"]
+    },
+    {
+      "Product_Code": "199274108243",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16IPH11-83S6001GTA Luna Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199274108243",
+        "cpu": "Intel Core Ultra 5 325",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 16.0,
+        "gpu": "Intel Graphics",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": 60,
+        "weight_kg": 1.69,
+        "battery_wh": 60
+      },
+      "sources": { "specs": [
+        "https://www.bnn.in.th/th/p/notebook/thin-light-notebook/lenovo-thin-light-notebook/lenovo-notebook-ideapad-slim-5-16iph11-83s6001gta-luna-grey-199274108243_zgex9v",
+        "https://psref.lenovo.com/Detail/IdeaPad/IdeaPad_Slim_5_16IPH11?M=83S6001GTA"
+      ] },
+      "notes": ["PSREF EAN 199274108243 matches; WUXGA OLED 60Hz; weight is PSREF 'starting at' 1.69 kg (bnn 1.69 Kg)"]
+    },
+    {
+      "Product_Code": "4711636545112",
+      "Product_Name": "โน๊ตบุ๊ค Asus Zenbook S14 UX5406AA-SW943WA White",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636545112",
+        "cpu": "Intel Core Ultra 9 386H",
+        "ram_gb": 32,
+        "storage_gb": 512,
+        "display_size_inch": 14.0,
+        "gpu": "Intel Graphics",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2880x1800",
+        "refresh_rate_hz": 120,
+        "weight_kg": 1.2,
+        "battery_wh": 77
+      },
+      "sources": { "specs": [
+        "https://www.bnn.in.th/th/p/notebook/thin-light-notebook/asus-thin-light-notebook/asus-notebook-zenbook-s-14-ux5406aa-sw943wa-white-4711636545112_d5o303",
+        "https://www.jib.co.th/web/product/readProduct/85650"
+      ] },
+      "notes": ["Model column is ASUS part number 90NB16Q2-M00H80; bnn page for Product_Code is UX5406AA-SW943WA", "refresh 120Hz from bnn feature text + JIB spec (not in bnn spec table)"]
+    },
+    {
+      "Product_Code": "4711636595667",
+      "Product_Name": "โน๊ตบุ๊ค Asus Zenbook S16 UM5606GA-SR929WA Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636595667",
+        "cpu": "AMD Ryzen AI 9 465",
+        "ram_gb": 32,
+        "storage_gb": 512,
+        "display_size_inch": 16.0,
+        "gpu": "AMD Radeon 880M Graphics",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2880x1800",
+        "refresh_rate_hz": 120,
+        "weight_kg": 1.5,
+        "battery_wh": 83
+      },
+      "sources": { "specs": [
+        "https://www.bnn.in.th/en/p/notebook/thin-light-notebook/asus-thin-light-notebook/asus-notebook-zenbook-s16-um5606ga-sr929wa-gray-a-4711636595667_zwg9wp",
+        "https://www.jib.co.th/web/product/readProduct/85306",
+        "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/ryzen-ai-400-series-qrg.pdf"
+      ] },
+      "notes": ["Model column is ASUS part number 90NB17H6-M00MP0", "bnn/JIB list GPU only as 'AMD Radeon Graphics'; iGPU name Radeon 880M taken from AMD Ryzen AI 400 quick reference guide for Ryzen AI 9 465", "bnn description text says 14 inch but spec table/JIB say 16.0 inch touch OLED; used 16.0"]
+    },
+    {
+      "Product_Code": "4711636566650",
+      "Product_Name": "โน๊ตบุ๊ค Asus ExpertBook P3 P3606CCA-MB0204WS Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636566650",
+        "cpu": "Intel Core Ultra 5 225H",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 16.0,
+        "gpu": "Intel Graphics",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": 60,
+        "weight_kg": 1.84,
+        "battery_wh": 70
+      },
+      "sources": { "specs": [
+        "https://www.bnn.in.th/th/p/notebook/thin-light-notebook/asus-thin-light-notebook/asus-notebook-expertbook-p3-p3606cca-mb0204ws-grey-4711636566650_dx9jx1",
+        "https://www.jib.co.th/web/product/readProduct/86449"
+      ] },
+      "notes": ["Model column is ASUS part number 90NX0AL2-M00760", "refresh 60Hz from JIB (bnn does not state)"]
+    },
+    {
+      "Product_Code": "4711636648752",
+      "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A18 FA808UH-S9096W Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636648752",
+        "cpu": "AMD Ryzen 7 260",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 18.0,
+        "gpu": "NVIDIA GeForce RTX 5050 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2560x1600",
+        "refresh_rate_hz": 240,
+        "weight_kg": 2.6,
+        "battery_wh": 90
+      },
+      "sources": { "specs": [
+        "https://www.bnn.in.th/en/p/notebook/gaming-notebook/asus-gaming-notebook/asus-notebook-tuf-gaming-a18-fa808uh-s9096w-gray-a-4711636648752_zo7xe6",
+        "https://www.jib.co.th/web/product/readProduct/86245"
+      ] },
+      "notes": ["bnn spec table says 240Hz but bnn FAQ says 144Hz; JIB spec says 240Hz -> used 240"]
+    },
+    {
+      "Product_Code": "9S7-262223-249",
+      "Product_Name": "โน๊ตบุ๊ค MSI Prestige 16 AI+ C3MG-249TH Platinum Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "9S7-262223-249",
+        "cpu": "Intel Core Ultra 9 386H",
+        "ram_gb": 32,
+        "storage_gb": 1024,
+        "display_size_inch": 16.0,
+        "gpu": "Intel Graphics",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2880x1800",
+        "refresh_rate_hz": 120,
+        "weight_kg": 1.59,
+        "battery_wh": 81
+      },
+      "sources": { "specs": ["https://www.bnn.in.th/en/p/notebook/thin-light-notebook/msi-thin-light-notebook/msi-notebook-prestige-16-ai-c3mg-249th-platinum-gray-9s7-262223-249_zj1075"] },
+      "notes": ["MSI TH store mentions a 'test configuration' with Core Ultra X7 358H for C3MG series; bnn and Advice list Core Ultra 9 386H for -249TH -> used bnn"]
+    },
+    {
+      "Product_Code": "199276133021",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo LOQ 15AHP11-83TN005RTA Luna Grey",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199276133021",
+        "cpu": "AMD Ryzen 7 250",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 15.3,
+        "gpu": "NVIDIA GeForce RTX 5050 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": 165,
+        "weight_kg": 2.1,
+        "battery_wh": 60
+      },
+      "sources": { "specs": ["https://psref.lenovo.com/Detail/LOQ/LOQ_15AHP11?M=83TN005RTA"] },
+      "notes": ["bnn page not found; Lenovo PSREF model page (EAN 199276133021 matches, Thailand)", "weight is PSREF 'starting at 2.1 kg'"]
+    }
+  ],
+  "not_found": []
+}

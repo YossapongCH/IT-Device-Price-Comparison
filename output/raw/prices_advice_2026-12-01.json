@@ -1,0 +1,32 @@
+{
+  "collected_at": "2026-12-01",
+  "shop": "Advice",
+  "items": [
+    { "Product_Code": "199274295318", "Advice_Price": null, "sources": {},
+      "notes": ["Advice site search (15AGP11 / Legion 5) lists only 83Q6005BTA Glacier White, not 83Q6001MTA Black - not sold"] },
+    { "Product_Code": "821844723197", "Advice_Price": null, "sources": {},
+      "notes": ["Product page https://www.advice.co.th/product/notebook-gaming/notebook-gaming-hp/notebook-hp-hyperx-omen-16-ap1022ax-shadow-black- shows 'sold out' (no price); not in 'OMEN 16' search results"] },
+    { "Product_Code": "196388720286", "Advice_Price": 59490,
+      "sources": {"Advice_Price": "https://www.advice.co.th/product/notebook/notebook-ms-surface/notebook-microsoft-surface-laptop-13-8in-m10-16-512-ep2-59033-platinum"},
+      "notes": ["Online price 59,490 (list 60,990)"] },
+    { "Product_Code": "4711636662949", "Advice_Price": 145990,
+      "sources": {"Advice_Price": "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-proart-p16-h7606wx-se912wa-nano-black-"},
+      "notes": ["Online price 145,990 (list 164,990)"] },
+    { "Product_Code": "5103250021WH", "Advice_Price": 48099,
+      "sources": {"Advice_Price": "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-n5-16plus512gb-misty-white"},
+      "notes": ["Online price 48,099 (list 69,999)"] },
+    { "Product_Code": "8806099235291", "Advice_Price": null, "sources": {},
+      "notes": ["Fold8 Ultra 12+512GB only in Violet Shadow (74,500); Cream only in 12+256GB (66,800) - exact variant not sold"] },
+    { "Product_Code": "6932554484187", "Advice_Price": 39320,
+      "sources": {"Advice_Price": "https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17-ultra-16plus512gb-black"},
+      "notes": ["Online price 39,320 (list 44,990)"] },
+    { "Product_Code": "6942711313915", "Advice_Price": 23490,
+      "sources": {"Advice_Price": "https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-12-quot-wi-fi-8plus256gb-huawei-matepad-air-airy-blue"},
+      "notes": ["Online price 23,490 (list 29,990)"] },
+    { "Product_Code": "195950643992", "Advice_Price": 34290,
+      "sources": {"Advice_Price": "https://www.advice.co.th/product/iphone/iphone-17/apple-iphone-17-256gb-mist-blue-mg6l4zp-a-"},
+      "notes": ["Online price 34,290 (list 34,900); extra 500 off with coupon code not applied"] },
+    { "Product_Code": "195949822872", "Advice_Price": null, "sources": {},
+      "notes": ["Advice search 'iPhone 16 256GB' lists only 512GB Ultramarine and 128GB White - 256GB Black not sold"] }
+  ]
+}

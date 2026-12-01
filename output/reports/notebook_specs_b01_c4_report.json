@@ -1,0 +1,18 @@
+{
+  "data_file": "output/raw/notebook_specs_b01_c4.json",
+  "checked_at": "2026-12-01T04:39:31+07:00",
+  "round": 1,
+  "passed": ["199274108250", "4711636487689", "4711636399845", "4711474993595", "DC15250I5162", "4711636520720", "4711636637466"],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "Round 1: 7 items checked, all passed. Pages opened for this file: 1. bnn Strix G16 G614PP-TS138W confirms 'AMD Ryzen 9 8940HX', RTX 5070 Laptop, 16GB, 1TB M.2 NVMe PCIe 4.0, '2.5K (2560x1600, WQXGA) IPS, @300Hz', 2.50 kg, 90Wh."
+  ],
+  "warnings": [
+    "199274108250, 4711636399845: gpu is the generic 'AMD Radeon Graphics' as listed on BNN. The collector notes that other retailers name 199274108250's chip 'AMD Radeon 820M'. A specific name such as 'AMD Radeon 820M Graphics' would be more consistent with the other files, but the current value is not wrong.",
+    "4711474993595: refresh_rate_hz and battery_wh are null (nullable; BNN and JIB list only '4-cell', and store.acer.com timed out).",
+    "4711636637466: cpu 'AMD Ryzen AI Max+ 392' uses the same spelling style as 'AMD Ryzen AI Max+ 388' in c2. Consistent.",
+    "DC15250I5162: storage_type 'SSD M.2 PCIe NVMe' has no PCIe generation. Acceptable for a nullable field.",
+    "cpu values not in reference/cpu_benchmark.csv (newer than the file): AMD Ryzen AI 5 330, AMD Ryzen 7 260, AMD Ryzen AI 7 445, Intel Core Ultra X7 358H, Intel Core i5-1334U, AMD Ryzen 9 8940HX, AMD Ryzen AI Max+ 392."
+  ]
+}

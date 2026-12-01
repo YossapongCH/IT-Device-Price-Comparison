@@ -1,0 +1,28 @@
+{
+  "collected_at": "2026-12-01",
+  "shop": "jaymart.co.th",
+  "items": [
+    { "Product_Code": "199274295318", "Jaymart_Price": null, "sources": {},
+      "notes": ["not_found: jaymartstore.com search 'legion' = 0 results; 'lenovo' returns only unrelated accessories"] },
+    { "Product_Code": "821844723197", "Jaymart_Price": null, "sources": {},
+      "notes": ["not_found: search 'omen' lists only old HP OMEN 16-c0125AX / 16-c0128AX / 16-b0071TX; 'hyperx' = 0 results"] },
+    { "Product_Code": "196388720286", "Jaymart_Price": null, "sources": {},
+      "notes": ["not_found: search 'surface' returns no Microsoft Surface products (only unrelated accessories/speakers)"] },
+    { "Product_Code": "4711636662949", "Jaymart_Price": null, "sources": {},
+      "notes": ["not_found: search 'proart' = 0 results"] },
+    { "Product_Code": "5103250021WH", "Jaymart_Price": null, "sources": {},
+      "notes": ["not_found: search 'find n5' = 0 results"] },
+    { "Product_Code": "8806099235291", "Jaymart_Price": null, "sources": {},
+      "notes": ["variant_missing: search 'fold8' lists only Galaxy Z Fold8 Ultra 5G 12/256GB (69,900) and Galaxy Z Fold8 12/512GB (69,900); no Fold8 Ultra 12/512GB Cream. Earlier snippet URL 3G76OMmpoXRssn2cPebCL5DXaz3 now 404"] },
+    { "Product_Code": "6932554484187", "Jaymart_Price": null, "sources": {},
+      "notes": ["not_found: search 'xiaomi 17' lists only Xiaomi 17T / 17T Pro, no Xiaomi 17 Ultra"] },
+    { "Product_Code": "6942711313915", "Jaymart_Price": null, "sources": {},
+      "notes": ["not_found: search 'matepad' lists MatePad 12X / Pro Max / 11 / 11.5 / Mini / SE 11, no MatePad Air"] },
+    { "Product_Code": "195950643992", "Jaymart_Price": 34900,
+      "sources": { "Jaymart_Price": "https://jaymartstore.com/products/32XLYxTCZ1toDAkRktWfHEsKcKF" },
+      "notes": ["out_of_stock", "Apple iPhone 17 256GB, colour option มิสต์บลู (Mist Blue) SKU 1010029611000241, price 34900, stock 0 (page shows สินค้าหมด); verified in browser"] },
+    { "Product_Code": "195949822872", "Jaymart_Price": null, "sources": {},
+      "notes": ["not_found: search 'iphone 16' lists only iPhone 16e 128GB/256GB, no iPhone 16 256GB Black"] }
+  ],
+  "site_note": "jaymart.co.th is the corporate site; prices come from the Jaymart retail store jaymartstore.com, read in the built-in browser."
+}

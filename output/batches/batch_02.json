@@ -1,0 +1,525 @@
+{
+ "batch": 2,
+ "items": [
+  {
+   "Product_Code": "4711636494007",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A16 FA608UHI-TU124W Gray",
+   "Model": "90NR0KS1-M009F0",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675410347",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+256GB) Dream Purple (5G)",
+   "Model": "OPPO Reno16F (8+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675410200",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+256GB) Twilight Violet (5G)",
+   "Model": "OPPO Reno16F (8+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675411986",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (8+256GB) Pop White (5G)",
+   "Model": "OPPO Reno16 (8+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199274108243",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16IPH11-83S6001GTA Luna Gray",
+   "Model": "83S6001GTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636545112",
+   "Product_Name": "โน๊ตบุ๊ค Asus Zenbook S14 UX5406AA-SW943WA White",
+   "Model": "90NB16Q2-M00H80",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636595667",
+   "Product_Name": "โน๊ตบุ๊ค Asus Zenbook S16 UM5606GA-SR929WA Gray",
+   "Model": "90NB17H6-M00MP0",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636566650",
+   "Product_Name": "โน๊ตบุ๊ค Asus ExpertBook P3 P3606CCA-MB0204WS Gray",
+   "Model": "90NX0AL2-M00760",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099235376",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+512GB) Violet Shadow (5G)",
+   "Model": "Samsung Z Fold8 Ultra (12+512) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636648752",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A18 FA808UH-S9096W Gray",
+   "Model": "FA808UH-S9096W",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764457263",
+   "Product_Name": "สมาร์ทโฟน Realme 14 (12+512GB) Storm Titatium (5G)",
+   "Model": "Realme 14 (12+512) (5G) F+",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764457324",
+   "Product_Name": "สมาร์ทโฟน Realme 14 (12+512GB) Mecha Silver (5G)",
+   "Model": "Realme 14 (12+512) (5G) F+",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932204546616",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน vivo V80 (8+256GB) Starwish Purple 5G",
+   "Model": "vivo V80 (8+256GB) (5G) F+",
+   "Brand": "VIVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "9S7-262223-249",
+   "Product_Name": "โน๊ตบุ๊ค MSI Prestige 16 AI+ C3MG-249TH Platinum Gray",
+   "Model": "Prestige 16 AI+ C3MG-249TH",
+   "Brand": "MSI",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099235321",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+256GB) Cream (5G)",
+   "Model": "Samsung Z Fold8 Ultra (12+256) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099235444",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+256GB) Graphite (5G)",
+   "Model": "Samsung Z Fold8 Ultra (12+256) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675405176",
+   "Product_Name": "สมาร์ทโฟน OPPO Find X9s (12+256GB) Midnight Gray (5G)",
+   "Model": "Oppo Find X9s (12+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942103195143",
+   "Product_Name": "แท็บเล็ต Huawei MatePad Mini Wi-Fi (12+256GB) Spruce Green",
+   "Model": "Huawei MatePad Mini Wi-Fi (12+256GB)",
+   "Brand": "HUAWEI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675412037",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (12+256GB) Dream Purple (5G)",
+   "Model": "OPPO Reno16 (12+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947119774",
+   "Product_Name": "สมาร์ทโฟน Infinix GT 50 Pro (12+512GB) Black Abyss 5G",
+   "Model": "Infinix Gt 50 Pro (12+512) (5G) F+",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947119798",
+   "Product_Name": "สมาร์ทโฟน Infinix GT 50 Pro (12+512GB) Silver Glacier 5G",
+   "Model": "Infinix Gt 50 Pro (12+512) (5G) F+",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947119811",
+   "Product_Name": "สมาร์ทโฟน Infinix GT 50 Pro (12+512GB) Red Blaze 5G",
+   "Model": "Infinix Gt 50 Pro (12+512) (5G) F+",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276133021",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo LOQ 15AHP11-83TN005RTA Luna Grey",
+   "Model": "83TN005RTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276101686",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo LOQ 17IRX10-83JH00F5TA Luna Gray",
+   "Model": "83JH00F5TA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675411993",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (8+256GB) Twilight Violet (5G)",
+   "Model": "OPPO Reno16 (8+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675412013",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (12+256GB) Pop White (5G)",
+   "Model": "OPPO Reno16 (12+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6936520894451",
+   "Product_Name": "แท็บเล็ต Honor MagicPad 4 Wi-Fi (12+256GB) Gray",
+   "Model": "Honor Magic Pad 4 Wi-Fi (12+256GB)",
+   "Brand": "HONOR",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099048501",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy A57 (12+256GB) Awesome Gray 5G",
+   "Model": "Samsung A57 (12+256) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636163415",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S14 D3407HA-OLED714WA Gray",
+   "Model": "90NB16E1-M00750",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806097881131",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy S26 Ultra (12+512GB) Black (5G)",
+   "Model": "Samsung S26 Ultra (12+512) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806097881629",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy S26 Ultra (12+256GB) Sky Blue (5G)",
+   "Model": "Samsung S26 Ultra (12+256) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711474901613",
+   "Product_Name": "โน๊ตบุ๊ค Acer Nitro V 15 ANV15-A31-R6D6 Black",
+   "Model": "NH.U3NST.001",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636399852",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S16 D3607GA-OLED757WA Cool Silver",
+   "Model": "90NB17M2-M00600",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711474511447",
+   "Product_Name": "โน๊ตบุ๊ค Acer Predator Helios Neo 16S AI PHN16S-71-79S1 Black",
+   "Model": "NH.QX9ST.001",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276246295",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 14AMN8-82XN00ECTA Gray",
+   "Model": "82XN00ECTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "828132535951",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion Pro 5 16IAX10H-83F300D5TA Eclipse Black",
+   "Model": "83F300D5TA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "828143141226",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15IAX11-83VK00B4TA Eclipse Black",
+   "Model": "83VK004BTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6936520893607",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน Honor 600 Lite (8+256GB) Velvet Black (5G)",
+   "Model": "Honor 600 Lite (8+256GB) (5G) F+",
+   "Brand": "HONOR",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711474923240",
+   "Product_Name": "โน๊ตบุ๊ค Acer Swift Air 16 SFA16-61M-R5MZ Silver",
+   "Model": "NX.DHYST.002",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636520713",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G16 G614PM-TS238W Gray",
+   "Model": "90NR0KW7-M00C20",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636520690",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G16 G614PH-TS137W Eclipse Gray",
+   "Model": "90NR0KX7-M005U0",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675412006",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (8+256GB) Dream Purple (5G)",
+   "Model": "OPPO Reno16 (8+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099048068",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy A57 (12+256GB) Awesome Lilac 5G",
+   "Model": "Samsung A57 (12+256) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711474901729",
+   "Product_Name": "โน๊ตบุ๊ค Acer Nitro V 15 ANV15-A31-R1BT Black",
+   "Model": "NH.U3PST.002",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711474901668",
+   "Product_Name": "โน๊ตบุ๊ค Acer Nitro V 15 ANV15-A31-R13G Black",
+   "Model": "NH.U3PST.001",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675412020",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (12+256GB) Twilight Violet (5G)",
+   "Model": "OPPO Reno16 (12+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932169396974",
+   "Product_Name": "สมาร์ทโฟน OPPO A6s (8+256GB) Ice White (5G)",
+   "Model": "Oppo A6s (8+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932169396981",
+   "Product_Name": "สมาร์ทโฟน OPPO A6s (8+256GB) Cappuccino Brown (5G)",
+   "Model": "Oppo A6s (8+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806090599255",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Note 20 Ultra (12+256GB) Mystic Bronze (5G)",
+   "Model": "Samsung Note 20 Ultra (12+256) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806090599392",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Note 20 Ultra (12+256GB) Mystic Black (5G)",
+   "Model": "Samsung Note 20 Ultra (12+256) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  }
+ ],
+ "chunks": {
+  "specs_nb1": [
+   "4711636494007",
+   "199274108243",
+   "4711636545112",
+   "4711636595667",
+   "4711636566650",
+   "4711636648752",
+   "9S7-262223-249",
+   "199276133021"
+  ],
+  "specs_nb2": [
+   "199276101686",
+   "4711636163415",
+   "4711474901613",
+   "4711636399852",
+   "4711474511447",
+   "199276246295",
+   "828132535951",
+   "828143141226"
+  ],
+  "specs_nb3": [
+   "4711474923240",
+   "4711636520713",
+   "4711636520690",
+   "4711474901729",
+   "4711474901668"
+  ],
+  "specs_ph1": [
+   "6942675410347",
+   "6942675410200",
+   "6942675411986",
+   "8806099235376",
+   "6941764457263",
+   "6941764457324",
+   "6932204546616",
+   "8806099235321"
+  ],
+  "specs_ph2": [
+   "8806099235444",
+   "6942675405176",
+   "6942103195143",
+   "6942675412037",
+   "4894947119774",
+   "4894947119798",
+   "4894947119811",
+   "6942675411993"
+  ],
+  "specs_ph3": [
+   "6942675412013",
+   "6936520894451",
+   "8806099048501",
+   "8806097881131",
+   "8806097881629",
+   "6936520893607",
+   "6942675412006",
+   "8806099048068"
+  ],
+  "specs_ph4": [
+   "6942675412020",
+   "6932169396974",
+   "6932169396981",
+   "8806090599255",
+   "8806090599392"
+  ],
+  "prices_h1": [
+   "4711636494007",
+   "6942675410347",
+   "6942675410200",
+   "6942675411986",
+   "199274108243",
+   "4711636545112",
+   "4711636595667",
+   "4711636566650",
+   "8806099235376",
+   "4711636648752",
+   "6941764457263",
+   "6941764457324",
+   "6932204546616",
+   "9S7-262223-249",
+   "8806099235321",
+   "8806099235444",
+   "6942675405176",
+   "6942103195143",
+   "6942675412037",
+   "4894947119774",
+   "4894947119798",
+   "4894947119811",
+   "199276133021",
+   "199276101686",
+   "6942675411993"
+  ],
+  "prices_h2": [
+   "6942675412013",
+   "6936520894451",
+   "8806099048501",
+   "4711636163415",
+   "8806097881131",
+   "8806097881629",
+   "4711474901613",
+   "4711636399852",
+   "4711474511447",
+   "199276246295",
+   "828132535951",
+   "828143141226",
+   "6936520893607",
+   "4711474923240",
+   "4711636520713",
+   "4711636520690",
+   "6942675412006",
+   "8806099048068",
+   "4711474901729",
+   "4711474901668",
+   "6942675412020",
+   "6932169396974",
+   "6932169396981",
+   "8806090599255",
+   "8806090599392"
+  ]
+ }
+}

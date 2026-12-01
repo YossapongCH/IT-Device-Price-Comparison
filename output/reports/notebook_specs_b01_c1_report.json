@@ -1,0 +1,17 @@
+{
+  "data_file": "output/raw/notebook_specs_b01_c1.json",
+  "checked_at": "2026-12-01T04:39:31+07:00",
+  "round": 1,
+  "passed": ["199276134370", "199275064630", "199274168933", "199276663108", "199276028372", "4711636520683", "4711636520362", "4711636509060"],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "Round 1: 8 items checked, all passed. Pages opened for this file: 2. bnn Legion 5 83VK004BTA confirms 'Intel Core Ultra 7 251HX', '512GB SSD M.2 2242 PCIe 4.0x4 NVMe', 2560x1600 165Hz, 1.87 kg, 80Wh. JIB 85192 confirms GU606AX-TB082WA: Core Ultra 9 386H, 64GB, 1TB PCIe 4.0 NVMe, 2560x1600 240Hz OLED, RTX 5090, 1.95 kg, 90Wh."
+  ],
+  "warnings": [
+    "No cpu value in this file is in reference/cpu_benchmark.csv, which is older than these CPUs: AMD Ryzen 7 8745HX, Intel Core 7 350, Intel Core Ultra 5 325, Intel Core Ultra 5 322, Intel Core Ultra 7 251HX, Intel Core Ultra 9 386H. Accepted as page spelling.",
+    "4711636520683, 4711636509060: the only source is JIB (no BNN page). 4711636520683 was checked against JIB and matches. 4711636509060 (Zephyrus Duo 16) was not opened. Its values (2048GB PCIe 5.0, 2880x1800 120Hz, 2.82 kg) are plausible but come from one shop only.",
+    "199276663108 (Eclipse Black, 1.87 kg) and 199276663566 in c2 (Glacier White, 1.93 kg) are the same Legion 5 15IAX11 config with different weights. Both values match their own BNN pages, so the difference is the shop's data, not a collection error.",
+    "199276134370: the Fact Table Model (83LT002YTA) differs from Product_Name/Product_Code (83LT009CTA). The specs follow the 83LT009CTA page. Master-file issue; must not be edited."
+  ]
+}

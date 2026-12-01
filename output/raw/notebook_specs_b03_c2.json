@@ -1,0 +1,246 @@
+{
+ "collected_at": "2026-12-01T20:27:32+07:00",
+ "items": [
+  {
+   "Product_Code": "4711636584173",
+   "product_id": "4711636584173",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S14 S5406SA-OLED549WA Silver",
+   "Brand": "ASUS",
+   "Model": "90NB15R9-M00NH0",
+   "Group_id": 1,
+   "Product_Group_ID": 1,
+   "specs": {
+    "product_code": "4711636584173",
+    "cpu": "Intel Core Ultra 5 226V",
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "display_size_inch": 14,
+    "gpu": "Intel Arc Graphics",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1200",
+    "refresh_rate_hz": 60,
+    "weight_kg": 1.3,
+    "battery_wh": 75
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/notebook/thin-light-notebook/asus-thin-light-notebook/asus-notebook-vivobook-s14-s5406sa-oled549wa-silver-4711636584173_zo7e5k",
+     "https://www.jib.co.th/web/product/readProduct/85607"
+    ]
+   },
+   "notes": [
+    "refresh_rate_hz from JIB (not on BNN)"
+   ]
+  },
+  {
+   "Product_Code": "4711636380713",
+   "product_id": "4711636380713",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S14 S3407CA-LY530WA Gray",
+   "Brand": "ASUS",
+   "Model": "90NB16J2-M008T0",
+   "Group_id": 1,
+   "Product_Group_ID": 1,
+   "specs": {
+    "product_code": "4711636380713",
+    "cpu": "Intel Core Ultra 5 225H",
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "display_size_inch": 14,
+    "gpu": "Intel Graphics",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1200",
+    "refresh_rate_hz": 60,
+    "weight_kg": 1.4,
+    "battery_wh": 70
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/notebook/thin-light-notebook/asus-thin-light-notebook/asus-notebook-vivobook-s14-s3407ca-ly530wa-gray-4711636380713_z31659",
+     "https://www.jib.co.th/web/product/readProduct/83145"
+    ]
+   },
+   "notes": [
+    "refresh_rate_hz from JIB (not on BNN)"
+   ]
+  },
+  {
+   "Product_Code": "4711474511478",
+   "product_id": "4711474511478",
+   "Product_Name": "โน๊ตบุ๊ค Acer Predator Helios Neo 16S AI PHN16S-71-529C Black",
+   "Brand": "ACER",
+   "Model": "NH.QX8ST.001",
+   "Group_id": 1,
+   "Product_Group_ID": 1,
+   "specs": {
+    "product_code": "4711474511478",
+    "cpu": "Intel Core Ultra 5 235HX",
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "display_size_inch": 16,
+    "gpu": "NVIDIA GeForce RTX 5050 Laptop",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "2560x1600",
+    "refresh_rate_hz": 240,
+    "weight_kg": 2.3,
+    "battery_wh": 76
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/acer-notebook-predator-helios-neo-16s-ai-phn16s-71-529c-black-4711474511478_zwglvp",
+     "https://notebookspec.com/notebook/14412-acer-predator-helios-neo-16s-ai-oled-phn16s-71-529c.html"
+    ]
+   },
+   "notes": [
+    "battery_wh from notebookspec (BNN says 4 Cell only)"
+   ]
+  },
+  {
+   "Product_Code": "4711721129500",
+   "product_id": "4711721129500",
+   "Product_Name": "โน๊ตบุ๊ค Acer Aspire A715-59G-70YV Black",
+   "Brand": "ACER",
+   "Model": "NH.DXUST.002",
+   "Group_id": 1,
+   "Product_Group_ID": 1,
+   "specs": {
+    "product_code": "4711721129500",
+    "cpu": "Intel Core 7 240H",
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "display_size_inch": 15.6,
+    "gpu": "NVIDIA GeForce RTX 3050",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1080",
+    "refresh_rate_hz": 144,
+    "weight_kg": 1.99,
+    "battery_wh": 54
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/notebook/thin-light-notebook/acer-thin-light-notebook/acer-notebook-gaming-aspire-a715-59g-70yv-black-4711721129500_z7gmy8"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "Product_Code": "DX13260C5016",
+   "product_id": "DX13260C5016",
+   "Product_Name": "โน๊ตบุ๊ค Dell XPS 13 DX13260C5016 Sky Blue",
+   "Brand": "DELL",
+   "Model": "DX13260C5016",
+   "Group_id": 1,
+   "Product_Group_ID": 1,
+   "specs": {
+    "product_code": "DX13260C5016",
+    "cpu": "Intel Core 5 320",
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "display_size_inch": 13.4,
+    "gpu": "Intel Graphics",
+    "storage_type": "SSD M.2 PCIe NVMe",
+    "display_resolution": "2560x1600",
+    "refresh_rate_hz": 120,
+    "weight_kg": 1.07,
+    "battery_wh": 52
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/dell-notebook-xps-13-dx13260c5016-sky-blue-dx13260c5016_zge56j",
+     "https://www.jib.co.th/web/product/readProduct/86740",
+     "https://www.dell.com/en-au/shop/cty/pdp/spd/xps13dx13260laptop"
+    ]
+   },
+   "notes": [
+    "CONFLICT: values kept from BNN. JIB (readProduct/86740), Advice (A0184829) for same code and dell.com/en-my XPS13DX13260 give display_resolution 2560x1600 and battery 52Wh (BNN: 2560x1440, 40Wh) - please verify",
+    "gpu: BNN says Intel UHD Graphics; JIB/Advice/Dell say Intel Graphics",
+    "weight: BNN 1.07, JIB 1.00",
+    "round 2: display_resolution, battery_wh, gpu corrected per validator report"
+   ]
+  },
+  {
+   "Product_Code": "9S7-26VL11-002",
+   "product_id": "9S7-26VL11-002",
+   "Product_Name": "โน๊ตบุ๊ค MSI Modern A16 LE J1M-002THY Gray",
+   "Brand": "MSI",
+   "Model": "J1M-002THY",
+   "Group_id": 1,
+   "Product_Group_ID": 1,
+   "specs": {
+    "product_code": "9S7-26VL11-002",
+    "cpu": "AMD Ryzen 7 170",
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "display_size_inch": 16,
+    "gpu": "AMD Radeon 680M Graphics",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1200",
+    "refresh_rate_hz": 60,
+    "weight_kg": 1.49,
+    "battery_wh": 58
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/notebook/thin-light-notebook/msi-thin-light-notebook/msi-notebook-modern-a16-le-j1m-002thy-gray-a-9s7-26vl11-002_zv43gk"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "Product_Code": "199273713905",
+   "product_id": "199273713905",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad 5 2-in-1 15AGP11-83UM0005TA Gray",
+   "Brand": "LENOVO",
+   "Model": "83UM0005TA",
+   "Group_id": 1,
+   "Product_Group_ID": 1,
+   "specs": {
+    "product_code": "199273713905",
+    "cpu": "AMD Ryzen AI 7 445",
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "display_size_inch": 15.3,
+    "gpu": "AMD Radeon Graphics",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1200",
+    "refresh_rate_hz": 60,
+    "weight_kg": 1.77,
+    "battery_wh": 60
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/lenovo-notebook-ideapad-5-2-in-1-15agp11-83um0005ta-grey-a-199273713905_dm5ell?verify=1"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "Product_Code": "4711636494014",
+   "product_id": "4711636494014",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A16 FA608UMI-TU167W Gray",
+   "Brand": "ASUS",
+   "Model": "A608UMI-TU167W",
+   "Group_id": 1,
+   "Product_Group_ID": 1,
+   "specs": {
+    "product_code": "4711636494014",
+    "cpu": "AMD Ryzen 7 260",
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "display_size_inch": 16,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop",
+    "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+    "display_resolution": "1920x1200",
+    "refresh_rate_hz": 144,
+    "weight_kg": 2.2,
+    "battery_wh": 90
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/notebook/gaming-notebook/asus-gaming-notebook/asus-notebook-tuf-gaming-a16-a608umi-tu167w-gray-a-4711636494014_d48v1w"
+    ]
+   },
+   "notes": []
+  }
+ ],
+ "not_found": []
+}

@@ -1,0 +1,514 @@
+{
+ "collected_at": "2026-12-01T12:00:00+07:00",
+ "shop": "It_City",
+ "items": [
+  {
+   "Product_Code": "4711636494007",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: search FA608UHI not found"
+   ]
+  },
+  {
+   "Product_Code": "6942675410347",
+   "It_City_Price": 18999,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686"
+   },
+   "notes": [
+    "out_of_stock; variant 8+256 Purple SKU CE1-007607"
+   ]
+  },
+  {
+   "Product_Code": "6942675410200",
+   "It_City_Price": 18999,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686"
+   },
+   "notes": [
+    "out_of_stock; variant 8+256 Violet SKU CE1-007608"
+   ]
+  },
+  {
+   "Product_Code": "6942675411986",
+   "It_City_Price": 21999,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685"
+   },
+   "notes": [
+    "out_of_stock; 8+256 Pop White SKU CE1-007597"
+   ]
+  },
+  {
+   "Product_Code": "199274108243",
+   "It_City_Price": 35990,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/(Notebook)-LENOVO-IDP-SLIM-5-16IPH11-83S6001GTA_PRD202606011603"
+   },
+   "notes": [
+    "stock 1"
+   ]
+  },
+  {
+   "Product_Code": "4711636545112",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: UX5406AA not found"
+   ]
+  },
+  {
+   "Product_Code": "4711636595667",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: UM5606GA not found"
+   ]
+  },
+  {
+   "Product_Code": "4711636566650",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: P3606CCA not found"
+   ]
+  },
+  {
+   "Product_Code": "8806099235376",
+   "It_City_Price": 77900,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025"
+   },
+   "notes": [
+    "Violet Shadow 12+512 SKU CE1-007682 stock 1"
+   ]
+  },
+  {
+   "Product_Code": "4711636648752",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: FA808UH not found"
+   ]
+  },
+  {
+   "Product_Code": "6941764457263",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: realme 14 not found"
+   ]
+  },
+  {
+   "Product_Code": "6941764457324",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: realme 14 not found"
+   ]
+  },
+  {
+   "Product_Code": "6932204546616",
+   "It_City_Price": 24999,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/VIVO-V80-6.59-AMOLED-144Hz-50MP-7200-mAh_PRD202610012757"
+   },
+   "notes": [
+    "Starwish Purple 8+256 SKU CE1-008055 stock 1"
+   ]
+  },
+  {
+   "Product_Code": "9S7-262223-249",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: C3MG-249TH not found"
+   ]
+  },
+  {
+   "Product_Code": "8806099235321",
+   "It_City_Price": 69900,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025"
+   },
+   "notes": [
+    "Cream 12+256 SKU CE1-007678 stock 1"
+   ]
+  },
+  {
+   "Product_Code": "8806099235444",
+   "It_City_Price": 69900,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025"
+   },
+   "notes": [
+    "out_of_stock; Graphite 12+256 SKU CE1-007677"
+   ]
+  },
+  {
+   "Product_Code": "6942675405176",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "wrong_variant: Find X9s on IT City only Sunset Orange 12+256 (31999, out_of_stock); Grey 12+256 not listed"
+   ]
+  },
+  {
+   "Product_Code": "6942103195143",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: MatePad Mini not found"
+   ]
+  },
+  {
+   "Product_Code": "6942675412037",
+   "It_City_Price": 24999,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685"
+   },
+   "notes": [
+    "out_of_stock; 12+256 Dream Purple SKU CE1-007601"
+   ]
+  },
+  {
+   "Product_Code": "4894947119774",
+   "It_City_Price": 19999,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494"
+   },
+   "notes": [
+    "Black Abyss 12+512 SKU CE1-007821 stock 1"
+   ]
+  },
+  {
+   "Product_Code": "4894947119798",
+   "It_City_Price": 19999,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494"
+   },
+   "notes": [
+    "out_of_stock; Silver Glacier 12+512 SKU CE1-007822"
+   ]
+  },
+  {
+   "Product_Code": "4894947119811",
+   "It_City_Price": 19999,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494"
+   },
+   "notes": [
+    "out_of_stock; Red Blaze 12+512 SKU CE1-007823"
+   ]
+  },
+  {
+   "Product_Code": "199276133021",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "wrong_variant: IT City sells LOQ 15AHP11-83TN005QTA, not 83TN005RTA"
+   ]
+  },
+  {
+   "Product_Code": "199276101686",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: 83JH00F5TA / LOQ 17IRX10 not found"
+   ]
+  },
+  {
+   "Product_Code": "6942675411993",
+   "It_City_Price": 21999,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685"
+   },
+   "notes": [
+    "out_of_stock; 8+256 Twilight Violet SKU CE1-007599"
+   ]
+  },
+  {
+   "Product_Code": "6942675412013",
+   "It_City_Price": 24999,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685"
+   },
+   "notes": [
+    "out_of_stock; 12+256 Pop White SKU CE1-007600"
+   ]
+  },
+  {
+   "Product_Code": "6936520894451",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: MagicPad 4 not found"
+   ]
+  },
+  {
+   "Product_Code": "8806099048501",
+   "It_City_Price": 20999,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/SAMSUNG-Galaxy-A57-5G-6.7-Super-AMOLED-Plus-120Hz_PRD202603011262"
+   },
+   "notes": [
+    "out_of_stock; Gray 12+256 SKU CE1-007387"
+   ]
+  },
+  {
+   "Product_Code": "4711636163415",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: D3407HA not found"
+   ]
+  },
+  {
+   "Product_Code": "8806097881131",
+   "It_City_Price": 51900,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/SAMSUNG-Galaxy-S26-Ultra-6.9-QHD%2B-200MP-5000-mAh_PRD202602011162"
+   },
+   "notes": [
+    "Black 12+512 SKU CE1-007311 stock 2"
+   ]
+  },
+  {
+   "Product_Code": "8806097881629",
+   "It_City_Price": 43900,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/SAMSUNG-Galaxy-S26-Ultra-6.9-QHD%2B-200MP-5000-mAh_PRD202602011162"
+   },
+   "notes": [
+    "Sky Blue 12+256 SKU CE1-007309 stock 1"
+   ]
+  },
+  {
+   "Product_Code": "4711474901613",
+   "It_City_Price": 36990,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/(Notebook-Gaming)-Acer-Nitro-V-15-ANV15-A31-R6D6_PRD202607012069"
+   },
+   "notes": [
+    "stock 2"
+   ]
+  },
+  {
+   "Product_Code": "4711636399852",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: D3607GA not found"
+   ]
+  },
+  {
+   "Product_Code": "4711474511447",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: PHN16S not found"
+   ]
+  },
+  {
+   "Product_Code": "199276246295",
+   "It_City_Price": 16990,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/By-Order-(Notebook)-LENOVO-IDP-SLIM-3-14AMN8-82XN00ECTA_PRD202607012075"
+   },
+   "notes": [
+    "preorder (By-Order); out of stock, no price shown",
+    "preorder",
+    "round2: price from product page per validator"
+   ]
+  },
+  {
+   "Product_Code": "828132535951",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: 83F300D5TA / 16IAX10H not found"
+   ]
+  },
+  {
+   "Product_Code": "828143141226",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: 83VK00 / 15IAX11 not found"
+   ]
+  },
+  {
+   "Product_Code": "6936520893607",
+   "It_City_Price": 13999,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/HONOR-600-LITE-(8%2B256GB)-6.6-108MP-6520-mAh_PRD202605011504"
+   },
+   "notes": [
+    "Velvet Black SKU CE1-007537 stock 2"
+   ]
+  },
+  {
+   "Product_Code": "4711474923240",
+   "It_City_Price": 37990,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/(Notebook)-ACER-Swift-Air-16-SFA16-61M-R5MZ_PRD202607011773"
+   },
+   "notes": [
+    "out_of_stock"
+   ]
+  },
+  {
+   "Product_Code": "4711636520713",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: G614PM not found"
+   ]
+  },
+  {
+   "Product_Code": "4711636520690",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: G614PH not found"
+   ]
+  },
+  {
+   "Product_Code": "6942675412006",
+   "It_City_Price": 21999,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685"
+   },
+   "notes": [
+    "out_of_stock; 8+256 Dream Purple SKU CE1-007598"
+   ]
+  },
+  {
+   "Product_Code": "8806099048068",
+   "It_City_Price": 20999,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/SAMSUNG-Galaxy-A57-5G-6.7-Super-AMOLED-Plus-120Hz_PRD202603011262"
+   },
+   "notes": [
+    "Violet(Lilac) 12+256 SKU CE1-007388 stock 1"
+   ]
+  },
+  {
+   "Product_Code": "4711474901729",
+   "It_City_Price": 42990,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/(Notebook-Gaming)-Acer-Nitro-V-15-ANV15-A31-R1BT_PRD202607012071"
+   },
+   "notes": [
+    "round2: in stock (1 left) per validator"
+   ]
+  },
+  {
+   "Product_Code": "4711474901668",
+   "It_City_Price": 40990,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/(Notebook-Gaming)-Acer-Nitro-V-15-ANV15-A31-R13G_PRD202607012070"
+   },
+   "notes": [
+    "stock 2"
+   ]
+  },
+  {
+   "Product_Code": "6942675412020",
+   "It_City_Price": 24999,
+   "It_City_Stock_Availability": "N",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685"
+   },
+   "notes": [
+    "out_of_stock; 12+256 Twilight Violet SKU CE1-007602"
+   ]
+  },
+  {
+   "Product_Code": "6932169396974",
+   "It_City_Price": 14999,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/OPPO-A6s-5G-8%2B128GB-7000mAh-50MP_PRD202603011297"
+   },
+   "notes": [
+    "White 8+256 SKU CE1-007398 stock 1"
+   ]
+  },
+  {
+   "Product_Code": "6932169396981",
+   "It_City_Price": 14999,
+   "It_City_Stock_Availability": "Y",
+   "sources": {
+    "It_City_Price": "https://www.itcity.in.th/product/OPPO-A6s-5G-8%2B128GB-7000mAh-50MP_PRD202603011297"
+   },
+   "notes": [
+    "Brown 8+256 SKU CE1-007397 stock 1"
+   ]
+  },
+  {
+   "Product_Code": "8806090599255",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: Note 20 Ultra not found"
+   ]
+  },
+  {
+   "Product_Code": "8806090599392",
+   "It_City_Price": null,
+   "It_City_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: Note 20 Ultra not found"
+   ]
+  }
+ ]
+}

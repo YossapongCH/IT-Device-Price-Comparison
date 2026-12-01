@@ -1,0 +1,15 @@
+{
+  "data_file": "output/raw/notebook_specs_b02_c3.json",
+  "checked_at": "2026-12-01T13:30:00+07:00",
+  "round": 1,
+  "passed": ["4711474923240", "4711636520713", "4711636520690", "4711474901729", "4711474901668"],
+  "failed": [],
+  "unresolved": [],
+  "history": ["รอบ 1: ผ่านทั้ง 5 สินค้า"],
+  "warnings": [
+    "Swift Air 16: bnn ยืนยัน Ryzen AI 5 330, 16/1TB, 1920x1200, 1.1kg, 50Wh; refresh null (ไม่ระบุ)",
+    "ROG Strix G16 G614PM: bnn ยืนยัน Ryzen 9 8940HX, RTX 5060, 2560x1600 300Hz, 2.5kg, 90Wh (FAQ ของ bnn ระบุ 'Intel Core HX' ขัดกับ spec หลัก ให้ถือตาม spec หลัก)",
+    "Nitro V 15 R1BT/R13G: ยืนยัน Ryzen 7 170 / Ryzen 5 150, RTX 5060, 1TB, 1920x1080 180Hz, 76Wh (R1BT จาก Advice) / 2.1kg; R13G battery 76 มาจาก Advice รหัส A0179680 (ไม่ได้เปิดเอง)",
+    "cpu ใหม่กว่า cpu_benchmark.csv (Ryzen 7 170 / Ryzen 5 150 ที่ grep เจอเป็นแค่ substring ของ 1700/1500) -> ผ่านตามกติกา"
+  ]
+}

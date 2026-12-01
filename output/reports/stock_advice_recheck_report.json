@@ -1,0 +1,49 @@
+{
+  "data_file": "output/raw/stock_advice_recheck.json",
+  "checked_at": "2026-12-01T12:01:53+07:00",
+  "round": 1,
+  "passed": [
+    "5103250021WH", "196388720286", "6942711307822", "4711636662949", "199276134370",
+    "199276663108", "199276028372", "4711636509060", "4711636530651", "4711636535243",
+    "4711377486040", "6942675411931", "199276028396", "196388335244", "6942711313915",
+    "199276133427", "4711636670982", "6932554484187", "6932204547705", "199273149674",
+    "199274108250", "6942711313908", "6932204520296", "6932554486341", "6932554486389",
+    "6942103165825", "8806099423865", "6942675410637", "6942675410217", "4711636399845",
+    "4711474993595", "DC15250I5162", "4711636520720", "4711636637466", "195950643992"
+  ],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "รอบ 1: ตรวจครบ 35/35 หน้า (N ทั้ง 2 + Y ทั้ง 33) ผ่านทั้งหมด; สต็อก Y/N ตรงหน้าเว็บทุกตัว; price_now ทั้ง 18 ตัว = ราคาเฉพาะออนไลน์ของ Advice (ไม่ใช่ราคาปกติ)"
+  ],
+  "price_now_check": {
+    "method": "เปิดหน้าสินค้า Advice ทั้ง 18 หน้าที่มี note price_now (render จริง 3 หน้า: ProArt P16, Legion Pro 5, ROG Strix G16; ที่เหลืออ่าน HTML หน้าเดียวกัน) เทียบ 'ราคาปกติ' vs 'ราคาเฉพาะออนไลน์'",
+    "result": "ทุก price_now ตรงกับราคาเฉพาะออนไลน์ -> note ถูกต้อง ไม่ตีกลับ ราคาที่สูงขึ้นจากรอบก่อนเป็นราคาออนไลน์ที่เปลี่ยนจริงบนเว็บ",
+    "items": [
+      {"Product_Code": "4711636662949", "name": "ASUS ProArt P16 H7606WX-SE912WA", "list": 164990, "online": 159990, "price_now": 159990, "earlier_validated": 145990},
+      {"Product_Code": "199276134370", "name": "Lenovo Legion Pro 5 16ADR10 83LT009CTA", "list": 88990, "online": 82990, "price_now": 82990, "earlier_validated": 67490},
+      {"Product_Code": "199276663108", "name": "Lenovo Legion 5 15IAX11 83VK004BTA", "list": null, "online": 70990, "price_now": 70990, "earlier_validated": 59290},
+      {"Product_Code": "199276028372", "name": "Lenovo Yoga 7 2-in-1 14IPH11 83TC0051TA", "list": 51990, "online": 45990, "price_now": 45990, "earlier_validated": 43490},
+      {"Product_Code": "4711636509060", "name": "ASUS ROG Zephyrus Duo 16 GX651AX-SR006WA", "list": null, "online": 235990, "price_now": 235990, "earlier_validated": 210990},
+      {"Product_Code": "4711636530651", "name": "ASUS ExpertBook P3 PM3606CHA-MB0173WS", "list": 44990, "online": 28990, "price_now": 28990, "earlier_validated": 27490},
+      {"Product_Code": "4711636535243", "name": "ASUS ROG Strix G18 G815LW-SA270W", "list": 149990, "online": 144990, "price_now": 144990, "earlier_validated": 136490},
+      {"Product_Code": "4711377486040", "name": "MSI Prestige N16 Flip AI+ C1XMT-202THY", "list": null, "online": 234990, "price_now": 234990, "earlier_validated": 225990},
+      {"Product_Code": "199276028396", "name": "Lenovo Yoga Pro 7 15ASH11 83W50006TA", "list": 76490, "online": 73990, "price_now": 73990, "earlier_validated": 70690},
+      {"Product_Code": "199276133427", "name": "Lenovo Legion 5 15AHP11 83Q70069TA", "list": 67990, "online": 63990, "price_now": 63990, "earlier_validated": 48790},
+      {"Product_Code": "4711636670982", "name": "ASUS TUF Gaming F16 FX610JM-TU036W", "list": null, "online": 59990, "price_now": 59990, "earlier_validated": 53990},
+      {"Product_Code": "199274108250", "name": "Lenovo IdeaPad Slim 5 16AKP10 83HY008UTA", "list": 38990, "online": 33990, "price_now": 33990, "earlier_validated": 28990},
+      {"Product_Code": "4711636399845", "name": "ASUS Vivobook S14 D3407GA-OLED719WA", "list": 43990, "online": 37990, "price_now": 37990, "earlier_validated": 33990},
+      {"Product_Code": "4711474993595", "name": "Acer Swift Go 16 AI SFG16-I71-708E", "list": null, "online": 42990, "price_now": 42990, "earlier_validated": 38990},
+      {"Product_Code": "DC15250I5162", "name": "Dell DC15250I5162", "list": 29990, "online": 25990, "price_now": 25990, "earlier_validated": 24990},
+      {"Product_Code": "4711636520720", "name": "ASUS ROG Strix G16 G614PP-TS138W", "list": null, "online": 76990, "price_now": 76990, "earlier_validated": 69990},
+      {"Product_Code": "4711636637466", "name": "ASUS TUF Gaming A14 FA401EA-RG048WA", "list": null, "online": 67990, "price_now": 67990, "earlier_validated": 63990},
+      {"Product_Code": "195950643992", "name": "Apple iPhone 17 256GB Mist Blue", "list": 34900, "online": 34490, "price_now": 34490, "earlier_validated": null}
+    ]
+  },
+  "warnings": [
+    "ราคาออนไลน์ Advice ของโน้ตบุ๊ก 17 ตัวขึ้นจริงจากรอบ prices_advice_b01_h1/h2 (บางตัว +15,000 ถึง +23%) ควรอัปเดต Advice_Price ด้วยค่า price_now ถ้าต้องการราคาปัจจุบัน (เป็นการตัดสินใจของ collector/orchestrator ไฟล์นี้เป็นไฟล์สต็อก)",
+    "list=null ในตาราง = หน้าเว็บแสดงเฉพาะ 'ราคาเฉพาะออนไลน์' ไม่มีราคาปกติขีดฆ่า",
+    "4711636520720 (ROG Strix G16) หน้าเว็บแสดง 'Extra Deal : 2,000' ใต้ราคาออนไลน์ 76,990 (ส่วนลดเพิ่มเงื่อนไขพิเศษ ไม่นับเป็นราคา)",
+    "สต็อก N ทั้ง 2 ตัว (6942675410217, 4711636520720) หน้าเว็บแสดงปุ่ม 'แจ้งเตือนฉันเมื่อมีสินค้า' จริง"
+  ]
+}

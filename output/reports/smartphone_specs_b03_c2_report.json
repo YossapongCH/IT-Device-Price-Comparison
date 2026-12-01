@@ -1,0 +1,18 @@
+{
+  "data_file": "output/raw/smartphone_specs_b03_c2.json",
+  "checked_at": "2026-12-01T22:17:00+07:00",
+  "round": 1,
+  "passed": ["195951419473", "6936520874491", "195950641103", "195950640908", "6932204547231", "6932204547255", "6932554426231", "6932554426163"],
+  "failed": [],
+  "unresolved": [],
+  "history": ["รอบ 1: ผ่าน 8 ไม่ผ่าน 0"],
+  "warnings": [
+    "195951419473: ram 12 / battery 4056 ตรง MacRumors (รุ่นมีถาดซิม); apple.com/th ยืนยัน A20 Pro, 6.3, 120Hz, 48/18MP, Nano-SIM + eSIM, iOS 27",
+    "195950641103, 195950640908: ram 12 / battery 4823 ตรงตัวเลขใน MacRumors 2026-09-10 แต่บทความไม่ระบุรุ่นซิมของ 17 Pro Max; ค่า eSIM-only 5088 ใน notes ไม่ได้ยืนยัน; ไม่ได้เปิดหน้า support.apple.com / Studio7",
+    "iPhone ทั้ง 3: charging_w (60/40) เป็นกำลังอะแดปเตอร์ที่ Apple แนะนำ ไม่ใช่กำลังชาร์จสูงสุดที่ประกาศ",
+    "6936520874491: ชื่อรุ่นเป็น LTE แต่ network_5g = true (collector อ้างว่า BNN/Advice มีแถบ 5G NR) ไม่ได้เปิดยืนยัน ควรเช็กซ้ำถ้ามีโอกาส",
+    "6932554426231, 6932554426163: display_type 'POLED' ตาม BNN แต่ collector พบว่า mi.com (snippet) ระบุ AMOLED ยังไม่ยืนยัน",
+    "V80 Lite, Xiaomi 17T, Honor Pad 10: ไม่ได้เปิดหน้าเว็บ (จำกัด 10 หน้า)",
+    "ไฟล์นี้มีช่อง Group_id เพิ่มจาก schema (ค่าตรงกับ Product_Group_ID ไม่กระทบข้อมูล)"
+  ]
+}

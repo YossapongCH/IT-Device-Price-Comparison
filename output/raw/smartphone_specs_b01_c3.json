@@ -1,0 +1,98 @@
+{
+  "collected_at": "2026-12-01T00:55:00+07:00",
+  "items": [
+    {
+      "Product_Code": "6942675410606",
+      "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Dream Purple (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942675410606",
+        "chipset": "Dimensity 7300 Energy",
+        "ram_gb": 8,
+        "storage_gb": 128,
+        "display_size_inch": 6.57,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 50,
+        "battery_mah": 7000,
+        "charging_w": 80,
+        "network_5g": true,
+        "os": "ColorOS 16"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-reno16f-8128-dream-purple-5g-6942675410606_zj1808",
+          "https://www.oppo.com/th/smartphones/series-reno/reno16-f/specs/"
+        ]
+      },
+      "notes": [
+        "BNN page title says 6,500 mAh but its spec table says 7,000 mAh; oppo.com/th specs: 7000 mAh typical (6850 rated) -> used 7000",
+        "BNN lists chipset as 'MediaTek Dimensity 7300'; oppo.com/th names it 'Dimensity 7300-Energy'",
+        "oppo.com/th lists OS as ColorOS 16.0 (BNN FAQ mentions ColorOS 16.1)"
+      ]
+    },
+    {
+      "Product_Code": "6942675410217",
+      "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+256GB) Pop White (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942675410217",
+        "chipset": "Dimensity 7300 Energy",
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "display_size_inch": 6.57,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 50,
+        "battery_mah": 7000,
+        "charging_w": 80,
+        "network_5g": true,
+        "os": "ColorOS 16"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-reno16f-8256-pop-white-5g-6942675410217_zew4j9",
+          "https://www.oppo.com/th/smartphones/series-reno/reno16-f/specs/"
+        ]
+      },
+      "notes": [
+        "Same model as 6942675410606; 8GB+256GB variant confirmed on oppo.com/th (8GB with 128/256GB options) and BNN listing URL",
+        "Battery 7000 mAh typical (6850 rated) per oppo.com/th"
+      ]
+    },
+    {
+      "Product_Code": "6932204538925",
+      "Product_Name": "สมาร์ทโฟน vivo X300 FE Photographer Kit (12+512GB) Luxe Black (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6932204538925",
+        "chipset": "Snapdragon 8 Gen 5",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.31,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 50,
+        "battery_mah": 6500,
+        "charging_w": 90,
+        "network_5g": true,
+        "os": "OriginOS 6"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/vivo-smartphone/vivo-smartphone-x300-fe-photographer-kit-12512gb-luxe-black-5g-6932204538925_zpxjmx",
+          "https://www.vivo.com/th/products/param/x300-fe"
+        ]
+      },
+      "notes": [
+        "Photographer Kit = phone + telephoto extender accessory; phone specs identical to X300 FE 12+512GB",
+        "Battery: BNN and vivo.com/th both state 6500 mAh (vivo page labels it rated, no separate typical value shown)",
+        "OS: vivo.com/th says OriginOS 6 based on Android 16; BNN says Android 16"
+      ]
+    }
+  ],
+  "not_found": []
+}

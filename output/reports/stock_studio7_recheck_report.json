@@ -1,0 +1,19 @@
+{
+  "data_file": "output/raw/stock_studio7_recheck.json",
+  "checked_at": "2026-12-01T12:14:17+07:00",
+  "round": 1,
+  "passed": ["195949822872", "195950643992"],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "รอบ 1: ตรวจครบ 2/2 สต็อก Y และ price_now ตรงหน้าเว็บ"
+  ],
+  "verified_on_page": {
+    "195949822872": "Y ok: iPhone 16 256GB Black แสดง '฿34,900 ฿33,000 -5% ราคาหลังหักส่วนลด'; ข้อมูลในหน้า sellingPrice 33000, srpPrice 34900, availableStock 1, isPreOrder false; ปุ่มหยิบใส่ตะกร้ากดได้ -> price_now 33000 ถูก",
+    "195950643992": "Y ok: iPhone 17 256GB Mist Blue แสดง '฿34,900 ฿34,400 -1% ราคาหลังหักส่วนลด'; sellingPrice 34400, srpPrice 34900, availableStock 46, isPreOrder false; ปุ่มหยิบใส่ตะกร้ากดได้ -> price_now 34400 ถูก"
+  },
+  "warnings": [
+    "ราคา 33,000 / 34,400 เป็นราคาขายจริงที่หน้าเว็บแสดงโดยไม่มีเงื่อนไข (ไม่ใช่ flash sale; flashSale = null) ใช้ทับราคา master ได้; ส่วนลด 'ช้อปด้วย QRCODE ลดเพิ่ม 200.-' มีเงื่อนไข ไม่นับ",
+    "195949822872 เหลือ availableStock 1 (ปุ่มรับที่ร้านใน 1 ชม. กดไม่ได้) อาจหมดเร็ว"
+  ]
+}

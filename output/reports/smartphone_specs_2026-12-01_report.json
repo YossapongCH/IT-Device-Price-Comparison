@@ -1,0 +1,20 @@
+{
+  "data_file": "output/raw/smartphone_specs_2026-12-01.json",
+  "checked_at": "2026-12-01T00:40:00+07:00",
+  "round": 2,
+  "passed": ["5103250021WH", "8806099235291", "6942711313915", "195950643992", "195949822872", "6932554484187"],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "รอบ 1: ผ่าน 5, ไม่ผ่าน 0, unresolved 1 (6932554484187 Xiaomi 17 Ultra - mi.com 403)",
+    "รอบ 2: re-check เฉพาะ 6932554484187 (collector re-sourced จาก BNN + droidsans) -> ผ่าน; รวม ผ่าน 6, ไม่ผ่าน 0, unresolved 0"
+  ],
+  "warnings": [
+    "6932554484187 Xiaomi 17 Ultra (round 2): BNN product page for exact SKU 6932554484187 confirms Snapdragon 8 Elite Gen 5, 16/512, 6.85in (spec table; BNN FAQ says 6.9), LTPO 120Hz, 200MP tele/50MP main/50MP UW, 50MP front, 6000mAh, 90W wired, 5G, HyperOS 3, Black. droidsans Thai launch article confirms 6.9in HyperRGB OLED, 1-120Hz, 6000mAh (typical), 90W, 50MP front, HyperOS 3. display_size_inch 6.85 (precise spec-table value) accepted over marketing 6.9. display_type 'LTPO OLED' combined from BNN 'LTPO' + droidsans 'OLED' - acceptable. main_camera_mp 200 = 200MP telephoto (highest-res rear camera per schema). Minor: BNN product images show Starlit Green while listing/spec says Black.",
+    "5103250021WH OPPO Find N5: verified vs oppo.com/th (8 Elite 7-core, 16+512, 8.12in AMOLED 120Hz, 50MP, 8MP, 5600 typ, 80W, ColorOS 15.0.1 -> 'ColorOS 15', 5G, Misty White listed). OK.",
+    "8806099235291 Galaxy Z Fold8 Ultra: Samsung AE page (256GB Cream URL) confirms chipset, 512GB=12GB RAM (FAQ), 8.0in Dynamic AMOLED 2X 120Hz, 200MP, 10MP front, 5000 typ, 5G, One UI 9. charging_w 45 comes only from SamMobile (Samsung states no wattage) - accepted as non-manufacturer source. Note: SamMobile article text names the chip 'Snapdragon 8 Elite Gen 3 for Galaxy' (likely typo); Samsung official 'Gen 5' used. Source spec URL is the 256GB SKU page, not 512GB.",
+    "6942711313915 Huawei MatePad Air (tablet, Product_Group_ID 2 = Smartphone/Tablet OK): Huawei TH page confirms 8+256, 12in OLED, 50/12MP, 10100 typ, 66W, Wi-Fi only, HarmonyOS 4.3. chipset 'Kirin T93C' not on Huawei page; confirmed on Courts SG page for same SKU (8+256 Airy Blue, HW-WOOKI-W09DK-BLUE). Courts SG is a non-Thai retailer, accepted as secondary source. refresh_rate_hz null (nullable, not listed on either page).",
+    "195950643992 iPhone 17: apple.com confirms A19, 256GB option, 6.3in OLED ProMotion 120Hz, 48MP, 18MP, 40W adapter statement, Mist Blue, 5G. RAM 8 / battery 3692 confirmed on Wikipedia (Apple does not publish). os 'iOS 26' = launch OS per Wikipedia; Apple page now ships iOS 27 - accepted as launch version, keep convention consistent. charging_w 40 is Apple's recommended adapter minimum, not a measured max.",
+    "195949822872 iPhone 16: apple.com confirms A18, 6.1in OLED, 48MP, 12MP, 20W adapter statement, Black, 5G; Apple page now lists only 128GB (256GB from product name). RAM 8, battery 3561, 60Hz, launch iOS 18 confirmed on Wikipedia. charging_w 20 is Apple's adapter statement (measured peak higher)."
+  ]
+}

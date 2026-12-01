@@ -1,0 +1,195 @@
+{
+  "collected_at": "2026-12-01T12:00:00+07:00",
+  "items": [
+    {
+      "Product_Code": "5103250021WH",
+      "Product_Name": "สมาร์ทโฟน OPPO Find N5 (16+512GB) Misty White",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "5103250021WH",
+        "chipset": "Snapdragon 8 Elite",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 8.12,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 8,
+        "battery_mah": 5600,
+        "charging_w": 80,
+        "network_5g": true,
+        "os": "ColorOS 15"
+      },
+      "sources": { "specs": ["https://www.oppo.com/th/smartphones/series-find-n/find-n5/specs/"] },
+      "notes": [
+        "display_size = inner main screen 8.12\" (cover 6.62\")",
+        "Chipset is the 7-core Snapdragon 8 Elite variant",
+        "battery 5600 typical (5475 rated); OPPO TH page shows ColorOS 15.0.1",
+        "front: 8MP inner + 8MP outer"
+      ]
+    },
+    {
+      "Product_Code": "8806099235291",
+      "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+512GB) Cream (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "8806099235291",
+        "chipset": "Snapdragon 8 Elite Gen 5",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 8.0,
+        "display_type": "Dynamic AMOLED 2X",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 200,
+        "front_camera_mp": 10,
+        "battery_mah": 5000,
+        "charging_w": 45,
+        "network_5g": true,
+        "os": "One UI 9"
+      },
+      "sources": {
+        "specs": [
+          "https://www.samsung.com/ae/business/smartphones/galaxy-z/galaxy-z-fold8-ultra-cream-256gb-sm-f976bzwimea/",
+          "https://www.sammobile.com/2026/07/22/galaxy-z-fold-8-ultra-is-official-bigger-battery-reduced-crease-and-more/"
+        ]
+      },
+      "notes": [
+        "Samsung lists the chip as 'Snapdragon 8 Elite Gen 5 for Galaxy'",
+        "Samsung AE spec table: 512GB = 12GB RAM; main screen 8.0\"; battery 5000 typical (4854 rated); Android 17 / One UI 9",
+        "charging_w 45 from SamMobile (Samsung page says only 'super-fast charging', no wattage)",
+        "samsung.com/th spec page did not render detailed specs"
+      ]
+    },
+    {
+      "Product_Code": "6932554484187",
+      "Product_Name": "สมาร์ทโฟน Xiaomi 17 Ultra (16+512GB) Black (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6932554484187",
+        "chipset": "Snapdragon 8 Elite Gen 5",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 6.85,
+        "display_type": "LTPO OLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 200,
+        "front_camera_mp": 50,
+        "battery_mah": 6000,
+        "charging_w": 90,
+        "network_5g": true,
+        "os": "HyperOS 3"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/xiaomi-smartphone/xiaomi-smartphone-17-ultra-16512-black-5g-6932554484187_r64m3g",
+          "https://droidsans.com/xiaomi-17-series-thai-price/"
+        ]
+      },
+      "notes": [
+        "Round 2: re-sourced from pages actually opened. BNN product page (exact SKU 6932554484187) spec table: Snapdragon 8 Elite Gen 5, 16GB/512GB, 6.85 inch, 2608x1200 1.5K RGB, 120Hz LTPO, 200MP tele + 50MP main + 50MP UW, front 50MP, 6,000 mAh, 90W HyperCharge wired, 5G, HyperOS 3",
+        "display_size_inch 6.85 from BNN spec table; BNN FAQ and droidsans (Thai launch article) say 6.9 inch (marketing rounding)",
+        "display_type: BNN says only 'LTPO' (no panel tech); droidsans Thai article says 'HyperRGB OLED' -> combined as LTPO OLED",
+        "battery 6000 = Thai/global version; droidsans states '6,000 mAh (typ)' (China version is larger); BNN line has no typ/rated qualifier",
+        "main_camera_mp = 200 is the 200MP telephoto (highest-res rear camera); main wide sensor is 50MP",
+        "mi.com (global/TH spec + TH FAQ) returned 403; siamphone listing shows different-model data (SD 8 Gen 2, 6800mAh) and was not used"
+      ]
+    },
+    {
+      "Product_Code": "6942711313915",
+      "Product_Name": "แท็บเล็ต Huawei MatePad Air Wi-Fi (8+256GB) Airy Blue",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942711313915",
+        "chipset": "Kirin T93C",
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "display_size_inch": 12.0,
+        "display_type": "OLED",
+        "refresh_rate_hz": null,
+        "main_camera_mp": 50,
+        "front_camera_mp": 12,
+        "battery_mah": 10100,
+        "charging_w": 66,
+        "network_5g": false,
+        "os": "HarmonyOS 4.3"
+      },
+      "sources": {
+        "specs": [
+          "https://consumer.huawei.com/th/tablets/matepad-air/specs/",
+          "https://www.courts.com.sg/huawei-matepad-air-8%2B256gb-airy-blue-tablet-hw-wooki-w09dk-blue-IP224466.html"
+        ]
+      },
+      "notes": [
+        "Huawei TH spec page: 12\" PaperMatte OLED 2800x1840, 8+256, 50MP/12MP, 10100mAh typical, 66W, Wi-Fi only, HarmonyOS 4.3",
+        "chipset not on Huawei page; Kirin T93C from Courts SG listing of the same 8+256GB Airy Blue SKU",
+        "refresh_rate_hz null: not stated on Huawei TH page; 144Hz figures found online belong to other MatePad Air generations (2024 LCD / 2025 HarmonyOS 5)"
+      ]
+    },
+    {
+      "Product_Code": "195950643992",
+      "Product_Name": "Apple iPhone 17 256GB Mist Blue",
+      "Product_Group_ID": 3,
+      "specs": {
+        "product_code": "195950643992",
+        "chipset": "Apple A19",
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "display_size_inch": 6.3,
+        "display_type": "LTPO OLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 48,
+        "front_camera_mp": 18,
+        "battery_mah": 3692,
+        "charging_w": 40,
+        "network_5g": true,
+        "os": "iOS 26"
+      },
+      "sources": {
+        "specs": [
+          "https://www.apple.com/iphone-17/specs/",
+          "https://en.wikipedia.org/wiki/IPhone_17",
+          "https://www.gsmarena.com/apple_iphone_17-14050.php"
+        ]
+      },
+      "notes": [
+        "RAM 8GB and battery 3692mAh are not published by Apple; from Wikipedia infobox and GSMArena (GSMArena page could not be fetched directly, seen via search excerpt)",
+        "charging_w 40 = Apple's stated adapter (50% in 20 min with 40W adapter or higher); Apple does not publish a max wattage",
+        "os = launch OS iOS 26; Apple's current in-box list now says 'iPhone with iOS 27'",
+        "display: 6.3\" Super Retina XDR OLED, ProMotion up to 120Hz"
+      ]
+    },
+    {
+      "Product_Code": "195949822872",
+      "Product_Name": "Apple iPhone 16 256GB Black",
+      "Product_Group_ID": 3,
+      "specs": {
+        "product_code": "195949822872",
+        "chipset": "Apple A18",
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "display_size_inch": 6.1,
+        "display_type": "OLED",
+        "refresh_rate_hz": 60,
+        "main_camera_mp": 48,
+        "front_camera_mp": 12,
+        "battery_mah": 3561,
+        "charging_w": 20,
+        "network_5g": true,
+        "os": "iOS 18"
+      },
+      "sources": {
+        "specs": [
+          "https://www.apple.com/iphone-16/specs/",
+          "https://en.wikipedia.org/wiki/IPhone_16"
+        ]
+      },
+      "notes": [
+        "RAM 8GB, battery 3561mAh and 60Hz from Wikipedia (Apple does not publish these)",
+        "charging_w 20 = Apple's stated adapter (50% in 30 min with 20W adapter or higher); GSMArena tests measured ~30W peak",
+        "os = launch OS iOS 18",
+        "Apple's current iPhone 16 spec page lists only 128GB; 256GB variant from product name"
+      ]
+    }
+  ],
+  "not_found": []
+}

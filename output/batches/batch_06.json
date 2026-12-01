@@ -1,0 +1,471 @@
+{
+ "batch": 6,
+ "items": [
+  {
+   "Product_Code": "4711636598446",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook 15 X1504MA-SILVER3052WA Silver",
+   "Model": "90NB17I2-M00PF0",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6939093017654",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi 17 (4+128GB) Black",
+   "Model": "Xiaomi Redmi 17 (4+128) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6939093018873",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi 17 (4+128GB) Oak Green",
+   "Model": "Xiaomi Redmi 17 (4+128) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6939093019153",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi 17 (4+128GB) Lotus Purple",
+   "Model": "Xiaomi Redmi 17 (4+128) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6902176172595",
+   "Product_Name": "สมาร์ทโฟน ZTE Nubia Neo 5 Pro (12+256GB) Black (5G)",
+   "Model": "ZTE Nubia Neo 5 Pro (12+256GB) (5G) F+",
+   "Brand": "ZTE",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6902176172618",
+   "Product_Name": "สมาร์ทโฟน ZTE Nubia Neo 5 Pro (12+256GB) White (5G)",
+   "Model": "ZTE Nubia Neo 5 Pro (12+256GB) (5G) F+",
+   "Brand": "ZTE",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099451134",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy A08 (4+128GB) Dark Blue",
+   "Model": "Samsung A08 (4+128)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "195950644395",
+   "Product_Name": "Apple iPhone 17 256GB Sage",
+   "Model": "iPhone 17",
+   "Brand": "APPLE",
+   "Product_Group_ID": 3,
+   "Studio7_Price_exists": true
+  },
+  {
+   "Product_Code": "195950643794",
+   "Product_Name": "Apple iPhone 17 256GB White",
+   "Model": "iPhone 17",
+   "Brand": "APPLE",
+   "Product_Group_ID": 3,
+   "Studio7_Price_exists": true
+  },
+  {
+   "Product_Code": "195950644197",
+   "Product_Name": "Apple iPhone 17 256GB Lavender",
+   "Model": "iPhone 17",
+   "Brand": "APPLE",
+   "Product_Group_ID": 3,
+   "Studio7_Price_exists": true
+  },
+  {
+   "Product_Code": "4894947121678",
+   "Product_Name": "สมาร์ทโฟน Infinix Hot 70 (4+128GB) Dive Blue",
+   "Model": "Infinix Hot70 (4+128)",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947121692",
+   "Product_Name": "สมาร์ทโฟน Infinix Hot 70 (4+128GB) Silver Dancer",
+   "Model": "Infinix Hot70 (4+128)",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6902176169724",
+   "Product_Name": "สมาร์ทโฟน ZTE Nubia V80 Max (4+128GB) Stardust Purple",
+   "Model": "ZTE V80 Max (4+128GB)",
+   "Brand": "ZTE",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947121739",
+   "Product_Name": "สมาร์ทโฟน Infinix Hot 70 (4+128GB) Quiet Violet",
+   "Model": "Infinix Hot70 (4+128)",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947121753",
+   "Product_Name": "สมาร์ทโฟน Infinix Hot 70 (4+128GB) Thermo Orange",
+   "Model": "Infinix Hot70 (4+128)",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099451141",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy A08 (4+64GB) Dark Blue",
+   "Model": "Samsung A08 (4+64)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932169397209",
+   "Product_Name": "สมาร์ทโฟน OPPO A6s (8+128GB) Cappuccino Brown (5G)",
+   "Model": "Oppo A6s (8+128) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099451196",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy A08 (4+64GB) Silver",
+   "Model": "Samsung A08 (4+64)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932554493899",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi A7 Pro (4+128GB) Black",
+   "Model": "Xiaomi Redmi A7 Pro (4+128)",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6902176172724",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน ZTE Nubia Neo 5 GT (8+256GB) Gold (5G)",
+   "Model": "ZTE Nubia Neo 5 GT (8+256GB) (5G) F+",
+   "Brand": "ZTE",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806097671718",
+   "Product_Name": "แท็บเล็ต Samsung Galaxy Tab S10 Lite 5G (6+128GB) Coral Red",
+   "Model": "Samsung S10 Lite (6+128) (Spen) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6974434227064",
+   "Product_Name": "สมาร์ทโฟน Nothing Phone 3a Lite (8+256GB) White (5G)",
+   "Model": "Nothing Phone 3a Lite (8+256GB) (5G) F+",
+   "Brand": "NOTHING",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6936520889440",
+   "Product_Name": "แท็บเล็ต Honor Pad X8b Wi-Fi (6+128GB) Space Gray",
+   "Model": "Honor Pad X8b Wi-Fi (6+128GB)",
+   "Brand": "HONOR",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6936520898923",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน Honor 600 Pro (12+512GB) Midnight BlacK (5G)",
+   "Model": "Honor 600 Pro (12+512GB) (5G) F+",
+   "Brand": "HONOR",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6936520898930",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน Honor 600 Pro (12+512GB) Golden White (5G)",
+   "Model": "Honor 600 Pro (12+512GB) (5G) F+",
+   "Brand": "HONOR",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6936520898732",
+   "Product_Name": "สมาร์ทโฟน Honor 600 (12+256GB) Midnight Black (5G)",
+   "Model": "Honor 600 (12+256GB) (5G) F+",
+   "Brand": "HONOR",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932554493745",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi A7 Pro (4+64GB) Palm Green",
+   "Model": "Xiaomi Redmi A7 Pro (4+64)",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806097658115",
+   "Product_Name": "แท็บเล็ต Samsung Galaxy Tab S10 Lite Wi-Fi (6+128GB) Gray",
+   "Model": "Samsung S10 Lite Wi-Fi (6+128) (Spen)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711721238486",
+   "Product_Name": "โน๊ตบุ๊ค Acer Swift Air 14 SFA14-I31-53M3 Sage Green",
+   "Model": "NX.W49ST.002",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276248039",
+   "Product_Name": "แท็บเล็ต Lenovo Idea Tab ZAFR1049TH Wi-Fi (6+128GB) Gray",
+   "Model": "Tablet Tab Idea Wi-Fi (6+128GB)",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711721238417",
+   "Product_Name": "โน๊ตบุ๊ค Acer Swift Air 14 SFA14-I31-54UC Pink",
+   "Model": "NX.W4JST.001",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199274136963",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo LOQ 15IPH11-83SL000KTA Luna Grey",
+   "Model": "83SL000KTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932204530585",
+   "Product_Name": "สมาร์ทโฟน vivo Y31d (6+256GB) Glow White",
+   "Model": "vivo Y31d (6+256GB) F+",
+   "Brand": "VIVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932169395946",
+   "Product_Name": "สมาร์ทโฟน OPPO A6 (6+128GB) Aurora Gold",
+   "Model": "Oppo A6 (6+128)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199273488353",
+   "Product_Name": "แท็บเล็ต Lenovo Idea Tab Pro Gen 2 ZAHD0653TH Wi-Fi (8+256GB) Luna Gray",
+   "Model": "Tablet Idea Plus Wi-Fi (8+256GB)",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "821844151273",
+   "Product_Name": "โน๊ตบุ๊ค HP VICTUS 15-fa2273TX Mica Silver",
+   "Model": "D6ZM5PA#AKL",
+   "Brand": "HP",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675417407",
+   "Product_Name": "สมาร์ทโฟน OPPO A7 Pro Max (8+256) Lunar Black 5G",
+   "Model": "OPPO A7 Pro Max (8+256) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199274479046",
+   "Product_Name": "แท็บเล็ต Lenovo Tab Plus Gen 2 ZAHT0084TH Wi-Fi (8+128GB) Celestial White",
+   "Model": "Tab Plus Gen 2 Wi-Fi (8+128GB)",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6936520898756",
+   "Product_Name": "สมาร์ทโฟน Honor 600 (12+256GB) Orange (5G)",
+   "Model": "Honor 600 (12+256GB) (5G) F+",
+   "Brand": "HONOR",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6974434227088",
+   "Product_Name": "สมาร์ทโฟน Nothing Phone 3a Lite (8+256GB) Black (5G)",
+   "Model": "Nothing Phone 3a Lite (8+256GB) (5G) F+",
+   "Brand": "NOTHING",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "195950627657",
+   "Product_Name": "Apple iPhone 17 Pro 256GB Deep Blue",
+   "Model": "iPhone 17 Pro",
+   "Brand": "APPLE",
+   "Product_Group_ID": 3,
+   "Studio7_Price_exists": true
+  },
+  {
+   "Product_Code": "195949036255",
+   "Product_Name": "Apple iPhone 15 128GB Pink",
+   "Model": "IPHONE 15",
+   "Brand": "APPLE",
+   "Product_Group_ID": 3,
+   "Studio7_Price_exists": true
+  },
+  {
+   "Product_Code": "8806099360221",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน Samsung Galaxy A27 (8+128GB) Black (5G)",
+   "Model": "Samusung A27 (8+128) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099511814",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy A18 (4+128GB) Black",
+   "Model": "Samsung A18 (4+128)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764487888",
+   "Product_Name": "สมาร์ทโฟน Realme Note 80 (4+64GB) Glacier Blue",
+   "Model": "Realme Note 80 (4+64)",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099360351",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy A27 (8+128GB) Light Pink (5G)",
+   "Model": "Samusung A27 (8+128) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6902176172670",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน ZTE Nubia Neo 5 GT (8+256GB) Black (5G)",
+   "Model": "ZTE Nubia Neo 5 GT (8+256GB) (5G) F+",
+   "Brand": "ZTE",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764495005",
+   "Product_Name": "สมาร์ทโฟน Realme C100x (4+256GB) Deepblue Tides",
+   "Model": "Realme C100X (4+256)",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764494992",
+   "Product_Name": "สมาร์ทโฟน Realme C100x (4+256GB) Golden Coast",
+   "Model": "Realme C100X (4+256)",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099451721",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน Samsung Galaxy A07s (4+64GB) Black",
+   "Model": "Samsung A07s (4+64)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  }
+ ],
+ "chunks": {
+  "specs_nb1": [
+   "4711636598446",
+   "4711721238486",
+   "4711721238417",
+   "199274136963",
+   "821844151273"
+  ],
+  "specs_ph1": [
+   "6939093017654",
+   "6939093018873",
+   "6939093019153",
+   "6902176172595",
+   "6902176172618",
+   "8806099451134",
+   "195950644395",
+   "195950643794"
+  ],
+  "specs_ph2": [
+   "195950644197",
+   "4894947121678",
+   "4894947121692",
+   "6902176169724",
+   "4894947121739",
+   "4894947121753",
+   "8806099451141",
+   "6932169397209"
+  ],
+  "specs_ph3": [
+   "8806099451196",
+   "6932554493899",
+   "6902176172724",
+   "8806097671718",
+   "6974434227064",
+   "6936520889440",
+   "6936520898923",
+   "6936520898930"
+  ],
+  "specs_ph4": [
+   "6936520898732",
+   "6932554493745",
+   "8806097658115",
+   "199276248039",
+   "6932204530585",
+   "6932169395946",
+   "199273488353",
+   "6942675417407"
+  ],
+  "specs_ph5": [
+   "199274479046",
+   "6936520898756",
+   "6974434227088",
+   "195950627657",
+   "195949036255",
+   "8806099360221",
+   "8806099511814",
+   "6941764487888"
+  ],
+  "specs_ph6": [
+   "8806099360351",
+   "6902176172670",
+   "6941764495005",
+   "6941764494992",
+   "8806099451721"
+  ]
+ }
+}

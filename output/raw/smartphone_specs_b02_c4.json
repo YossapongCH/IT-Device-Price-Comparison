@@ -1,0 +1,162 @@
+{
+    "collected_at":  "2026-12-01T12:00:00+07:00",
+    "items":  [
+                  {
+                      "Product_Code":  "6942675412020",
+                      "Product_Name":  "สมาร์ทโฟน OPPO Reno16 (12+256GB) Twilight Violet (5G)",
+                      "Brand":  "OPPO",
+                      "Model":  "OPPO Reno16 (12+256) (5G)",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6942675412020",
+                                    "chipset":  "Snapdragon 7 Gen 4",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.32,
+                                    "display_type":  "AMOLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  50,
+                                    "battery_mah":  6700,
+                                    "charging_w":  80,
+                                    "network_5g":  true,
+                                    "os":  "ColorOS 16"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.oppo.com/th/smartphones/series-reno/reno16/specs/"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "12+256 variant listed on OPPO TH page"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932169396974",
+                      "Product_Name":  "สมาร์ทโฟน OPPO A6s (8+256GB) Ice White (5G)",
+                      "Brand":  "OPPO",
+                      "Model":  "Oppo A6s (8+256) (5G)",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6932169396974",
+                                    "chipset":  "Dimensity 6300",
+                                    "ram_gb":  8,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.75,
+                                    "display_type":  "LCD",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  16,
+                                    "battery_mah":  7000,
+                                    "charging_w":  80,
+                                    "network_5g":  true,
+                                    "os":  "ColorOS 15"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.oppo.com/th/smartphones/series-a/a6s-5g/specs/",
+                                                    "https://www.oppo.com/en/smartphones/series-a/a6s-5g/specs/"
+                                                ]
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932169396981",
+                      "Product_Name":  "สมาร์ทโฟน OPPO A6s (8+256GB) Cappuccino Brown (5G)",
+                      "Brand":  "OPPO",
+                      "Model":  "Oppo A6s (8+256) (5G)",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6932169396981",
+                                    "chipset":  "Dimensity 6300",
+                                    "ram_gb":  8,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.75,
+                                    "display_type":  "LCD",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  16,
+                                    "battery_mah":  7000,
+                                    "charging_w":  80,
+                                    "network_5g":  true,
+                                    "os":  "ColorOS 15"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.oppo.com/th/smartphones/series-a/a6s-5g/specs/",
+                                                    "https://www.oppo.com/en/smartphones/series-a/a6s-5g/specs/"
+                                                ]
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599255",
+                      "Product_Name":  "สมาร์ทโฟน Samsung Galaxy Note 20 Ultra (12+256GB) Mystic Bronze (5G)",
+                      "Brand":  "SAMSUNG",
+                      "Model":  "Samsung Note 20 Ultra (12+256) (5G)",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "8806090599255",
+                                    "chipset":  "Exynos 990",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.9,
+                                    "display_type":  "Dynamic AMOLED 2X",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  108,
+                                    "front_camera_mp":  10,
+                                    "battery_mah":  4500,
+                                    "charging_w":  25,
+                                    "network_5g":  true,
+                                    "os":  "Android 10"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/samsung-smartphone/samsung-galaxy-note-20-ultra-12256gb-mystic-bronze-n-5g-8806094040920_z32env",
+                                                    "https://www.PhoneScoop.com/phones/phone.php?p=6280"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "chipset Exynos 990 from BNN Thai listing; charging 25W per PhoneScoop (BNN page inconsistent: 45W vs 25W)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599392",
+                      "Product_Name":  "สมาร์ทโฟน Samsung Galaxy Note 20 Ultra (12+256GB) Mystic Black (5G)",
+                      "Brand":  "SAMSUNG",
+                      "Model":  "Samsung Note 20 Ultra (12+256) (5G)",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "8806090599392",
+                                    "chipset":  "Exynos 990",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.9,
+                                    "display_type":  "Dynamic AMOLED 2X",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  108,
+                                    "front_camera_mp":  10,
+                                    "battery_mah":  4500,
+                                    "charging_w":  25,
+                                    "network_5g":  true,
+                                    "os":  "Android 10"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/samsung-smartphone/samsung-galaxy-note-20-ultra-12256gb-mystic-bronze-n-5g-8806094040920_z32env",
+                                                    "https://www.PhoneScoop.com/phones/phone.php?p=6280"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "chipset Exynos 990 from BNN Thai listing (Mystic Bronze page; same model); charging 25W per PhoneScoop"
+                                ]
+                  }
+              ],
+    "not_found":  [
+
+                  ]
+}

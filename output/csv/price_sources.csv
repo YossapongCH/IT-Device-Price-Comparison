@@ -1,0 +1,870 @@
+﻿Product_Code,column,price,url,note
+199274295318,Advice_Price,,,"Advice site search (15AGP11 / Legion 5) lists only 83Q6005BTA Glacier White, not 83Q6001MTA Black - not sold"
+821844723197,Advice_Price,,,Product page https://www.advice.co.th/product/notebook-gaming/notebook-gaming-hp/notebook-hp-hyperx-omen-16-ap1022ax-shadow-black- shows 'sold out' (no price); not in 'OMEN 16' search results
+196388720286,Advice_Price,59490,https://www.advice.co.th/product/notebook/notebook-ms-surface/notebook-microsoft-surface-laptop-13-8in-m10-16-512-ep2-59033-platinum,"Online price 59,490 (list 60,990)"
+4711636662949,Advice_Price,145990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-proart-p16-h7606wx-se912wa-nano-black-,"Online price 145,990 (list 164,990)"
+5103250021WH,Advice_Price,48099,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-n5-16plus512gb-misty-white,"Online price 48,099 (list 69,999)"
+8806099235291,Advice_Price,,,"Fold8 Ultra 12+512GB only in Violet Shadow (74,500); Cream only in 12+256GB (66,800) - exact variant not sold"
+6932554484187,Advice_Price,39320,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17-ultra-16plus512gb-black,"Online price 39,320 (list 44,990)"
+6942711313915,Advice_Price,23490,https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-12-quot-wi-fi-8plus256gb-huawei-matepad-air-airy-blue,"Online price 23,490 (list 29,990)"
+195950643992,Advice_Price,34290,https://www.advice.co.th/product/iphone/iphone-17/apple-iphone-17-256gb-mist-blue-mg6l4zp-a-,"Online price 34,290 (list 34,900); extra 500 off with coupon code not applied"
+195949822872,Advice_Price,,,Advice search 'iPhone 16 256GB' lists only 512GB Ultramarine and 128GB White - 256GB Black not sold
+199274295318,Ihavecpu_Price,,,Search 83Q6001MTA / 15AGP11 = 0 items; 'LEGION 5' lists only 15AHP11/15IAX11/15AHP10 models - not sold
+821844723197,Ihavecpu_Price,,,Search AP1022AX = 0; 'OMEN 16' lists only AP1066AX/AP1037AX/AP1035AX/AP0159AX - not sold
+196388720286,Ihavecpu_Price,,,Search 'SURFACE LAPTOP' = 0; no Microsoft Surface notebooks listed - not sold
+4711636662949,Ihavecpu_Price,,,Search H7606WX = 0; 'PROART P16' lists only H7607BA-SE803WA - not sold
+5103250021WH,Ihavecpu_Price,,,Search 'OPPO' / 'FIND N5' = 0 items - shop does not sell smartphones
+8806099235291,Ihavecpu_Price,,,Search FOLD8 = 0; 'GALAXY Z' returns only screen films - not sold
+6932554484187,Ihavecpu_Price,,,Search 'XIAOMI' = 0 items - not sold
+6942711313915,Ihavecpu_Price,,,Search MATEPAD = 0; 'HUAWEI' returns only smart watches - not sold
+195950643992,Ihavecpu_Price,,,Search 'IPHONE' returns only films/accessories - handset not sold
+195949822872,Ihavecpu_Price,,,Search 'IPHONE' returns only films/accessories - handset not sold
+199274295318,It_City_Price,,,not_found: site search '83Q6001MTA' = 0 items; 'legion 5' returns only a Legion monitor (no Legion 5 15AGP11 listed)
+821844723197,It_City_Price,,,not_found: search 'omen' lists only OMEN 15 15-gb0xxxAX models; no 16-ap1022AX
+196388720286,It_City_Price,65990,https://www.itcity.in.th/product/Pre-Order-(Notebook)-Surface-Laptop-13.8in-M10Snapdragon-X2-Plus16GB512GB-Platinum_PRD202606011718,"Listed as '[Pre-Order] Surface Laptop 13.8in M10/Snapdragon X2 Plus/16GB/512GB Platinum' (SKU CO6-011764, 1 left); page does not show the EP2-59033 code but name/config/colour match exactly"
+4711636662949,It_City_Price,,,not_found: search 'proart' returns only an RTX 5070Ti graphics card; no ProArt P16 notebooks
+5103250021WH,It_City_Price,,,not_found: search 'find n5' = 0 items; old product page PRD202504009462 now returns 404 (delisted)
+8806099235291,It_City_Price,77900,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025,"Price shown after selecting Cream + 12+512 GB (variant title 'Galaxy Z Fold8 Ultra CREAM (12+512GB)', SKU CE1-007681); default 12+256 Graphite shows 69,900; out_of_stock: page shows 'สินค้าหมด' (sold out online)"
+6932554484187,It_City_Price,,,not_found: search 'xiaomi 17 ultra' = 0 items
+6942711313915,It_City_Price,,,not_found: search 'matepad' = 0 items
+195950643992,It_City_Price,,,not_sold: search 'iphone' returns only cases/films/flash drives; no iPhone handsets sold online
+195949822872,It_City_Price,,,not_sold: search 'iphone' returns only cases/films/flash drives; no iPhone handsets sold online
+199274295318,Jaymart_Price,,,not_found: jaymartstore.com search 'legion' = 0 results; 'lenovo' returns only unrelated accessories
+821844723197,Jaymart_Price,,,not_found: search 'omen' lists only old HP OMEN 16-c0125AX / 16-c0128AX / 16-b0071TX; 'hyperx' = 0 results
+196388720286,Jaymart_Price,,,not_found: search 'surface' returns no Microsoft Surface products (only unrelated accessories/speakers)
+4711636662949,Jaymart_Price,,,not_found: search 'proart' = 0 results
+5103250021WH,Jaymart_Price,,,not_found: search 'find n5' = 0 results
+8806099235291,Jaymart_Price,,,"variant_missing: search 'fold8' lists only Galaxy Z Fold8 Ultra 5G 12/256GB (69,900) and Galaxy Z Fold8 12/512GB (69,900); no Fold8 Ultra 12/512GB Cream. Earlier snippet URL 3G76OMmpoXRssn2cPebCL5DXaz3 now 404"
+6932554484187,Jaymart_Price,,,"not_found: search 'xiaomi 17' lists only Xiaomi 17T / 17T Pro, no Xiaomi 17 Ultra"
+6942711313915,Jaymart_Price,,,"not_found: search 'matepad' lists MatePad 12X / Pro Max / 11 / 11.5 / Mini / SE 11, no MatePad Air"
+195950643992,Jaymart_Price,34900,https://jaymartstore.com/products/32XLYxTCZ1toDAkRktWfHEsKcKF,"out_of_stock; Apple iPhone 17 256GB, colour option มิสต์บลู (Mist Blue) SKU 1010029611000241, price 34900, stock 0 (page shows สินค้าหมด); verified in browser"
+195949822872,Jaymart_Price,,,"not_found: search 'iphone 16' lists only iPhone 16e 128GB/256GB, no iPhone 16 256GB Black"
+199274295318,Jib_Price,57990,https://www.jib.co.th/web/product/readProduct/83697/NOTEBOOK--โน้ตบุ๊ค--LENOVO-LEGION-5-15AGP11-83Q6001MTA---ECLIPSE-BLACK,"Listed price 57,990; page marked temporarily out of stock"
+821844723197,Jib_Price,81990,https://www.jib.co.th/web/product/readProduct/85656/NOTEBOOK--โน้ตบุ๊ค--HP-HYPERX-OMEN-16-AP1022AX---BLACK,"Listed price 81,990; page marked temporarily out of stock; not shown in site search results"
+196388720286,Jib_Price,60990,https://www.jib.co.th/web/product/readProduct/85878/1821/NOTEBOOK--โน้ตบุ๊ค--MICROSOFT-SURFACE-LAPTOP-13-8-INCH-M10-16GB-512GB---PLATINUM,Matched via search EP2-59033
+4711636662949,Jib_Price,164990,https://www.jib.co.th/web/product/readProduct/86448/1816/NOTEBOOK--โน้ตบุ๊ค--ASUS-PROART-P16-H7606WX-SE912WA---NANO-BLACK,"Listed price 164,990; temporarily out of stock"
+5103250021WH,Jib_Price,,,JIB search 'FIND N5' / 'OPPO FIND' returns 0 items - not sold
+8806099235291,Jib_Price,77900,https://www.jib.co.th/web/product/readProduct/86598/10/SMARTPHONE--สมาร์ทโฟน--SAMSUNG-GALAXY-Z-FOLD-8-ULTRA---12GB-512GB-CREAM,"Listed price 77,900; temporarily out of stock"
+6932554484187,Jib_Price,,,JIB search 'XIAOMI 17' shows no Xiaomi 17 Ultra - not sold
+6942711313915,Jib_Price,,,JIB search 'MATEPAD AIR' returns 0 items - not sold
+195950643992,Jib_Price,34900,https://www.jib.co.th/web/product/readProduct/80294/3129/Apple-iPhone-17-256GB---Mist-Blue,"Listed price 34,900; temporarily out of stock (Lavender variant shows 34,390 but colour differs)"
+195949822872,Jib_Price,,,JIB search 'IPHONE 16' returns only cases - handset not sold
+199274295318,Speedcom_Price,,,not_found: search '83Q6001MTA' = 0 results; '15AGP11' returns only IdeaPad 5 2-in-1 15AGP11-83UM0005TA (different model)
+821844723197,Speedcom_Price,75490,https://speedcom.co.th/products/hp-hyperx-omen-16-ap1022ax,"Exact model 'HP HyperX OMEN 16-inch Gaming Laptop PC 16-ap1022AX สีดำ'; sale price 75,490 (regular 84,990); out_of_stock: page shows 'สินค้าหมด ติดต่อ Line: @SpeedCom'"
+196388720286,Speedcom_Price,,,"not_found: search 'EP2-59033' = 0 results; 'Surface' returns only Microsoft software, no Surface Laptop"
+4711636662949,Speedcom_Price,164990,https://speedcom.co.th/products/asus-h7606wx-se912wa,"Exact model 'ASUS ProArt H7606WX-SE912WA Ryzen AI 9 สีดำ' (black); price 164,990, add-to-cart available (in stock)"
+5103250021WH,Speedcom_Price,,,not_found: search 'Find N5' = 0 results
+8806099235291,Speedcom_Price,,,not_found: search 'Fold8' = 0 results; 'Z Fold' returns no Fold models
+6932554484187,Speedcom_Price,,,not_found: search 'Xiaomi 17 Ultra' / '17 Ultra' / barcode return no Xiaomi 17 Ultra
+6942711313915,Speedcom_Price,,,not_found: search 'MatePad' returns no Huawei products
+195950643992,Speedcom_Price,,,"colour_not_sold: https://speedcom.co.th/products/apple-iphone-17-256gb offers only Midnight/Lavender/Sage/White (29,900, sold out); no Mist Blue"
+195949822872,Speedcom_Price,,,"not_found: search '""iPhone 16""' and barcode return no iPhone 16 listing"
+199274295318,Tgfone_Price,,,not_found: tgfone search 'Legion 5' and 'Lenovo' returned 0 items; site has no Notebook category
+821844723197,Tgfone_Price,,,not_found: tgfone search 'OMEN' returned 0 items; site has no Notebook category
+196388720286,Tgfone_Price,,,not_found: tgfone search 'Surface' returned 0 items
+4711636662949,Tgfone_Price,,,not_found: tgfone search 'ProArt' returned 0 items
+5103250021WH,Tgfone_Price,,,not_found: tgfone search 'OPPO Find' lists only Find X9/X9s/X9 Ultra/X10; OPPO foldable category has 0 items; no Find N5
+8806099235291,Tgfone_Price,77900,https://www.tgfone.com/product/detail/5682/,Page title 'Samsung Galaxy Z Fold 8 Ultra (12/512GB) : Cream (ships in 7-14 working days)'; product code on page = 8806099235291
+6932554484187,Tgfone_Price,,,not_found: tgfone search 'Xiaomi 17 Ultra' returned 0 items; 'Xiaomi 17' lists only Redmi Note 17 series
+6942711313915,Tgfone_Price,29990,https://www.tgfone.com/product/detail/5839/,HUAWEI Matepad Air WOOKI-W09DK Wifi (8/256GB) : Airy Blue; product code on page 6942711313915SX
+195950643992,Tgfone_Price,34900,https://www.tgfone.com/product/detail/5116/Apple-iPhone-17-256GB-Mist-Blue,"Listed price, but page shows Out Of Stock"
+195949822872,Tgfone_Price,,,"not_found: tgfone iPhone category (18 items) lists iPhone 18/17/15 only, no iPhone 16 256GB Black"
+6942711307822,Advice_Price,35590,https://www.advice.co.th/product/smartphone/smartphone-huawei/huawei-pura-90s-pro-max-12plus512gb-graphite-black,online price; list price 49990
+199276134370,Advice_Price,67490,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-pro-5-16adr10-83lt009cta-eclipse-black-,matched by model code in Product_Name (83LT009CTA); Model field says 83LT002YTA
+199275064630,Advice_Price,,,not_found; search 83RR003VTA only returned sibling 83RR003UTA (different spec)
+199274168933,Advice_Price,,,not_found; 83TC0020TA not listed; only 83TC0051TA / 83TC009FTA
+199276663108,Advice_Price,59290,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-5-15iax11-83vk004bta-eclipse-black-,
+199276028372,Advice_Price,43490,https://www.advice.co.th/product/notebook-2in1/notebook-2in1-lenovo/notebook-lenovo-yoga-7-2-in-1-14iph11-83tc0051ta-luna-grey-,
+4711636520683,Advice_Price,,,not_found; GU606AX-TB082WA not listed; only GU606AW-TB118WA
+4711636520362,Advice_Price,,,not_found; GU606AR-TB056WA not listed
+4711636509060,Advice_Price,210990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-zephyrus-duo-16-gx651ax-sr006wa-stellar-grey-,
+4711636219952,Advice_Price,,,not_found; PM3606CKA-MB0263WS not listed; only PM3606CHA-MB0173WS
+4711636530651,Advice_Price,27490,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-expertbook-p3-pm3606cha-mb0173ws-misty-grey-,
+4711636535243,Advice_Price,136490,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g18-g815lw-sa270w-volt-green-,
+4711377486040,Advice_Price,225990,https://www.advice.co.th/product/notebook/notebook-msi/notebook-rtx-spark-msi-prestige-n16-flip-aiplus-c1xmt-202thy-platinum-gray-,
+4711081468981,Advice_Price,,,not_found; UX363EA-HP701WS not listed
+8806099235369,Advice_Price,,,variant_missing; Fold8 Ultra 12+256 only in Cream/Graphite; Violet Shadow only as 12+512
+6942675411931,Advice_Price,22999,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-12plus512gb-twilight-viloet,Advice listing spells colour 'Twilight Viloet'
+199276663566,Advice_Price,,,not_found; 83VK004CTA not listed; Legion 5 15IAX11 only 83VK004BTA / 83VK00B3TA
+821844723029,Advice_Price,,,not_found; OMEN 16-am2067TX not listed
+199276028396,Advice_Price,70690,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-yoga-pro-7-15ash11-83w50006ta-thunder-grey-,
+196388335244,Advice_Price,17190,https://www.advice.co.th/product/notebook-2in1/microsoft-surface-accessories/microsoft-surface-pro-13-inch-keyboard-black-with-pen-8yu-00019-,matched by part number 8YU-00019
+199274109318,Advice_Price,,,not_found; 83QM0010TA not listed
+821844103494,Advice_Price,,,not_found; OMEN 15-ga0093TX not listed; only 15-ga0002TX
+199276133427,Advice_Price,48790,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-5-15ahp11-83q70069ta-eclipse-black-,
+199276055408,Advice_Price,,,not_found; 83V7007HTA not listed
+4711636670982,Advice_Price,53990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-f16-fx610jm-tu036w-off-black-,
+6942675421114,Advice_Price,,,variant_missing; Find X10 Glow Coral only as 12+256; 12+512 only in Glacier Blue
+9S7-15Q342-059,Advice_Price,,,not_found; Cyborg 15 B2RWFKG-059TH not listed
+6932204547705,Advice_Price,31619,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-x300-pro-12plus256gb-dune-brown,
+6941764452107,Advice_Price,,,not_found; Realme 14 Pro not listed (only Realme 16 Pro)
+6941764452169,Advice_Price,,,not_found; Realme 14 Pro not listed (only Realme 16 Pro)
+199273149674,Advice_Price,31990,https://www.advice.co.th/product/tablet-wi-fi/tablet-lenovo-wi-fi/tablet-8-8-quot-wi-fi-16plus512gb-lenovo-legion-tab-gen-5-zah20007th-eclipse-black,"matched by model code ZAH20007TH (Legion Tab Gen 5, Eclipse Black)"
+199276030160,Advice_Price,,,not_found; 83KY007LTA not listed
+199274108250,Advice_Price,28990,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-5-16akp10-83hy008uta-luna-grey-,same model code 83HY008UTA; Advice colour name 'Luna Grey'
+6942711313908,Advice_Price,24999,https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-12-quot-wi-fi-8plus256gb-huawei-matepad-air-white,
+6932204520296,Advice_Price,27289,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-x300-fe-12plus512gb-glow-white,
+6941487218431,Advice_Price,,,not_found; MatePad 10.4 not listed
+4711636487689,Advice_Price,,,not_found; FA608UP-QT024W not listed; only FA608UHI / FA608UMI
+6932554486341,Advice_Price,28810,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17-12plus512gb-alpine-pink,
+6932554486389,Advice_Price,28810,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17-12plus512gb-black,
+6942103165825,Advice_Price,12850,https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-11-5-quot-wi-fi-8plus256gb-huawei-matepad-2025-new-violet,"Advice name: Tablet 11.5"" (Wi-Fi, 8+256GB) HUAWEI MATEPAD 2025 New Violet"
+8806099423865,Advice_Price,45500,https://www.advice.co.th/product/tablet-cellular/tablet-samsung-cellular/tablet-12-6-quot-5g-12plus256gb-samsung-galaxy-tab-s12plus-x846bzaathl-gray,
+6942675410637,Advice_Price,16399,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus128gb-twilight-violet,
+6942675410606,Advice_Price,,,variant_missing; Reno16F 8+128 only in Pop White / Twilight Violet; Dream Purple not listed
+6942675410217,Advice_Price,15299,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus256gb-pop-white,out_of_stock
+4711636399845,Advice_Price,33990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-d3407ga-oled719wa-cool-silver-,same model code; Advice colour name 'Cool Silver'
+4711474993595,Advice_Price,38990,https://www.advice.co.th/product/notebook/notebook-acer/notebook-acer-swift-go-16-ai-sfg16-i71-708e-titanium-gray-,same model code; Advice colour name 'Titanium Gray'
+6932204538925,Advice_Price,,,variant_missing; only X300 FE 12+512 Luxe Black phone without Photographer Kit listed (27289)
+DC15250I5162,Advice_Price,24990,https://www.advice.co.th/product/notebook/notebook-dell/notebook-dell-dc15250-dc15250i5162-platinum-silver-,
+4711636520720,Advice_Price,69990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g16-g614pp-ts138w-eclipse-gray-,out_of_stock; product page shows online price 69990 with 'notify when available'; colour 'Eclipse Gray'
+4711636637466,Advice_Price,63990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a14-fa401ea-rg048wa-jaeger-gray-,same model code; Advice colour name 'Jaeger Gray'
+6942711307822,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+199276134370,Ihavecpu_Price,,,not_found: search '83LT009CTA' 0 results; 'Legion Pro 5' search shows no Legion Pro 5 notebook
+199275064630,Ihavecpu_Price,29990,https://ihavecpu.com/product/48729/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-3-15iwc11-83rr003vta-(luna-grey)-(2y),exact 83RR003VTA Luna Grey; list price 37990
+199274168933,Ihavecpu_Price,,,not_found: search '83TC0020TA' 0 results; only 83TC0051TA listed under 'Yoga'
+199276663108,Ihavecpu_Price,69990,https://ihavecpu.com/product/49387/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15iax11-83vk004bta-(eclipse-black)-(3y),exact 83VK004BTA Eclipse Black; list price 74990
+199276028372,Ihavecpu_Price,42990,https://ihavecpu.com/product/48501/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-yoga-7-2-in-1-14iph11-83tc0051ta-(luna-grey)-(3y),exact 83TC0051TA Luna Grey; list price 47990
+4711636520683,Ihavecpu_Price,,,"not_found: searches 'GU606AX-TB082WA', 'GU606A', 'Zephyrus' all 0 results"
+4711636520362,Ihavecpu_Price,,,"not_found: searches 'GU606AR-TB056WA', 'GU606A', 'Zephyrus' all 0 results"
+4711636509060,Ihavecpu_Price,,,"not_found: searches 'GX651AX', 'Zephyrus' 0 results"
+4711636219952,Ihavecpu_Price,,,"variant_missing: search 'PM3606' only shows PM3606CHA-MB0173WS, not PM3606CKA-MB0263WS"
+4711636530651,Ihavecpu_Price,31990,https://ihavecpu.com/product/49500/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%81%E0%B8%A3)-asus-expertbook-p3-pm3606cha-mb0173ws-(misty-grey)-(2y),exact PM3606CHA-MB0173WS Misty Grey; list price 35990
+4711636535243,Ihavecpu_Price,149990,https://ihavecpu.com/product/50177/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-rog-strix-g18-g815lw-sa270w-(volt-green)-(3y),exact G815LW-SA270W Volt Green; list price 164990
+4711377486040,Ihavecpu_Price,234990,https://ihavecpu.com/product/51464/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-msi-prestige-n16-flip-ai-c1xmt-202thy-(stellar-gray)-(2y),same SKU code C1XMT-202THY but site labels color 'Stellar Gray' vs master 'Platinum Gray' (sibling SKUs -085THY/-086THY are labelled Platinum Gray) - please verify color; list price 245990
+4711081468981,Ihavecpu_Price,,,"not_found: searches 'UX363EA', 'Zenbook Flip' 0 results"
+8806099235369,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+6942675411931,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+199276663566,Ihavecpu_Price,69990,https://ihavecpu.com/product/49473/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15iax11-83vk004cta-(glacier-white)-(3y),exact 83VK004CTA Glacier White; list price 74990
+821844723029,Ihavecpu_Price,,,variant_missing: search 'am2067TX' 0 results; 'OMEN 16' shows only 16-ap1066AX/ap1037AX/ap0159AX/ap1035AX
+199276028396,Ihavecpu_Price,,,not_found: search '83W50006TA' 0 results; no Yoga Pro 7 under 'Yoga'
+196388335244,Ihavecpu_Price,,,not_found: search '8YU-00019' 0 results
+199274109318,Ihavecpu_Price,,,not_found: search '83QM0010TA' 0 results; no Yoga Slim 7 under 'Yoga'
+821844103494,Ihavecpu_Price,69990,https://ihavecpu.com/product/47874/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-hp-hyperx-omen-15-ga0093tx-(shadow-black)-(2y),exact 15-ga0093TX (Shadow Black); list price 75990
+199276133427,Ihavecpu_Price,63990,https://ihavecpu.com/product/49317/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15ahp11-83q70069ta-(eclipse-black)-(3y),exact 83Q70069TA Eclipse Black; list price 68990
+199276055408,Ihavecpu_Price,29990,https://ihavecpu.com/product/48751/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-5-16imh10-83v7007hta-(luna-grey)-(2y),exact 83V7007HTA Luna Grey; list price 37990
+4711636670982,Ihavecpu_Price,59990,https://ihavecpu.com/product/49324/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-tuf-gaming-16-fx610jm-tu036w-(off-black)-(2y),exact FX610JM-TU036W Off Black; list price 64990
+6942675421114,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+9S7-15Q342-059,Ihavecpu_Price,,,not_found: search 'B2RWFKG' 0 results
+6932204547705,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+6941764452107,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+6941764452169,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+199273149674,Ihavecpu_Price,29990,https://ihavecpu.com/product/49582/tablet-(%E0%B9%81%E0%B8%97%E0%B9%87%E0%B8%9A%E0%B9%80%E0%B8%A5%E0%B9%87%E0%B8%95)-lenovo-legion-tab-zah20007th-(eclipse-black)-(1y),"iHAVECPU does sell some tablets: this listing surfaced incidentally in a 'Legion Pro 5' notebook search; product page confirms ZAH20007TH, 16GB LPDDR5T, 512GB UFS, Wi-Fi, Eclipse Black; list price 34990"
+199276030160,Ihavecpu_Price,,,not_found: search '83KY007LTA' 0 results
+199274108250,Ihavecpu_Price,28990,https://ihavecpu.com/product/46335/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-5-16akp10-83hy008uta-(luna-grey)-(2y),"exact 83HY008UTA (site color 'Luna Grey', master 'Gray'); list price 32990"
+6942711313908,Ihavecpu_Price,,,"not_sold: tablet, not searched per instruction"
+6932204520296,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+6941487218431,Ihavecpu_Price,,,"not_sold: tablet, not searched per instruction"
+4711636487689,Ihavecpu_Price,58990,https://ihavecpu.com/product/49541/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-tuf-gaming-a16-fa608up-qt024w-(jaeger-gray)-(2y),same SKU code FA608UP-QT024W but site labels color 'Jaeger Gray' vs master 'Volt Green' - please verify color; list price 67990
+6932554486341,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+6932554486389,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+6942103165825,Ihavecpu_Price,,,"not_sold: tablet, not searched per instruction"
+8806099423865,Ihavecpu_Price,,,"not_sold: tablet, not searched per instruction"
+6942675410637,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+6942675410606,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+6942675410217,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+4711636399845,Ihavecpu_Price,37990,https://ihavecpu.com/product/48139/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-vivobook-s14-d3407ga-oled719wa-(cool-silver)-(3y),exact D3407GA-OLED719WA (Cool Silver); list price 42990
+4711474993595,Ihavecpu_Price,,,not_found: search 'SFG16' 0 results
+6932204538925,Ihavecpu_Price,,,not_sold: iHAVECPU does not sell smartphones (not searched)
+DC15250I5162,Ihavecpu_Price,,,not_found: search 'DC15250' 0 results
+4711636520720,Ihavecpu_Price,,,not_found: search 'G614PP' 0 results
+4711636637466,Ihavecpu_Price,,,not_found: search 'FA401EA' 0 results
+6942711307822,It_City_Price,,,not_found: search 'huawei' = 0 items
+199276134370,It_City_Price,,,not_found: no Legion Pro 5 16ADR10 (83LT009CTA / 83LT002YTA) in 'lenovo' search results
+199275064630,It_City_Price,28990,https://www.itcity.in.th/product/(Notebook)-LENOVO-IDP-SLIM-3-15IWC11-83RR003VTA_PRD202607011868,"Listed as 'LENOVO IDP SLIM 3 15IWC11-83RR003VTA' (SKU CO6-011737); regular price 36,490"
+199274168933,It_City_Price,,,not_found: no Yoga 7 2-in-1 14IPH11 (83TC0020TA) in 'lenovo' search results
+199276663108,It_City_Price,,,not_found: no Legion 5 15IAX11 (83VK004BTA) in 'lenovo' search results
+199276028372,It_City_Price,,,not_found: no Yoga 7 2-in-1 14IPH11 (83TC0051TA) in 'lenovo' search results
+4711636520683,It_City_Price,,,not_found: no ROG Zephyrus G16 GU606AX in 'asus' search results
+4711636520362,It_City_Price,,,not_found: no ROG Zephyrus G16 GU606AR in 'asus' search results
+4711636509060,It_City_Price,,,not_found: no ROG Zephyrus Duo 16 GX651AX in 'asus' search results
+4711636219952,It_City_Price,,,not_found: no ExpertBook P3 PM3606CKA in 'asus' search results (only ExpertBook BM1)
+4711636530651,It_City_Price,,,not_found: no ExpertBook P3 PM3606CHA in 'asus' search results
+4711636535243,It_City_Price,,,not_found: no ROG Strix G18 G815LW in 'asus' search results (only Strix G16 G614PR)
+4711377486040,It_City_Price,234990,https://www.itcity.in.th/product/(Notebook)-MSI-Prestige-N16-Flip-AI%2B-C1XMT-202THY_PRD202610012628,Listed as 'MSI Prestige N16 Flip AI+ C1XMT-202THY' (SKU CO6-012011); no discount
+4711081468981,It_City_Price,,,not_found: no Zenbook Flip UX363EA in 'asus' search results
+8806099235369,It_City_Price,69900,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025,"Price shown after selecting Violet + 12+256 GB (variant title 'Galaxy Z Fold8 Ultra VIOLET SHADOW (12+256GB)', SKU CE1-007679, 4 in stock)"
+6942675411931,It_City_Price,,,variant_missing: Reno16 5G page (PRD202606011685) offers only 8+256 and 12+256 GB; no 12+512GB
+199276663566,It_City_Price,,,not_found: no Legion 5 15IAX11 (83VK004CTA) in 'lenovo' search results
+821844723029,It_City_Price,,,not_found: search 'omen' lists only OMEN 15 15-gb0xxxAX models; no OMEN 16-am2067TX
+199276028396,It_City_Price,,,not_found: no Yoga Pro 7 15ASH11 (83W50006TA) in 'lenovo' search results
+196388335244,It_City_Price,,,"not_found: searches 'microsoft', 'surface', 'keyboard pen' show no Surface Flex Keyboard/Pen (8YU-00019)"
+199274109318,It_City_Price,,,"variant_missing: only Yoga Slim 7 14IPH11-83QM004PTA (52,990) listed; not 83QM0010TA"
+821844103494,It_City_Price,,,not_found: search 'omen' lists only OMEN 15 15-gb0123AX/gb0045AX/gb0085AX; no 15-ga0093TX
+199276133427,It_City_Price,,,not_found: no Legion 5 15AHP11 (83Q70069TA) in 'lenovo' search results (only LOQ 15AHP11)
+199276055408,It_City_Price,30490,https://www.itcity.in.th/product/(Notebook)-LENOVO-IDP-SLIM-5-16IMH10-83V7007HTA_PRD202608012238,"Listed as 'LENOVO IDP SLIM 5 16IMH10-83V7007HTA' (SKU CO6-011831); regular price 33,990"
+4711636670982,It_City_Price,59990,https://www.itcity.in.th/product/By-order-(Notebook-Gaming)-ASUS-TUF-Gaming-F16-FX610JM-TU036W_PRD202611012921,Listed as '[By order] ASUS TUF Gaming F16 FX610JM-TU036W' Off Black (SKU CO6-011998); preorder: marked [By order]
+6942675421114,It_City_Price,49999,https://www.itcity.in.th/product/OPPO-Find-X10-5G-6.59-200-MP-8000-mAh_PRD202610012633,"Price shown after selecting Glow Coral + 12+512 GB (variant title 'OPPO Find X10 5G 12+512GB Glow Coral', SKU CE1-008027); out_of_stock: page shows 'สินค้าหมด'"
+9S7-15Q342-059,It_City_Price,,,not_found: no Cyborg 15 B2RWFKG-059TH in 'msi' search results (only A13VE/A13VEO/A2RUDX/B13WEKG/C13 variants)
+6932204547705,It_City_Price,36999,https://www.itcity.in.th/product/VIVO-X300-Pro-(12%2B256GB)-6.78-Dimensity-9500-200MP-ZEISS-90W_PRD202608012274,"Price shown after selecting Brown (variant title 'VIVO X300Pro (12+256GB) Dune Brown', SKU CE1-007774, 1 left)"
+6941764452107,It_City_Price,,,not_found: search 'realme' (9 items) has no Realme 14 Pro
+6941764452169,It_City_Price,,,not_found: search 'realme' (9 items) has no Realme 14 Pro
+199273149674,It_City_Price,,,not_found: no Lenovo Tab Legion (ZAH20007TH) in 'lenovo' search results (only Idea Tab Pro / Idea Tab / Tab)
+199276030160,It_City_Price,,,not_found: no Legion 7 16IAX10 (83KY007LTA) in 'lenovo' search results
+199274108250,It_City_Price,,,not_found: no IdeaPad Slim 5 16AKP10 (83HY008UTA) in 'lenovo' search results
+6942711313908,It_City_Price,,,not_found: search 'huawei' = 0 items
+6932204520296,It_City_Price,31999,https://www.itcity.in.th/product/VIVO-X300-FE-3-Snapdragon-8-Gen-5_PRD202605011496,"Price shown after selecting White + 12+512 GB (variant title 'VIVO X300 FE (12+512GB) Glow White', SKU CE1-007523); out_of_stock: page shows 'สินค้าหมด'"
+6941487218431,It_City_Price,,,not_found: search 'huawei' = 0 items
+4711636487689,It_City_Price,,,not_found: no TUF Gaming A16 FA608UP in 'asus' search results
+6932554486341,It_City_Price,,,"variant_missing: Xiaomi 17 page (PRD202602011174) offers only 12+256 GB in Black/Blue (29,990, sold out); no 12+512GB / Alpine Pink"
+6932554486389,It_City_Price,,,"variant_missing: Xiaomi 17 page (PRD202602011174) offers only 12+256 GB (Black 12+256 = 29,990, sold out); no 12+512GB despite URL slug"
+6942103165825,It_City_Price,,,not_found: search 'huawei' = 0 items
+8806099423865,It_City_Price,42900,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Tab-S12%2B-X846BZAATHL-5G-(12%2B256GB)-12.6-13MP-10600-mAh_PRD202609012555,"Listed as 'Galaxy Tab S12+ X846BZAATHL 5G (12+256GB) GRAY' (SKU CO8-001133); regular price 46,900"
+6942675410637,It_City_Price,17999,https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686,"Price shown after selecting Violet + 8+128 GB (variant title 'OPPO Reno16 F 5G 8+128GB (CPH2859) Twilight Violet', SKU CE1-007605); out_of_stock: page shows 'สินค้าหมด'"
+6942675410606,It_City_Price,17999,https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686,"Price shown after selecting Purple + 8+128 GB (variant title 'OPPO Reno16 F 5G 8+128GB (CPH2859) Dream Purple', SKU CE1-007604); out_of_stock: page shows 'สินค้าหมด'"
+6942675410217,It_City_Price,18999,https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686,"Price shown after selecting White + 8+256 GB (variant title 'OPPO Reno16 F 5G 8+256GB (CPH2859) Pop White', SKU CE1-007606); out_of_stock: page shows 'สินค้าหมด'"
+4711636399845,It_City_Price,,,not_found: no Vivobook S14 D3407GA in 'asus' search results (only S5408QA/S5406SA/S3407CA)
+4711474993595,It_City_Price,42990,https://www.itcity.in.th/product/(Notebook)-ACER-Swift-Go-16-AI-SFG16-I71-708E_PRD202607011771,Listed as 'ACER Swift Go 16 AI SFG16-I71-708E' (SKU CO6-011746); single colour listing
+6932204538925,It_City_Price,,,variant_missing: no X300 FE Photographer Kit listed (search 'vivo'); only plain X300 FE page (PRD202605011496) and X500 Pro Max Photographer Kit
+DC15250I5162,It_City_Price,32990,https://www.itcity.in.th/product/(Notebook)-DELL-DC15250I5162-ODC1525000401GTH-Notebook_PRD202603011207,"Listed as 'DELL DC15250I5162-ODC1525000401GTH' (SKU CO6-011567); config code DC15250I5162 matches, Silver mentioned on page; page part no. ODC1525000401GTH vs our model DC15250I5162D7"
+4711636520720,It_City_Price,,,not_found: no ROG Strix G16 G614PP in 'asus' search results (only G614PR-TS113W)
+4711636637466,It_City_Price,,,not_found: no TUF Gaming A14 FA401EA in 'asus' search results
+6942711307822,Jaymart_Price,,,"not_found: no Pura 90s series on jaymartstore.com (searched 'Huawei Pura 90s','pura','huawei')"
+199276134370,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+199275064630,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+199274168933,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+199276663108,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+199276028372,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711636520683,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711636520362,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711636509060,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711636219952,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711636530651,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711636535243,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711377486040,Jaymart_Price,,,not_found: no matching MSI model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711081468981,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+8806099235369,Jaymart_Price,69900,https://jaymartstore.com/products/3G72bk9GawLhzS5jVP8JRK7u9QJ,"Galaxy Z Fold8 Ultra 5G 12/256GB, SKU Violet Shadow in stock"
+6942675411931,Jaymart_Price,25999,https://jaymartstore.com/products/3Gq97nAMbsAWClySuUdz8Ky9eGD,"OPPO Reno 16 5G 12/512GB, SKU Twilight Violet promo price (list 26999), stock 1"
+199276663566,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+821844723029,Jaymart_Price,,,not_found: no matching HP model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+199276028396,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+196388335244,Jaymart_Price,,,not_found: no matching MICROSOFT model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+199274109318,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+821844103494,Jaymart_Price,,,not_found: no matching HP model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+199276133427,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+199276055408,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711636670982,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+6942675421114,Jaymart_Price,49999,https://jaymartstore.com/products/3KfS9b4VsCvNOlTDZMdxQ8flGjE,OPPO Find X10 12/512GB SKU Glow Coral stock 0; out_of_stock
+9S7-15Q342-059,Jaymart_Price,,,not_found: no matching MSI model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+6932204547705,Jaymart_Price,36999,https://jaymartstore.com/products/3IA3Qz19R7TWsXqRsUK70ycPvqF,Vivo X300 Pro 5G 12/256GB SKU Dune Brown in stock
+6941764452107,Jaymart_Price,,,not_found: no Realme 14 Pro (only realme 14 / 15 Pro / 16 Pro) on search 'realme'
+6941764452169,Jaymart_Price,,,not_found: no Realme 14 Pro (only realme 14 / 15 Pro / 16 Pro) on search 'realme'
+199273149674,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+199276030160,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+199274108250,Jaymart_Price,,,not_found: no matching LENOVO model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+6942711313908,Jaymart_Price,,,not_found: no MatePad Air on search 'matepad'
+6932204520296,Jaymart_Price,,,"variant_missing: VIVO X300 FE 5G 12/512GB listing has no colour SKUs, Glow White not confirmable, https://jaymartstore.com/products/3DKnnGJJ0FZwnnxO0fiivwrJpUr"
+6941487218431,Jaymart_Price,,,not_found: no MatePad 10.4 on search 'matepad'
+4711636487689,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+6932554486341,Jaymart_Price,,,not_found: Xiaomi 17 not listed (only 17T / 17T Pro) on search 'xiaomi 17'
+6932554486389,Jaymart_Price,,,not_found: Xiaomi 17 not listed (only 17T / 17T Pro) on search 'xiaomi 17'
+6942103165825,Jaymart_Price,,,"variant_missing: Jaymart MatePad 11.5 (2025) WiFi 8/256GB only has Gray/Blue SKUs (no Violet), https://jaymartstore.com/products/huawei-matepad-115-2025-wifi-256gb"
+8806099423865,Jaymart_Price,,,"not_found: no Galaxy Tab S12+ (searched 's12','tab s12','samsung tab')"
+6942675410637,Jaymart_Price,17499,https://jaymartstore.com/products/3F1Ht8BC1icxMgA0811o0pLRmpm,OPPO Reno 16F 5G 8/128GB SKU Twilight Violet promo price (list 17999)
+6942675410606,Jaymart_Price,17499,https://jaymartstore.com/products/3F1Ht8BC1icxMgA0811o0pLRmpm,OPPO Reno 16F 5G 8/128GB SKU Dream Purple promo price (list 17999)
+6942675410217,Jaymart_Price,18499,https://jaymartstore.com/products/3F1JQg6DUU857yljHycEv2YvCqS,OPPO Reno 16F 5G 8/256GB SKU Pop White promo price (list 18999)
+4711636399845,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711474993595,Jaymart_Price,,,not_found: no matching ACER model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+6932204538925,Jaymart_Price,,,"variant_missing: only VIVO X300 FE Photographer Kit 12/256GB listed (no 12/512GB kit), https://jaymartstore.com/products/3DKpUgSHeSuepThfweojUnse2cW"
+DC15250I5162,Jaymart_Price,,,not_found: no matching DELL model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711636520720,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+4711636637466,Jaymart_Price,,,not_found: no matching ASUS model on jaymartstore.com (brand search returned only older/unrelated notebooks or nothing)
+6942711307822,Jib_Price,,,"not_found: no Huawei Pura products on jib.co.th (searched 'Pura 90', 'PURA', 'HUAWEI')"
+199276134370,Jib_Price,84990,https://www.jib.co.th/web/product/readProduct/85841/1352,matched by Product_Name code 83LT009CTA; Model column says 83LT002YTA (not checked)
+199275064630,Jib_Price,33490,https://www.jib.co.th/web/product/readProduct/85640/1820,
+199274168933,Jib_Price,,,variant_missing: 83TC0020TA not listed; JIB has 83TC0021TA/83TC0050TA/83TC0051TA only
+199276663108,Jib_Price,69990,https://www.jib.co.th/web/product/readProduct/87823/1352,
+199276028372,Jib_Price,47990,https://www.jib.co.th/web/product/readProduct/85681/158,
+4711636520683,Jib_Price,189990,https://www.jib.co.th/web/product/readProduct/85192/1341,JIB colour name: Eclipse Gray
+4711636520362,Jib_Price,139990,https://www.jib.co.th/web/product/readProduct/85195/1341,JIB colour name: Eclipse Gray
+4711636509060,Jib_Price,235990,https://www.jib.co.th/web/product/readProduct/85199/1341,
+4711636219952,Jib_Price,,,variant_missing: PM3606CKA-MB0263WS not listed; JIB has PM3606CKA-MB0300WS only
+4711636530651,Jib_Price,31990,https://www.jib.co.th/web/product/readProduct/86576/2602,
+4711636535243,Jib_Price,149990,https://www.jib.co.th/web/product/readProduct/85116/1341,
+4711377486040,Jib_Price,234990,https://www.jib.co.th/web/product/readProduct/88273/1822,
+4711081468981,Jib_Price,,,not_found: no UX363 results on jib.co.th
+8806099235369,Jib_Price,,,variant_missing: JIB lists Z Fold 8 Ultra 12GB/512GB and 16GB/1TB only (no 12GB/256GB)
+6942675411931,Jib_Price,,,variant_missing: JIB lists Reno16 5G 8/256 and 12/256 only (no 12GB/512GB)
+199276663566,Jib_Price,69990,https://www.jib.co.th/web/product/readProduct/86966/1352,
+821844723029,Jib_Price,,,"not_found: 16-am2067TX not listed (searched 'am2067TX', 'OMEN 16')"
+199276028396,Jib_Price,77990,https://www.jib.co.th/web/product/readProduct/87174/1820,
+196388335244,Jib_Price,,,not_found: 8YU-00019 / Signature Flex keyboard not listed
+199274109318,Jib_Price,,,variant_missing: 83QM0010TA not listed; JIB has 83QM004NTA/83QM004PTA/83QM000YTA only
+821844103494,Jib_Price,74990,https://www.jib.co.th/web/product/readProduct/85651/1343,out_of_stock
+199276133427,Jib_Price,66990,https://www.jib.co.th/web/product/readProduct/86478/1352,out_of_stock
+199276055408,Jib_Price,34990,https://www.jib.co.th/web/product/readProduct/85648/1820,out_of_stock
+4711636670982,Jib_Price,59990,https://www.jib.co.th/web/product/readProduct/86509/1341,
+6942675421114,Jib_Price,,,"not_found: no OPPO Find X products on jib.co.th (searched 'FIND X10', 'FIND X')"
+9S7-15Q342-059,Jib_Price,38990,https://www.jib.co.th/web/product/readProduct/79032/1344,out_of_stock
+6932204547705,Jib_Price,,,variant_missing: JIB lists vivo X300 Pro 12GB/256GB Phantom Black only (no Dune Brown)
+6941764452107,Jib_Price,,,not_found: no Realme 14 Pro on jib.co.th (only Realme C-series)
+6941764452169,Jib_Price,,,not_found: no Realme 14 Pro on jib.co.th (only Realme C-series)
+199273149674,Jib_Price,,,not_found: Lenovo Tab Legion / ZAH20007TH not listed
+199276030160,Jib_Price,89990,https://www.jib.co.th/web/product/readProduct/85876/1352,out_of_stock
+199274108250,Jib_Price,38990,https://www.jib.co.th/web/product/readProduct/83323/1820,JIB colour name: Luna Grey
+6942711313908,Jib_Price,,,not_found: MatePad Air not listed (JIB lists MatePad 11.5/11.5S/12X/Pro 12.2/Mini only)
+6932204520296,Jib_Price,,,variant_missing: JIB lists X300 FE Glow White in 12GB/256GB only; 12GB/512GB only in Luxe Black/Mist Purple
+6941487218431,Jib_Price,,,not_found: MatePad 10.4 not listed
+4711636487689,Jib_Price,63990,https://www.jib.co.th/web/product/readProduct/84713/1341,out_of_stock; same SKU FA608UP-QT024W but JIB names colour 'Jaeger Gray' (file says Volt Green)
+6932554486341,Jib_Price,,,not_found: Xiaomi 17 not listed
+6932554486389,Jib_Price,,,not_found: Xiaomi 17 not listed
+6942103165825,Jib_Price,12990,https://www.jib.co.th/web/product/readProduct/88745/1167,out_of_stock
+8806099423865,Jib_Price,46900,https://www.jib.co.th/web/product/readProduct/88734/14,out_of_stock
+6942675410637,Jib_Price,17999,https://www.jib.co.th/web/product/readProduct/87511/9,
+6942675410606,Jib_Price,17999,https://www.jib.co.th/web/product/readProduct/87509/9,
+6942675410217,Jib_Price,18999,https://www.jib.co.th/web/product/readProduct/86508/9,
+4711636399845,Jib_Price,37990,https://www.jib.co.th/web/product/readProduct/83039/121,"sale price after 6,000 instant discount (list 43,990); JIB colour name: Cool Silver"
+4711474993595,Jib_Price,42990,https://www.jib.co.th/web/product/readProduct/85259/1815,JIB colour name: Titanium Gray
+6932204538925,Jib_Price,,,variant_missing: JIB lists X300 FE 12GB/512GB Luxe Black without Photographer Kit only
+DC15250I5162,Jib_Price,,,variant_missing: DC15250I5162 not listed; JIB has DC15250I5081/I5082/I7162/I7163
+4711636520720,Jib_Price,76990,https://www.jib.co.th/web/product/readProduct/84708/1341,
+4711636637466,Jib_Price,67990,https://www.jib.co.th/web/product/readProduct/86255/1341,out_of_stock
+6942711307822,Speedcom_Price,,,"not_found: searched 'Pura 90s Pro Max', 'Pura', 'Huawei' - no Huawei Pura phones listed"
+199276134370,Speedcom_Price,77490,https://speedcom.co.th/products/lenovo-legion-pro-5-16adr10-83lt009cta,"Matched by Product_Name code 83LT009CTA (Model field says 83LT002YTA, which is not listed on Speedcom)"
+199275064630,Speedcom_Price,30990,https://speedcom.co.th/products/lenovo-ips3-15iwc11-83rr003vta,
+199274168933,Speedcom_Price,,,variant_missing: only 83TC0051TA listed for Yoga 7 2-in-1 14IPH11; 83TC0020TA not found
+199276663108,Speedcom_Price,,,variant_missing: only Legion 5 15IAX11-83VK004ATA listed; 83VK004BTA not found
+199276028372,Speedcom_Price,46990,https://speedcom.co.th/products/lenovo-yoga7-2-in1-14iph11-83tc0051ta,
+4711636520683,Speedcom_Price,,,variant_missing: only Zephyrus G16 GU606AW-TB118WA listed; GU606AX-TB082WA not found
+4711636520362,Speedcom_Price,,,variant_missing: only Zephyrus G16 GU606AW-TB118WA listed; GU606AR-TB056WA not found
+4711636509060,Speedcom_Price,235990,https://speedcom.co.th/products/asus-gx651ax-sr006wa,out_of_stock; Exact code GX651AX-SR006WA; page labels color as black (สีดำ) vs Stellar Grey in master name
+4711636219952,Speedcom_Price,,,variant_missing: only ExpertBook P3 PM3606CHA-MB0173WS listed; PM3606CKA-MB0263WS not found
+4711636530651,Speedcom_Price,31990,https://speedcom.co.th/products/asus-expertbook-p3-g2-pm3606cha-mb0173ws-ryzen-7,out_of_stock
+4711636535243,Speedcom_Price,,,variant_missing: only ROG Strix G18 G815LM-TT167W listed; G815LW-SA270W not found
+4711377486040,Speedcom_Price,234990,https://speedcom.co.th/products/msi-prestige-n16-flip-ai-c1xmt-202thy,
+4711081468981,Speedcom_Price,,,"not_found: searched 'UX363EA-HP701WS', 'UX363'"
+8806099235369,Speedcom_Price,,,"not_found: searched 'Fold8 Ultra', 'Z Fold8', 'Fold8', 'Fold 8'"
+6942675411931,Speedcom_Price,,,variant_missing: only OPPO Reno16 F (8+256GB) listed; Reno16 (12+512GB) not found
+199276663566,Speedcom_Price,,,variant_missing: only Legion 5 15IAX11-83VK004ATA listed; 83VK004CTA not found
+821844723029,Speedcom_Price,77490,https://speedcom.co.th/products/hp-omen-16-am2067tx,
+199276028396,Speedcom_Price,,,"not_found: searched '83W50006TA', 'Yoga Pro 7' - no 15ASH11 listed"
+196388335244,Speedcom_Price,,,"not_found: searched '8YU-00019', 'Signature Flex', 'Surface', 'Microsoft'"
+199274109318,Speedcom_Price,,,"not_found: searched '83QM0010TA', 'Yoga Slim 7' - no 14IPH11 Yoga Slim 7 listed"
+821844103494,Speedcom_Price,63490,https://speedcom.co.th/products/hp-hypex-omen-15-ga0093tx,
+199276133427,Speedcom_Price,58990,https://speedcom.co.th/products/%E0%B9%82%E0%B8%99%E0%B9%8A%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%89%E0%B8%84-lenovo-legion-5-15-3-inch-gaming-laptop-15ahp11-83q70069ta-%E0%B8%AA%E0%B8%B5%E0%B8%94%E0%B8%B3-eclipse-black,
+199276055408,Speedcom_Price,,,"not_found: searched '83V7007HTA', 'IdeaPad Slim 5' - no 16IMH10 listed"
+4711636670982,Speedcom_Price,,,"not_found: searched 'FX610JM-TU036W', 'FX610', 'TUF Gaming 16'"
+6942675421114,Speedcom_Price,,,"not_found: searched 'Find X10', 'OPPO Find' - no Find X10 listed"
+9S7-15Q342-059,Speedcom_Price,38990,https://speedcom.co.th/products/msi-cyborg-15-b2rwfkg-059th,out_of_stock
+6932204547705,Speedcom_Price,,,"not_found: searched 'X300 Pro', 'vivo X300' - only vivo V70 models listed"
+6941764452107,Speedcom_Price,,,"not_found: searched 'Realme 14 Pro', 'realme' - no realme products listed"
+6941764452169,Speedcom_Price,,,"not_found: searched 'Realme 14 Pro', 'realme' - no realme products listed"
+199273149674,Speedcom_Price,29990,https://speedcom.co.th/products/lenovo-tab-legion-zah20007th,"Matched by exact part number ZAH20007TH, black (page title does not state RAM/storage)"
+199276030160,Speedcom_Price,84990,https://speedcom.co.th/products/lenovo-legion-7-16iax10-83ky007lta,
+199274108250,Speedcom_Price,33990,https://speedcom.co.th/products/lenovo-ips5-16akp10-83hy008uta,
+6942711313908,Speedcom_Price,,,"not_found: searched 'MatePad', 'MatePad Air' - no Huawei tablets listed"
+6932204520296,Speedcom_Price,,,"not_found: searched 'X300 FE', 'vivo X300'"
+6941487218431,Speedcom_Price,,,not_found: searched 'MatePad' - no Huawei tablets listed
+4711636487689,Speedcom_Price,63990,https://speedcom.co.th/products/asus-fa608up-qt024w,Exact code FA608UP-QT024W; page labels color as gray (สีเทา) vs Volt Green in master name
+6932554486341,Speedcom_Price,,,not_found: searched 'Xiaomi 17' - only Redmi 17 / Xiaomi 15T listed
+6932554486389,Speedcom_Price,,,not_found: searched 'Xiaomi 17' - only Redmi 17 / Xiaomi 15T listed
+6942103165825,Speedcom_Price,,,not_found: searched 'MatePad 11.5' - no Huawei tablets listed
+8806099423865,Speedcom_Price,,,"not_found: searched 'Tab S12', 'Galaxy Tab' - no Samsung tablets listed"
+6942675410637,Speedcom_Price,,,variant_missing: only OPPO Reno16 F (8+256GB) purple listed; 8+128GB not found
+6942675410606,Speedcom_Price,,,variant_missing: only OPPO Reno16 F (8+256GB) purple listed; 8+128GB not found
+6942675410217,Speedcom_Price,,,variant_missing: Reno16 F (8+256GB) listed only in purple (SKU 6942675410200); Pop White not found
+4711636399845,Speedcom_Price,37990,https://speedcom.co.th/products/asus-d3407ga-oled719wa,
+4711474993595,Speedcom_Price,42990,https://speedcom.co.th/products/acer-swift-go-16-ai-sfg16-i71-708e,
+6932204538925,Speedcom_Price,,,"not_found: searched 'X300 FE', 'vivo X300'"
+DC15250I5162,Speedcom_Price,,,variant_missing: Dell 15 DC15250 listed only as I7162 / I7164 / I5082 / C3081; I5162 not found
+4711636520720,Speedcom_Price,76990,https://speedcom.co.th/products/%E0%B9%82%E0%B8%99%E0%B9%8A%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84-asus-rog-strix-g16-g614pm-ts238w-%E0%B8%AA%E0%B8%B5%E0%B9%80%E0%B8%97%E0%B8%B2-eclipse-gray-copy,Page title/SKU is G614PP-TS138W (URL handle is a leftover 'copy' slug)
+4711636637466,Speedcom_Price,,,"not_found: searched 'FA401EA', 'TUF Gaming A14'"
+6942711307822,Tgfone_Price,,,not_found: tgfone search 'Pura' / 'Pura 90s' lists only Pura 90s Pro (non-Max) and Pura 80 Ultra; no Pura 90s Pro Max
+199276134370,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+199275064630,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+199274168933,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+199276663108,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+199276028372,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711636520683,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711636520362,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711636509060,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711636219952,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711636530651,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711636535243,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711377486040,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711081468981,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+8806099235369,Tgfone_Price,69900,https://www.tgfone.com/product/detail/5680/,Page title 'Samsung Galaxy Z Fold 8 Ultra (12/256GB) : Violet shadow'; product code on page = 8806099235369 (exact match)
+6942675411931,Tgfone_Price,,,"variant_missing: tgfone search 'Reno' lists Reno 16 5G Twilight Violet only as 8/256GB (21,499) and 12/256GB (23,999); no 12/512GB"
+199276663566,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+821844723029,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+199276028396,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+196388335244,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+199274109318,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+821844103494,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+199276133427,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+199276055408,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711636670982,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+6942675421114,Tgfone_Price,,,"variant_missing: tgfone 'Find X10' lists Find X10 5G 12/256GB Glow Coral (43,999) and 12/512GB Mist Grey (49,999); no 12/512GB Glow Coral"
+9S7-15Q342-059,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+6932204547705,Tgfone_Price,,,not_found: tgfone search 'X300' lists only x300 Ultra and x300 FE; no X300 Pro
+6941764452107,Tgfone_Price,,,not_found: tgfone search 'Realme' lists C100/C100x/15T/16/16 Pro/16 Pro+; no realme 14 Pro
+6941764452169,Tgfone_Price,,,not_found: tgfone search 'Realme' lists C100/C100x/15T/16/16 Pro/16 Pro+; no realme 14 Pro
+199273149674,Tgfone_Price,,,not_found: tgfone search 'Legion' returned 0 items
+199276030160,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+199274108250,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+6942711313908,Tgfone_Price,29990,https://www.tgfone.com/product/detail/5840/,HUAWEI Matepad Air WOOKI-W09DK Wifi (8/256GB) : White; product code on page 6942711313908SX
+6932204520296,Tgfone_Price,31999,https://www.tgfone.com/product/detail/5547/,vivo x300 FE 5G (12/512GB) : Glow White; product code on page = 6932204520296 (exact match)
+6941487218431,Tgfone_Price,,,"not_found: tgfone search 'MatePad' lists only MatePad Pro Max, MatePad Air, MatePad Mini; no MatePad 10.4"
+4711636487689,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+6932554486341,Tgfone_Price,,,not_found: tgfone search 'Xiaomi 17' lists only Redmi Note 17 series; no Xiaomi 17
+6932554486389,Tgfone_Price,,,not_found: tgfone search 'Xiaomi 17' lists only Redmi Note 17 series; no Xiaomi 17
+6942103165825,Tgfone_Price,,,"not_found: tgfone search 'MatePad' lists only MatePad Pro Max, MatePad Air, MatePad Mini; no MatePad 11.5 2025"
+8806099423865,Tgfone_Price,46900,https://www.tgfone.com/product/detail/5902/,Samsung Galaxy Tab S12+ 5G (12/256GB) : Gray; product code on page 8806099423865BD
+6942675410637,Tgfone_Price,17499,https://www.tgfone.com/product/detail/5618/,"out_of_stock; product code on page = 6942675410637 (exact match) but page title says 'Dream Purple' (likely site labeling error; no Twilight Violet 8/128 listing exists); was 17,999"
+6942675410606,Tgfone_Price,17499,https://www.tgfone.com/product/detail/5617/,"OPPO Reno 16F 5G (8/128GB) : Dream Purple; product code on page = 6942675410606 (exact match); was 17,999"
+6942675410217,Tgfone_Price,18499,https://www.tgfone.com/product/detail/5619/,"OPPO Reno 16F 5G (8/256GB) : Pop White; product code on page = 6942675410217 (exact match); was 18,999"
+4711636399845,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711474993595,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+6932204538925,Tgfone_Price,,,"variant_missing: tgfone 'X300' lists X300 FE + Photographer Kit 12/512GB only in Glow White (37,999, OOS); Luxe Black kit only 12/256GB; no 12/512GB Luxe Black kit"
+DC15250I5162,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711636520720,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+4711636637466,Tgfone_Price,,,not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched
+5103250021WH,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-n5-16plus512gb-misty-white,
+196388720286,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-ms-surface/notebook-microsoft-surface-laptop-13-8in-m10-16-512-ep2-59033-platinum,
+6942711307822,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-huawei/huawei-pura-90s-pro-max-12plus512gb-graphite-black,
+4711636662949,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-proart-p16-h7606wx-se912wa-nano-black-,price_now 159990
+4711636662949,Advice_Price,159990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-proart-p16-h7606wx-se912wa-nano-black-,price_now 159990; updated from 145990
+199276134370,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-pro-5-16adr10-83lt009cta-eclipse-black-,price_now 82990
+199276134370,Advice_Price,82990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-pro-5-16adr10-83lt009cta-eclipse-black-,price_now 82990; updated from 67490
+199276663108,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-5-15iax11-83vk004bta-eclipse-black-,price_now 70990
+199276663108,Advice_Price,70990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-5-15iax11-83vk004bta-eclipse-black-,price_now 70990; updated from 59290
+199276028372,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-2in1/notebook-2in1-lenovo/notebook-lenovo-yoga-7-2-in-1-14iph11-83tc0051ta-luna-grey-,price_now 45990
+199276028372,Advice_Price,45990,https://www.advice.co.th/product/notebook-2in1/notebook-2in1-lenovo/notebook-lenovo-yoga-7-2-in-1-14iph11-83tc0051ta-luna-grey-,price_now 45990; updated from 43490
+4711636509060,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-zephyrus-duo-16-gx651ax-sr006wa-stellar-grey-,price_now 235990
+4711636509060,Advice_Price,235990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-zephyrus-duo-16-gx651ax-sr006wa-stellar-grey-,price_now 235990; updated from 210990
+4711636530651,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-expertbook-p3-pm3606cha-mb0173ws-misty-grey-,price_now 28990
+4711636530651,Advice_Price,28990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-expertbook-p3-pm3606cha-mb0173ws-misty-grey-,price_now 28990; updated from 27490
+4711636535243,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g18-g815lw-sa270w-volt-green-,price_now 144990
+4711636535243,Advice_Price,144990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g18-g815lw-sa270w-volt-green-,price_now 144990; updated from 136490
+4711377486040,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-msi/notebook-rtx-spark-msi-prestige-n16-flip-aiplus-c1xmt-202thy-platinum-gray-,price_now 234990
+4711377486040,Advice_Price,234990,https://www.advice.co.th/product/notebook/notebook-msi/notebook-rtx-spark-msi-prestige-n16-flip-aiplus-c1xmt-202thy-platinum-gray-,price_now 234990; updated from 225990
+6942675411931,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-12plus512gb-twilight-viloet,
+199276028396,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-yoga-pro-7-15ash11-83w50006ta-thunder-grey-,price_now 73990
+199276028396,Advice_Price,73990,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-yoga-pro-7-15ash11-83w50006ta-thunder-grey-,price_now 73990; updated from 70690
+196388335244,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-2in1/microsoft-surface-accessories/microsoft-surface-pro-13-inch-keyboard-black-with-pen-8yu-00019-,
+6942711313915,Advice_Stock_Availability,Y,https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-12-quot-wi-fi-8plus256gb-huawei-matepad-air-airy-blue,
+199276133427,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-5-15ahp11-83q70069ta-eclipse-black-,price_now 63990
+199276133427,Advice_Price,63990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-5-15ahp11-83q70069ta-eclipse-black-,price_now 63990; updated from 48790
+4711636670982,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-f16-fx610jm-tu036w-off-black-,price_now 59990
+4711636670982,Advice_Price,59990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-f16-fx610jm-tu036w-off-black-,price_now 59990; updated from 53990
+6932554484187,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17-ultra-16plus512gb-black,
+6932204547705,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-x300-pro-12plus256gb-dune-brown,
+199273149674,Advice_Stock_Availability,Y,https://www.advice.co.th/product/tablet-wi-fi/tablet-lenovo-wi-fi/tablet-8-8-quot-wi-fi-16plus512gb-lenovo-legion-tab-gen-5-zah20007th-eclipse-black,
+199274108250,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-5-16akp10-83hy008uta-luna-grey-,price_now 33990
+199274108250,Advice_Price,33990,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-5-16akp10-83hy008uta-luna-grey-,price_now 33990; updated from 28990
+6942711313908,Advice_Stock_Availability,Y,https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-12-quot-wi-fi-8plus256gb-huawei-matepad-air-white,
+6932204520296,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-x300-fe-12plus512gb-glow-white,
+6932554486341,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17-12plus512gb-alpine-pink,
+6932554486389,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17-12plus512gb-black,
+6942103165825,Advice_Stock_Availability,Y,https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-11-5-quot-wi-fi-8plus256gb-huawei-matepad-2025-new-violet,
+8806099423865,Advice_Stock_Availability,Y,https://www.advice.co.th/product/tablet-cellular/tablet-samsung-cellular/tablet-12-6-quot-5g-12plus256gb-samsung-galaxy-tab-s12plus-x846bzaathl-gray,
+6942675410637,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus128gb-twilight-violet,
+6942675410217,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus256gb-pop-white,out_of_stock (แจ้งเตือนฉันเมื่อมีสินค้า)
+4711636399845,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-d3407ga-oled719wa-cool-silver-,price_now 37990
+4711636399845,Advice_Price,37990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-d3407ga-oled719wa-cool-silver-,price_now 37990; updated from 33990
+4711474993595,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-acer/notebook-acer-swift-go-16-ai-sfg16-i71-708e-titanium-gray-,price_now 42990
+4711474993595,Advice_Price,42990,https://www.advice.co.th/product/notebook/notebook-acer/notebook-acer-swift-go-16-ai-sfg16-i71-708e-titanium-gray-,price_now 42990; updated from 38990
+DC15250I5162,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-dell/notebook-dell-dc15250-dc15250i5162-platinum-silver-,price_now 25990
+DC15250I5162,Advice_Price,25990,https://www.advice.co.th/product/notebook/notebook-dell/notebook-dell-dc15250-dc15250i5162-platinum-silver-,price_now 25990; updated from 24990
+4711636520720,Advice_Stock_Availability,N,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g16-g614pp-ts138w-eclipse-gray-,out_of_stock (แจ้งเตือนฉันเมื่อมีสินค้า); price_now 76990
+4711636520720,Advice_Price,76990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g16-g614pp-ts138w-eclipse-gray-,out_of_stock (แจ้งเตือนฉันเมื่อมีสินค้า); price_now 76990; updated from 69990
+4711636637466,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a14-fa401ea-rg048wa-jaeger-gray-,price_now 67990
+4711636637466,Advice_Price,67990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a14-fa401ea-rg048wa-jaeger-gray-,price_now 67990; updated from 63990
+195950643992,Advice_Stock_Availability,Y,https://www.advice.co.th/product/iphone/iphone-17/apple-iphone-17-256gb-mist-blue-mg6l4zp-a-,price_now 34490
+195950643992,Advice_Price,34490,https://www.advice.co.th/product/iphone/iphone-17/apple-iphone-17-256gb-mist-blue-mg6l4zp-a-,price_now 34490; updated from 34290
+199275064630,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48729/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-3-15iwc11-83rr003vta-(luna-grey)-(2y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+199276663108,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/49387/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15iax11-83vk004bta-(eclipse-black)-(3y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+199276028372,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48501/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-yoga-7-2-in-1-14iph11-83tc0051ta-(luna-grey)-(3y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+4711636530651,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/49500/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%81%E0%B8%A3)-asus-expertbook-p3-pm3606cha-mb0173ws-(misty-grey)-(2y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+4711636535243,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/50177/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-rog-strix-g18-g815lw-sa270w-(volt-green)-(3y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+4711377486040,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/51464/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-msi-prestige-n16-flip-ai-c1xmt-202thy-(stellar-gray)-(2y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled; page color label STELLAR GRAY (input name says Platinum Gray); model code matches"
+199276663566,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/49473/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15iax11-83vk004cta-(glacier-white)-(3y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+821844103494,Ihavecpu_Stock_Availability,N,https://ihavecpu.com/product/47874/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-hp-hyperx-omen-15-ga0093tx-(shadow-black)-(2y),"out_of_stock (page badge สินค้าหมด, add-to-cart disabled)"
+199276133427,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/49317/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15ahp11-83q70069ta-(eclipse-black)-(3y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+199276055408,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48751/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-5-16imh10-83v7007hta-(luna-grey)-(2y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+4711636670982,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/49324/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-tuf-gaming-16-fx610jm-tu036w-(off-black)-(2y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+199273149674,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/49582/tablet-(%E0%B9%81%E0%B8%97%E0%B9%87%E0%B8%9A%E0%B9%80%E0%B8%A5%E0%B9%87%E0%B8%95)-lenovo-legion-tab-zah20007th-(eclipse-black)-(1y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+199274108250,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/46335/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-5-16akp10-83hy008uta-(luna-grey)-(2y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+4711636487689,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/49541/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-tuf-gaming-a16-fa608up-qt024w-(jaeger-gray)-(2y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled; page color label JAEGER GRAY (input name says Volt Green); model code FA608UP-QT024W matches"
+4711636399845,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48139/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-vivobook-s14-d3407ga-oled719wa-(cool-silver)-(3y),"in stock: badge มีสินค้า, เพิ่มในตะกร้า enabled"
+196388720286,It_City_Stock_Availability,N,https://www.itcity.in.th/product/Pre-Order-(Notebook)-Surface-Laptop-13.8in-M10Snapdragon-X2-Plus16GB512GB-Platinum_PRD202606011718,"preorder; title [Pre-Order], ships 3-7 working days"
+8806099235291,It_City_Stock_Availability,N,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025,out_of_stock; variant Cream 12+512GB (SKU CE1-007681) shows สินค้าหมด
+199275064630,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook)-LENOVO-IDP-SLIM-3-15IWC11-83RR003VTA_PRD202607011868,คงเหลือ 5
+4711377486040,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook)-MSI-Prestige-N16-Flip-AI%2B-C1XMT-202THY_PRD202610012628,คงเหลือ 1
+8806099235369,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025,variant Violet Shadow 12+256GB (SKU CE1-007679) คงเหลือ 4
+199276055408,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook)-LENOVO-IDP-SLIM-5-16IMH10-83V7007HTA_PRD202608012238,คงเหลือ 1
+4711636670982,It_City_Stock_Availability,N,https://www.itcity.in.th/product/By-order-(Notebook-Gaming)-ASUS-TUF-Gaming-F16-FX610JM-TU036W_PRD202611012921,preorder; title [By order]
+6942675421114,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Find-X10-5G-6.59-200-MP-8000-mAh_PRD202610012633,out_of_stock; variant Glow Coral 12+512GB (SKU CE1-008027) shows สินค้าหมด
+6932204547705,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/VIVO-X300-Pro-(12%2B256GB)-6.78-Dimensity-9500-200MP-ZEISS-90W_PRD202608012274,variant Dune Brown 12+256GB (SKU CE1-007774) คงเหลือ 1
+6932204520296,It_City_Stock_Availability,N,https://www.itcity.in.th/product/VIVO-X300-FE-3-Snapdragon-8-Gen-5_PRD202605011496,out_of_stock; variant Glow White 12+512GB (SKU CE1-007523) shows สินค้าหมด
+8806099423865,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Tab-S12%2B-X846BZAATHL-5G-(12%2B256GB)-12.6-13MP-10600-mAh_PRD202609012555,คงเหลือ 1
+6942675410637,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686,out_of_stock; variant Twilight Violet 8+128GB (SKU CE1-007605) shows สินค้าหมด
+6942675410606,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686,out_of_stock; variant Dream Purple 8+128GB (SKU CE1-007604) shows สินค้าหมด
+6942675410217,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686,out_of_stock; variant Pop White 8+256GB (SKU CE1-007606) shows สินค้าหมด
+4711474993595,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook)-ACER-Swift-Go-16-AI-SFG16-I71-708E_PRD202607011771,คงเหลือ 1
+DC15250I5162,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook)-DELL-DC15250I5162-ODC1525000401GTH-Notebook_PRD202603011207,คงเหลือ 2
+8806099235369,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3G72bk9GawLhzS5jVP8JRK7u9QJ,variant Violet Shadow stock 44 (page data)
+6942675411931,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3Gq97nAMbsAWClySuUdz8Ky9eGD,variant Twilight Violet stock 1 (page data)
+6942675421114,Jaymart_Stock_Availability,N,https://jaymartstore.com/products/3KfS9b4VsCvNOlTDZMdxQ8flGjE,out_of_stock; variant Glow Coral stock 0 (page data)
+6932204547705,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3IA3Qz19R7TWsXqRsUK70ycPvqF,variant Dune Brown stock 6 (page data)
+6942675410637,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3F1Ht8BC1icxMgA0811o0pLRmpm,variant Twilight Violet stock 22 (page data)
+6942675410606,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3F1Ht8BC1icxMgA0811o0pLRmpm,variant Dream Purple stock 121 (page data)
+6942675410217,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3F1JQg6DUU857yljHycEv2YvCqS,variant Pop White stock 338 (page data)
+195950643992,Jaymart_Stock_Availability,N,https://jaymartstore.com/products/32XLYxTCZ1toDAkRktWfHEsKcKF,out_of_stock; variant มิสต์บลู (Mist Blue) stock 0 (page data)
+199274295318,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/83697/NOTEBOOK--โน้ตบุ๊ค--LENOVO-LEGION-5-15AGP11-83Q6001MTA---ECLIPSE-BLACK,out_of_stock (สินค้าหมดชั่วคราว)
+821844723197,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/85656/NOTEBOOK--โน้ตบุ๊ค--HP-HYPERX-OMEN-16-AP1022AX---BLACK,out_of_stock (สินค้าหมดชั่วคราว)
+196388720286,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85878/1821/NOTEBOOK--โน้ตบุ๊ค--MICROSOFT-SURFACE-LAPTOP-13-8-INCH-M10-16GB-512GB---PLATINUM,
+8806099235291,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/86598/10/SMARTPHONE--สมาร์ทโฟน--SAMSUNG-GALAXY-Z-FOLD-8-ULTRA---12GB-512GB-CREAM,out_of_stock (สินค้าหมดชั่วคราว)
+4711636662949,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/86448/1816/NOTEBOOK--โน้ตบุ๊ค--ASUS-PROART-P16-H7606WX-SE912WA---NANO-BLACK,out_of_stock (สินค้าหมดชั่วคราว)
+199276134370,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85841/1352,
+199275064630,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85640/1820,
+199276663108,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/87823/1352,
+199276028372,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85681/158,
+4711636520683,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85192/1341,
+4711636520362,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85195/1341,
+4711636509060,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85199/1341,
+4711636530651,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/86576/2602,
+4711636535243,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85116/1341,
+4711377486040,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88273/1822,
+199276663566,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/86966/1352,
+199276028396,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/87174/1820,
+821844103494,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/85651/1343,out_of_stock (สินค้าหมดชั่วคราว)
+199276133427,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/86478/1352,
+199276055408,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/85648/1820,out_of_stock (สินค้าหมดชั่วคราว)
+4711636670982,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/86509/1341,
+9S7-15Q342-059,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/79032/1344,out_of_stock (สินค้าหมดชั่วคราว)
+199276030160,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/85876/1352,out_of_stock (สินค้าหมดชั่วคราว)
+199274108250,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/83323/1820,
+4711636487689,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/84713/1341,price_now 58990; page shows color JAEGER GRAY (model code FA608UP-QT024W matches)
+4711636487689,Jib_Price,58990,https://www.jib.co.th/web/product/readProduct/84713/1341,price_now 58990; page shows color JAEGER GRAY (model code FA608UP-QT024W matches); updated from 63990
+6942103165825,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/88745/1167,out_of_stock (สินค้าหมดชั่วคราว)
+8806099423865,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/88734/14,out_of_stock (สินค้าหมดชั่วคราว)
+6942675410637,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/87511/9,
+6942675410606,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/87509/9,
+6942675410217,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/86508/9,
+4711636399845,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/83039/121,
+4711474993595,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85259/1815,
+4711636520720,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/84708/1341,
+4711636637466,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/86255/1341,out_of_stock (สินค้าหมดชั่วคราว)
+195950643992,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/80294/3129/Apple-iPhone-17-256GB---Mist-Blue,out_of_stock (สินค้าหมดชั่วคราว)
+821844723197,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/hp-hyperx-omen-16-ap1022ax,in stock: หยิบใส่ตะกร้า enabled
+4711636662949,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-h7606wx-se912wa,in stock: หยิบใส่ตะกร้า enabled
+199276134370,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/lenovo-legion-pro-5-16adr10-83lt009cta,in stock: หยิบใส่ตะกร้า enabled
+199275064630,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/lenovo-ips3-15iwc11-83rr003vta,in stock: หยิบใส่ตะกร้า enabled
+199276028372,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/lenovo-yoga7-2-in1-14iph11-83tc0051ta,in stock: หยิบใส่ตะกร้า enabled
+4711636509060,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/asus-gx651ax-sr006wa,"out_of_stock (page: สินค้าหมด, add-to-cart disabled, inventory_quantity 0)"
+4711636530651,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/asus-expertbook-p3-g2-pm3606cha-mb0173ws-ryzen-7,"out_of_stock (page: สินค้าหมด, add-to-cart disabled, inventory_quantity 0)"
+4711377486040,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/msi-prestige-n16-flip-ai-c1xmt-202thy,in stock: หยิบใส่ตะกร้า enabled
+821844723029,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/hp-omen-16-am2067tx,in stock: หยิบใส่ตะกร้า enabled
+821844103494,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/hp-hypex-omen-15-ga0093tx,in stock: หยิบใส่ตะกร้า enabled
+199276133427,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/%E0%B9%82%E0%B8%99%E0%B9%8A%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%89%E0%B8%84-lenovo-legion-5-15-3-inch-gaming-laptop-15ahp11-83q70069ta-%E0%B8%AA%E0%B8%B5%E0%B8%94%E0%B8%B3-eclipse-black,in stock: หยิบใส่ตะกร้า enabled
+9S7-15Q342-059,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/msi-cyborg-15-b2rwfkg-059th,"out_of_stock (page: สินค้าหมด, add-to-cart disabled, inventory_quantity 0)"
+199273149674,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/lenovo-tab-legion-zah20007th,in stock: หยิบใส่ตะกร้า enabled
+199276030160,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/lenovo-legion-7-16iax10-83ky007lta,in stock: หยิบใส่ตะกร้า enabled
+199274108250,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/lenovo-ips5-16akp10-83hy008uta,in stock: หยิบใส่ตะกร้า enabled
+4711636487689,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-fa608up-qt024w,in stock: หยิบใส่ตะกร้า enabled
+4711636399845,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-d3407ga-oled719wa,in stock: หยิบใส่ตะกร้า enabled
+4711474993595,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/acer-swift-go-16-ai-sfg16-i71-708e,in stock: หยิบใส่ตะกร้า enabled
+4711636520720,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/%E0%B9%82%E0%B8%99%E0%B9%8A%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84-asus-rog-strix-g16-g614pm-ts238w-%E0%B8%AA%E0%B8%B5%E0%B9%80%E0%B8%97%E0%B8%B2-eclipse-gray-copy,in stock: หยิบใส่ตะกร้า enabled
+195949822872,Studio7_Stock_Availability,Y,https://www.studio7thailand.com/th/p/apple-iphone-16-256gb-black-195949822872_dn3o24,"availableStock 1 (page data), หยิบใส่ตะกร้า active; price_now 33000"
+195949822872,Studio7_Price,33000,https://www.studio7thailand.com/th/p/apple-iphone-16-256gb-black-195949822872_dn3o24,"availableStock 1 (page data), หยิบใส่ตะกร้า active; price_now 33000; updated from 33500"
+195950643992,Studio7_Stock_Availability,Y,https://www.studio7thailand.com/th/p/apple-iphone-17-256gb-mist-blue-195950643992_zge30j,availableStock 46 (page data); price_now 34400
+195950643992,Studio7_Price,34400,https://www.studio7thailand.com/th/p/apple-iphone-17-256gb-mist-blue-195950643992_zge30j,availableStock 46 (page data); price_now 34400; updated from 34900
+8806099235291,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5682/,preorder; title says จัดส่งสินค้าภายใน 7-14 วันทำการ (cart button active)
+8806099235369,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5680/,
+6942711313915,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5839/,
+6942711313908,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5840/,
+6932204520296,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5547/,
+8806099423865,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5902/,
+6942675410637,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5618/,out_of_stock; page shows OUT OF STOCK; page barcode 6942675410637 matches but page title says Dream Purple (site labelling inconsistency)
+6942675410606,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5617/,
+6942675410217,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5619/,
+195950643992,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5116/Apple-iPhone-17-256GB-Mist-Blue,out_of_stock; page shows OUT OF STOCK
+4711636494007,Advice_Price,43990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a16-fa608uhi-tu124w-jaeger-gray-,
+4711636494007,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a16-fa608uhi-tu124w-jaeger-gray-,
+6942675410347,Advice_Price,15299,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus256gb-dream-purple,
+6942675410347,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus256gb-dream-purple,
+6942675410200,Advice_Price,15299,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus256gb-twilight-violet,out_of_stock (notify button); JSON-LD says InStock but no buy button
+6942675410200,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus256gb-twilight-violet,out_of_stock (notify button); JSON-LD says InStock but no buy button
+6942675411986,Advice_Price,20399,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-8plus256gb-pop-white,
+6942675411986,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-8plus256gb-pop-white,
+199274108243,Advice_Price,37490,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-5-16iph11-83s6001gta-luna-grey-,
+199274108243,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-5-16iph11-83s6001gta-luna-grey-,
+4711636545112,Advice_Price,74990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-zenbook-14-ux5406aa-sw943wa-scandinavian-white-,"matched by model code UX5406AA-SW943WA; Advice names it Zenbook 14, color Scandinavian White"
+4711636545112,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-zenbook-14-ux5406aa-sw943wa-scandinavian-white-,"matched by model code UX5406AA-SW943WA; Advice names it Zenbook 14, color Scandinavian White"
+4711636595667,Advice_Price,68990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-zenbook-s16-um5606ga-sr929wa-antrim-gray-,
+4711636595667,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-zenbook-s16-um5606ga-sr929wa-antrim-gray-,
+4711636566650,Advice_Price,31990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-expertbook-p3-p3606cca-mb0204ws-misty-grey-,matched by model code P3606CCA-MB0204WS
+4711636566650,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-expertbook-p3-p3606cca-mb0204ws-misty-grey-,matched by model code P3606CCA-MB0204WS
+8806099235376,Advice_Price,74500,https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-z-fold8-ultra-5g-12plus512gb-sm-f976bzvgthl-violet-shadow,
+8806099235376,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-z-fold8-ultra-5g-12plus512gb-sm-f976bzvgthl-violet-shadow,
+4711636648752,Advice_Price,58990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a18-fa808uh-s9096w-jaeger-gray-,
+4711636648752,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a18-fa808uh-s9096w-jaeger-gray-,
+6932204546616,Advice_Price,20999,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v80-5g-8plus256gb-starwish-purple,
+6932204546616,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v80-5g-8plus256gb-starwish-purple,
+9S7-262223-249,Advice_Price,63990,https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-prestige-16-aiplus-c3mg-249th-platinum-gray-,
+9S7-262223-249,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-prestige-16-aiplus-c3mg-249th-platinum-gray-,
+8806099235321,Advice_Price,66800,https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-z-fold8-ultra-5g-12plus256gb-sm-f976bzwdthl-cream,
+8806099235321,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-z-fold8-ultra-5g-12plus256gb-sm-f976bzwdthl-cream,
+8806099235444,Advice_Price,66800,https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-z-fold8-ultra-5g-12plus256gb-sm-f976bzkdthl-graphite,
+8806099235444,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-z-fold8-ultra-5g-12plus256gb-sm-f976bzkdthl-graphite,
+6942675405176,Advice_Price,28999,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-x9s-12plus256gb-midnight-grey,Midnight Gray = Midnight Grey
+6942675405176,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-x9s-12plus256gb-midnight-grey,Midnight Gray = Midnight Grey
+6942103195143,Advice_Price,15490,https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-8-8-quot-wi-fi-12plus256gb-huawei-matepad-mini-spruce-green,
+6942103195143,Advice_Stock_Availability,Y,https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-8-8-quot-wi-fi-12plus256gb-huawei-matepad-mini-spruce-green,
+199276133021,Advice_Price,39990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-loq-15ahp11-83tn005rta-luna-grey-,
+199276133021,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-loq-15ahp11-83tn005rta-luna-grey-,
+199276101686,Advice_Price,57990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-loq-17irx10-83jh00f5ta-luna-grey-,
+199276101686,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-loq-17irx10-83jh00f5ta-luna-grey-,
+6942675411993,Advice_Price,20399,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-8plus256gb-twilight-violet,
+6942675411993,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-8plus256gb-twilight-violet,
+6936520894451,Advice_Price,26999,https://www.advice.co.th/product/tablet-wi-fi/tablet-honor-wi-fi/tablet-12-3-wifi-12plus256gb-honor-magicpad-4-gray,
+6936520894451,Advice_Stock_Availability,Y,https://www.advice.co.th/product/tablet-wi-fi/tablet-honor-wi-fi/tablet-12-3-wifi-12plus256gb-honor-magicpad-4-gray,
+8806099048501,Advice_Price,17999,https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-a57-5g-12plus256gb-sm-a576bzatthl-gray,Awesome Gray = Gray
+8806099048501,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-a57-5g-12plus256gb-sm-a576bzatthl-gray,Awesome Gray = Gray
+4711636163415,Advice_Price,34990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-d3407ha-oled714wa-matte-gray-,
+4711636163415,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-d3407ha-oled714wa-matte-gray-,
+8806097881131,Advice_Price,43180,https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-s26-ultra-5g-12plus512gb-sm-s948bzkcthl-black,
+8806097881131,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-s26-ultra-5g-12plus512gb-sm-s948bzkcthl-black,
+4711474901613,Advice_Price,35990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-nitro-v-15-anv15-a31-r6d6-t001-obsidian-black-,model NH.U3NST.001 = ANV15-A31-R6D6-T001
+4711474901613,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-nitro-v-15-anv15-a31-r6d6-t001-obsidian-black-,model NH.U3NST.001 = ANV15-A31-R6D6-T001
+4711636399852,Advice_Price,37990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s16-oled-d3607ga-oled757wa-cool-silver-,
+4711636399852,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s16-oled-d3607ga-oled757wa-cool-silver-,
+4711474511447,Advice_Price,53990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-predator-helios-neo-16s-ai-phn16s-71-79s1-abyssal-black-,
+4711474511447,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-predator-helios-neo-16s-ai-phn16s-71-79s1-abyssal-black-,
+199276246295,Advice_Price,18990,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-3-14amn8-82xn00ecta-arctic-grey-,Advice color Arctic Grey vs file Gray; same model code 82XN00ECTA
+199276246295,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-3-14amn8-82xn00ecta-arctic-grey-,Advice color Arctic Grey vs file Gray; same model code 82XN00ECTA
+4711474923240,Advice_Price,35990,https://www.advice.co.th/product/notebook/notebook-acer/notebook-acer-swift-air-sfa16-61m-r5mz-light-silver-,model NX.DHYST.002 = SFA16-61M-R5MZ
+4711474923240,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-acer/notebook-acer-swift-air-sfa16-61m-r5mz-light-silver-,model NX.DHYST.002 = SFA16-61M-R5MZ
+4711636520713,Advice_Price,65990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g614pm-ts238w-eclipse-gray-,out_of_stock (notify button); price on page 65990
+4711636520713,Advice_Stock_Availability,N,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g614pm-ts238w-eclipse-gray-,out_of_stock (notify button); price on page 65990
+4711636520690,Advice_Price,57990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g614ph-ts137w-eclipse-gray-,
+4711636520690,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g614ph-ts137w-eclipse-gray-,
+6942675412006,Advice_Price,20399,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-8plus256gb-dream-purple,
+6942675412006,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-8plus256gb-dream-purple,
+4711474901729,Advice_Price,40990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-nitro-v-anv15-a31-r1bt-t002-obsidian-black-,
+4711474901729,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-nitro-v-anv15-a31-r1bt-t002-obsidian-black-,
+4711474901668,Advice_Price,38990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-nitro-v-15-anv15-a31-r13g-t001-obsidian-black-,
+4711474901668,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-nitro-v-15-anv15-a31-r13g-t001-obsidian-black-,
+6932169396974,Advice_Price,12199,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a6s-8plus256gb-ice-white,
+6932169396974,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a6s-8plus256gb-ice-white,
+6932169396981,Advice_Price,12199,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a6s-8plus256gb-cappuccino-brown,
+6932169396981,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a6s-8plus256gb-cappuccino-brown,
+4711636494007,Ihavecpu_Price,43990,https://ihavecpu.com/product/44950/x,exact model; Buy Now button present; out_of_stock (round2: validator saw สินค้าหมด on product page)
+4711636494007,Ihavecpu_Stock_Availability,N,https://ihavecpu.com/product/44950/x,exact model; Buy Now button present; out_of_stock (round2: validator saw สินค้าหมด on product page)
+4711636648752,Ihavecpu_Price,58990,https://ihavecpu.com/product/48810/x,exact model; Buy Now button present
+4711636648752,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48810/x,exact model; Buy Now button present
+199276133021,Ihavecpu_Price,39990,https://ihavecpu.com/product/48753/x,exact model; Buy Now button present
+199276133021,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48753/x,exact model; Buy Now button present
+199276101686,Ihavecpu_Price,54990,https://ihavecpu.com/product/48754/x,exact model; Buy Now button present
+199276101686,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48754/x,exact model; Buy Now button present
+4711636163415,Ihavecpu_Price,31990,https://ihavecpu.com/product/37605/x,exact model; Buy Now button present
+4711636163415,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/37605/x,exact model; Buy Now button present
+4711474901613,Ihavecpu_Price,35990,https://ihavecpu.com/product/44677/x,exact model; Buy Now button present; out_of_stock (round2: validator saw สินค้าหมด on product page)
+4711474901613,Ihavecpu_Stock_Availability,N,https://ihavecpu.com/product/44677/x,exact model; Buy Now button present; out_of_stock (round2: validator saw สินค้าหมด on product page)
+4711636520690,Ihavecpu_Price,57990,https://ihavecpu.com/product/46784/x,exact model; Buy Now button present
+4711636520690,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/46784/x,exact model; Buy Now button present
+4711474901729,Ihavecpu_Price,40990,https://ihavecpu.com/product/46351/x,exact model; Buy Now button present; out_of_stock (round2: validator saw สินค้าหมด on product page)
+4711474901729,Ihavecpu_Stock_Availability,N,https://ihavecpu.com/product/46351/x,exact model; Buy Now button present; out_of_stock (round2: validator saw สินค้าหมด on product page)
+6942675410347,It_City_Price,18999,https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686,out_of_stock; variant 8+256 Purple SKU CE1-007607
+6942675410347,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686,out_of_stock; variant 8+256 Purple SKU CE1-007607
+6942675410200,It_City_Price,18999,https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686,out_of_stock; variant 8+256 Violet SKU CE1-007608
+6942675410200,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686,out_of_stock; variant 8+256 Violet SKU CE1-007608
+6942675411986,It_City_Price,21999,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 8+256 Pop White SKU CE1-007597
+6942675411986,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 8+256 Pop White SKU CE1-007597
+199274108243,It_City_Price,35990,https://www.itcity.in.th/product/(Notebook)-LENOVO-IDP-SLIM-5-16IPH11-83S6001GTA_PRD202606011603,stock 1
+199274108243,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook)-LENOVO-IDP-SLIM-5-16IPH11-83S6001GTA_PRD202606011603,stock 1
+8806099235376,It_City_Price,77900,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025,Violet Shadow 12+512 SKU CE1-007682 stock 1
+8806099235376,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025,Violet Shadow 12+512 SKU CE1-007682 stock 1
+6932204546616,It_City_Price,24999,https://www.itcity.in.th/product/VIVO-V80-6.59-AMOLED-144Hz-50MP-7200-mAh_PRD202610012757,Starwish Purple 8+256 SKU CE1-008055 stock 1
+6932204546616,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/VIVO-V80-6.59-AMOLED-144Hz-50MP-7200-mAh_PRD202610012757,Starwish Purple 8+256 SKU CE1-008055 stock 1
+8806099235321,It_City_Price,69900,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025,Cream 12+256 SKU CE1-007678 stock 1
+8806099235321,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025,Cream 12+256 SKU CE1-007678 stock 1
+8806099235444,It_City_Price,69900,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025,out_of_stock; Graphite 12+256 SKU CE1-007677
+8806099235444,It_City_Stock_Availability,N,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025,out_of_stock; Graphite 12+256 SKU CE1-007677
+6942675412037,It_City_Price,24999,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 12+256 Dream Purple SKU CE1-007601
+6942675412037,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 12+256 Dream Purple SKU CE1-007601
+4894947119774,It_City_Price,19999,https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494,Black Abyss 12+512 SKU CE1-007821 stock 1
+4894947119774,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494,Black Abyss 12+512 SKU CE1-007821 stock 1
+4894947119798,It_City_Price,19999,https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494,out_of_stock; Silver Glacier 12+512 SKU CE1-007822
+4894947119798,It_City_Stock_Availability,N,https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494,out_of_stock; Silver Glacier 12+512 SKU CE1-007822
+4894947119811,It_City_Price,19999,https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494,out_of_stock; Red Blaze 12+512 SKU CE1-007823
+4894947119811,It_City_Stock_Availability,N,https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494,out_of_stock; Red Blaze 12+512 SKU CE1-007823
+6942675411993,It_City_Price,21999,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 8+256 Twilight Violet SKU CE1-007599
+6942675411993,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 8+256 Twilight Violet SKU CE1-007599
+6942675412013,It_City_Price,24999,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 12+256 Pop White SKU CE1-007600
+6942675412013,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 12+256 Pop White SKU CE1-007600
+8806099048501,It_City_Price,20999,https://www.itcity.in.th/product/SAMSUNG-Galaxy-A57-5G-6.7-Super-AMOLED-Plus-120Hz_PRD202603011262,out_of_stock; Gray 12+256 SKU CE1-007387
+8806099048501,It_City_Stock_Availability,N,https://www.itcity.in.th/product/SAMSUNG-Galaxy-A57-5G-6.7-Super-AMOLED-Plus-120Hz_PRD202603011262,out_of_stock; Gray 12+256 SKU CE1-007387
+8806097881131,It_City_Price,51900,https://www.itcity.in.th/product/SAMSUNG-Galaxy-S26-Ultra-6.9-QHD%2B-200MP-5000-mAh_PRD202602011162,Black 12+512 SKU CE1-007311 stock 2
+8806097881131,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/SAMSUNG-Galaxy-S26-Ultra-6.9-QHD%2B-200MP-5000-mAh_PRD202602011162,Black 12+512 SKU CE1-007311 stock 2
+8806097881629,It_City_Price,43900,https://www.itcity.in.th/product/SAMSUNG-Galaxy-S26-Ultra-6.9-QHD%2B-200MP-5000-mAh_PRD202602011162,Sky Blue 12+256 SKU CE1-007309 stock 1
+8806097881629,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/SAMSUNG-Galaxy-S26-Ultra-6.9-QHD%2B-200MP-5000-mAh_PRD202602011162,Sky Blue 12+256 SKU CE1-007309 stock 1
+4711474901613,It_City_Price,36990,https://www.itcity.in.th/product/(Notebook-Gaming)-Acer-Nitro-V-15-ANV15-A31-R6D6_PRD202607012069,stock 2
+4711474901613,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook-Gaming)-Acer-Nitro-V-15-ANV15-A31-R6D6_PRD202607012069,stock 2
+199276246295,It_City_Price,16990,https://www.itcity.in.th/product/By-Order-(Notebook)-LENOVO-IDP-SLIM-3-14AMN8-82XN00ECTA_PRD202607012075,"preorder (By-Order); out of stock, no price shown; preorder; round2: price from product page per validator"
+199276246295,It_City_Stock_Availability,N,https://www.itcity.in.th/product/By-Order-(Notebook)-LENOVO-IDP-SLIM-3-14AMN8-82XN00ECTA_PRD202607012075,"preorder (By-Order); out of stock, no price shown; preorder; round2: price from product page per validator"
+6936520893607,It_City_Price,13999,https://www.itcity.in.th/product/HONOR-600-LITE-(8%2B256GB)-6.6-108MP-6520-mAh_PRD202605011504,Velvet Black SKU CE1-007537 stock 2
+6936520893607,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/HONOR-600-LITE-(8%2B256GB)-6.6-108MP-6520-mAh_PRD202605011504,Velvet Black SKU CE1-007537 stock 2
+4711474923240,It_City_Price,37990,https://www.itcity.in.th/product/(Notebook)-ACER-Swift-Air-16-SFA16-61M-R5MZ_PRD202607011773,out_of_stock
+4711474923240,It_City_Stock_Availability,N,https://www.itcity.in.th/product/(Notebook)-ACER-Swift-Air-16-SFA16-61M-R5MZ_PRD202607011773,out_of_stock
+6942675412006,It_City_Price,21999,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 8+256 Dream Purple SKU CE1-007598
+6942675412006,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 8+256 Dream Purple SKU CE1-007598
+8806099048068,It_City_Price,20999,https://www.itcity.in.th/product/SAMSUNG-Galaxy-A57-5G-6.7-Super-AMOLED-Plus-120Hz_PRD202603011262,Violet(Lilac) 12+256 SKU CE1-007388 stock 1
+8806099048068,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/SAMSUNG-Galaxy-A57-5G-6.7-Super-AMOLED-Plus-120Hz_PRD202603011262,Violet(Lilac) 12+256 SKU CE1-007388 stock 1
+4711474901729,It_City_Price,42990,https://www.itcity.in.th/product/(Notebook-Gaming)-Acer-Nitro-V-15-ANV15-A31-R1BT_PRD202607012071,round2: in stock (1 left) per validator
+4711474901729,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook-Gaming)-Acer-Nitro-V-15-ANV15-A31-R1BT_PRD202607012071,round2: in stock (1 left) per validator
+4711474901668,It_City_Price,40990,https://www.itcity.in.th/product/(Notebook-Gaming)-Acer-Nitro-V-15-ANV15-A31-R13G_PRD202607012070,stock 2
+4711474901668,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook-Gaming)-Acer-Nitro-V-15-ANV15-A31-R13G_PRD202607012070,stock 2
+6942675412020,It_City_Price,24999,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 12+256 Twilight Violet SKU CE1-007602
+6942675412020,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Reno16-5G-(CPH2865)-6.32-5700-mah_PRD202606011685,out_of_stock; 12+256 Twilight Violet SKU CE1-007602
+6932169396974,It_City_Price,14999,https://www.itcity.in.th/product/OPPO-A6s-5G-8%2B128GB-7000mAh-50MP_PRD202603011297,White 8+256 SKU CE1-007398 stock 1
+6932169396974,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/OPPO-A6s-5G-8%2B128GB-7000mAh-50MP_PRD202603011297,White 8+256 SKU CE1-007398 stock 1
+6932169396981,It_City_Price,14999,https://www.itcity.in.th/product/OPPO-A6s-5G-8%2B128GB-7000mAh-50MP_PRD202603011297,Brown 8+256 SKU CE1-007397 stock 1
+6932169396981,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/OPPO-A6s-5G-8%2B128GB-7000mAh-50MP_PRD202603011297,Brown 8+256 SKU CE1-007397 stock 1
+6942675410347,Jaymart_Price,18499,https://jaymartstore.com/products/3F1JQg6DUU857yljHycEv2YvCqS,
+6942675410347,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3F1JQg6DUU857yljHycEv2YvCqS,
+6941764457263,Jaymart_Price,9699,https://jaymartstore.com/products/realme-14-5g-512gb,
+6941764457263,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/realme-14-5g-512gb,
+8806099235444,Jaymart_Price,69900,https://jaymartstore.com/products/3G72bk9GawLhzS5jVP8JRK7u9QJ,
+8806099235444,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3G72bk9GawLhzS5jVP8JRK7u9QJ,
+6942103195143,Jaymart_Price,15990,https://jaymartstore.com/products/3Cf97sCCXIwZyrsffGBOfdDXqZU,preorder
+6942103195143,Jaymart_Stock_Availability,N,https://jaymartstore.com/products/3Cf97sCCXIwZyrsffGBOfdDXqZU,preorder
+4894947119811,Jaymart_Price,19999,https://jaymartstore.com/products/3JcQav378HXGv6Dvc6lX8vej4TH,
+4894947119811,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3JcQav378HXGv6Dvc6lX8vej4TH,
+6942675411993,Jaymart_Price,21999,https://jaymartstore.com/products/3F1AUFXaikDiuvXMWHZzVKLLrPH,
+6942675411993,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3F1AUFXaikDiuvXMWHZzVKLLrPH,
+8806099048501,Jaymart_Price,21999,https://jaymartstore.com/products/3AhmFsZMIrQeUowTXfi1ZlrgeoQ,preorder
+8806099048501,Jaymart_Stock_Availability,N,https://jaymartstore.com/products/3AhmFsZMIrQeUowTXfi1ZlrgeoQ,preorder
+6942675412020,Jaymart_Price,23999,https://jaymartstore.com/products/3F1Cpxm1tsKaWrPhVP7rPoVd2Mh,
+6942675412020,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3F1Cpxm1tsKaWrPhVP7rPoVd2Mh,
+6932169396974,Jaymart_Price,13599,https://jaymartstore.com/products/3BNLrL77rlkLn2T2COx5qgSV2n9,
+6932169396974,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3BNLrL77rlkLn2T2COx5qgSV2n9,
+4711636494007,Jib_Price,53990,https://www.jib.co.th/web/product/readProduct/84177,out_of_stock
+4711636494007,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/84177,out_of_stock
+6942675410347,Jib_Price,18999,https://www.jib.co.th/web/product/readProduct/88197,
+6942675410347,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88197,
+6942675410200,Jib_Price,18999,https://www.jib.co.th/web/product/readProduct/88196,
+6942675410200,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88196,
+6942675411986,Jib_Price,21999,https://www.jib.co.th/web/product/readProduct/88199,
+6942675411986,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88199,
+199274108243,Jib_Price,39990,https://www.jib.co.th/web/product/readProduct/84957,
+199274108243,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/84957,
+4711636545112,Jib_Price,74990,https://www.jib.co.th/web/product/readProduct/85650,
+4711636545112,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85650,
+4711636595667,Jib_Price,65990,https://www.jib.co.th/web/product/readProduct/85306,
+4711636595667,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85306,
+4711636566650,Jib_Price,31990,https://www.jib.co.th/web/product/readProduct/86449,
+4711636566650,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/86449,
+8806099235376,Jib_Price,77900,https://www.jib.co.th/web/product/readProduct/86599,out_of_stock
+8806099235376,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/86599,out_of_stock
+4711636648752,Jib_Price,58990,https://www.jib.co.th/web/product/readProduct/86245,
+4711636648752,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/86245,
+6932204546616,Jib_Price,24999,https://www.jib.co.th/web/product/readProduct/88806,
+6932204546616,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88806,
+9S7-262223-249,Jib_Price,63990,https://www.jib.co.th/web/product/readProduct/85582,
+9S7-262223-249,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85582,
+199276133021,Jib_Price,51990,https://www.jib.co.th/web/product/readProduct/85868,out_of_stock
+199276133021,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/85868,out_of_stock
+199276101686,Jib_Price,57990,https://www.jib.co.th/web/product/readProduct/85637,
+199276101686,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85637,
+6942675411993,Jib_Price,21999,https://www.jib.co.th/web/product/readProduct/86860,out_of_stock
+6942675411993,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/86860,out_of_stock
+8806099048501,Jib_Price,22999,https://www.jib.co.th/web/product/readProduct/87003,out_of_stock
+8806099048501,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/87003,out_of_stock
+4711636163415,Jib_Price,31990,https://www.jib.co.th/web/product/readProduct/79295,
+4711636163415,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/79295,
+8806097881629,Jib_Price,50900,https://www.jib.co.th/web/product/readProduct/83603,
+8806097881629,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/83603,
+4711474901613,Jib_Price,35990,https://www.jib.co.th/web/product/readProduct/83776,out_of_stock
+4711474901613,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/83776,out_of_stock
+4711636399852,Jib_Price,43990,https://www.jib.co.th/web/product/readProduct/83031,out_of_stock
+4711636399852,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/83031,out_of_stock
+4711474511447,Jib_Price,53990,https://www.jib.co.th/web/product/readProduct/78618,out_of_stock
+4711474511447,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/78618,out_of_stock
+199276246295,Jib_Price,26990,https://www.jib.co.th/web/product/readProduct/85204,
+199276246295,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85204,
+828132535951,Jib_Price,77990,https://www.jib.co.th/web/product/readProduct/87596,
+828132535951,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/87596,
+828143141226,Jib_Price,68990,https://www.jib.co.th/web/product/readProduct/87750,"matched Product_Name code 83VK00B4TA (JIB 87750); Model column 83VK004BTA is a different JIB item (87823, 69990, out of stock)"
+828143141226,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/87750,"matched Product_Name code 83VK00B4TA (JIB 87750); Model column 83VK004BTA is a different JIB item (87823, 69990, out of stock)"
+4711636520713,Jib_Price,65990,https://www.jib.co.th/web/product/readProduct/84700,
+4711636520713,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/84700,
+4711636520690,Jib_Price,62990,https://www.jib.co.th/web/product/readProduct/84710,out_of_stock
+4711636520690,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/84710,out_of_stock
+6942675412006,Jib_Price,21999,https://www.jib.co.th/web/product/readProduct/88200,out_of_stock
+6942675412006,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/88200,out_of_stock
+4711474901729,Jib_Price,40990,https://www.jib.co.th/web/product/readProduct/83782,out_of_stock
+4711474901729,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/83782,out_of_stock
+4711474901668,Jib_Price,38990,https://www.jib.co.th/web/product/readProduct/83781,out_of_stock
+4711474901668,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/83781,out_of_stock
+6942675412020,Jib_Price,24999,https://www.jib.co.th/web/product/readProduct/88201,
+6942675412020,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88201,
+6932169396974,Jib_Price,14999,https://www.jib.co.th/web/product/readProduct/85981,
+6932169396974,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85981,
+6932169396981,Jib_Price,14999,https://www.jib.co.th/web/product/readProduct/87010,out_of_stock
+6932169396981,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/87010,out_of_stock
+4711636494007,Speedcom_Price,50990,https://speedcom.co.th/products/asus-fa608uhi-tu124w,out_of_stock
+4711636494007,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/asus-fa608uhi-tu124w,out_of_stock
+6942675410200,Speedcom_Price,16999,https://speedcom.co.th/products/6942675410200,"out_of_stock; matched by exact barcode page (title says purple only); a duplicate ""(Copy)"" page exists"
+6942675410200,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/6942675410200,"out_of_stock; matched by exact barcode page (title says purple only); a duplicate ""(Copy)"" page exists"
+4711636545112,Speedcom_Price,74990,https://speedcom.co.th/products/asus-zenbook-s-14-ux5406aa-sw943wa,sale price (regular 79990)
+4711636545112,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-zenbook-s-14-ux5406aa-sw943wa,sale price (regular 79990)
+4711636595667,Speedcom_Price,65990,https://speedcom.co.th/products/asus-um5606ga-sr929wa,
+4711636595667,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-um5606ga-sr929wa,
+9S7-262223-249,Speedcom_Price,63990,https://speedcom.co.th/products/msi-prestige-16-ai-c3mg-249th,
+9S7-262223-249,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/msi-prestige-16-ai-c3mg-249th,
+4711636163415,Speedcom_Price,34990,https://speedcom.co.th/products/asus-d3407ha-oled714wa,sale price (regular 39990)
+4711636163415,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-d3407ha-oled714wa,sale price (regular 39990)
+8806097881131,Speedcom_Price,46900,https://speedcom.co.th/products/samsung-galaxy-s26-ultra-5g-12-512,"out_of_stock; page code matches, color not stated in title"
+8806097881131,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/samsung-galaxy-s26-ultra-5g-12-512,"out_of_stock; page code matches, color not stated in title"
+4711474901613,Speedcom_Price,35990,https://speedcom.co.th/products/acer-anv15-a31-r6d6,out_of_stock; sale price (regular 36990)
+4711474901613,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/acer-anv15-a31-r6d6,out_of_stock; sale price (regular 36990)
+4711636399852,Speedcom_Price,37990,https://speedcom.co.th/products/asus-vivobook-s16-d3607ga-oled757wa,out_of_stock; sale price (regular 43990)
+4711636399852,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/asus-vivobook-s16-d3607ga-oled757wa,out_of_stock; sale price (regular 43990)
+4711474511447,Speedcom_Price,52990,https://speedcom.co.th/products/acer-phn16s-71-79s1,out_of_stock; sale price (regular 55990)
+4711474511447,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/acer-phn16s-71-79s1,out_of_stock; sale price (regular 55990)
+199276246295,Speedcom_Price,21490,https://speedcom.co.th/products/lenovo-ips3-14amn8-82xn00ecta,out_of_stock; sale price (regular 23490)
+199276246295,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/lenovo-ips3-14amn8-82xn00ecta,out_of_stock; sale price (regular 23490)
+4711474923240,Speedcom_Price,35990,https://speedcom.co.th/products/acer-swift-air-16-sfa16-61m-r5mz,sale price (regular 37990)
+4711474923240,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/acer-swift-air-16-sfa16-61m-r5mz,sale price (regular 37990)
+4711636520713,Speedcom_Price,65990,https://speedcom.co.th/products/asus-rog-strix-g16-g614pm-ts238w,
+4711636520713,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-rog-strix-g16-g614pm-ts238w,
+4711636520690,Speedcom_Price,62990,https://speedcom.co.th/products/asus-rog-strix-g16-g614ph-ts137w-eclipse-gray,
+4711636520690,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-rog-strix-g16-g614ph-ts137w-eclipse-gray,
+6942675410347,Tgfone_Price,18999,https://www.tgfone.com/product/detail/5620/OPPO-Reno-16F-5G-8-256GB-Dream-Purple,out_of_stock
+6942675410347,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5620/OPPO-Reno-16F-5G-8-256GB-Dream-Purple,out_of_stock
+6942675410200,Tgfone_Price,18999,https://www.tgfone.com/product/detail/5621/OPPO-Reno-16F-5G-8-256GB-Twilight-Violet,
+6942675410200,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5621/OPPO-Reno-16F-5G-8-256GB-Twilight-Violet,
+6942675411986,Tgfone_Price,21999,https://www.tgfone.com/product/detail/5624/OPPO-Reno-16-5G-8-256GB-Pop-White,out_of_stock
+6942675411986,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5624/OPPO-Reno-16-5G-8-256GB-Pop-White,out_of_stock
+6932204546616,Tgfone_Price,24999,https://www.tgfone.com/product/detail/5927/vivo-V80-5G-8-256GB-Starwish-Purple,
+6932204546616,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5927/vivo-V80-5G-8-256GB-Starwish-Purple,
+8806099235321,Tgfone_Price,69900,https://www.tgfone.com/product/detail/5679/Samsung-Galaxy-Z-Fold-8-Ultra-12-256GB-Cream,
+8806099235321,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5679/Samsung-Galaxy-Z-Fold-8-Ultra-12-256GB-Cream,
+8806099235444,Tgfone_Price,69900,https://www.tgfone.com/product/detail/5678/Samsung-Galaxy-Z-Fold-8-Ultra-12-256GB-Graphite,
+8806099235444,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5678/Samsung-Galaxy-Z-Fold-8-Ultra-12-256GB-Graphite,
+6942675405176,Tgfone_Price,31999,https://www.tgfone.com/product/detail/5501/OPPO-Find-X9s-5G-12-256GB-Midnight-Grey,
+6942675405176,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5501/OPPO-Find-X9s-5G-12-256GB-Midnight-Grey,
+6942103195143,Tgfone_Price,18990,https://www.tgfone.com/product/detail/5516/HUAWEI-MatePad-Mini-MCLAREN-W09E-WIFI-12-256GB-Green,colour TG=Green vs Spruce Green (only green variant)
+6942103195143,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5516/HUAWEI-MatePad-Mini-MCLAREN-W09E-WIFI-12-256GB-Green,colour TG=Green vs Spruce Green (only green variant)
+6942675412037,Tgfone_Price,24999,https://www.tgfone.com/product/detail/5625/OPPO-Reno-16-5G-12-256GB-Dream-Purple,out_of_stock
+6942675412037,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5625/OPPO-Reno-16-5G-12-256GB-Dream-Purple,out_of_stock
+6942675411993,Tgfone_Price,21999,https://www.tgfone.com/product/detail/5623/OPPO-Reno-16-5G-8-256GB-Twilight-Violet,
+6942675411993,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5623/OPPO-Reno-16-5G-8-256GB-Twilight-Violet,
+6942675412013,Tgfone_Price,24999,https://www.tgfone.com/product/detail/5627/OPPO-Reno-16-5G-12-256GB-Pop-White,
+6942675412013,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5627/OPPO-Reno-16-5G-12-256GB-Pop-White,
+8806099048501,Tgfone_Price,22999,https://www.tgfone.com/product/detail/5458/Samsung-Galaxy-A57-5G-12-256G-Gray,colour TG=Gray vs Awesome Gray
+8806099048501,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5458/Samsung-Galaxy-A57-5G-12-256G-Gray,colour TG=Gray vs Awesome Gray
+8806097881131,Tgfone_Price,58900,https://www.tgfone.com/product/detail/5409/Samsung-Galaxy-S26-Ultra-5G-12-512GB-AI-Phone-Black,out_of_stock
+8806097881131,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5409/Samsung-Galaxy-S26-Ultra-5G-12-512GB-AI-Phone-Black,out_of_stock
+8806097881629,Tgfone_Price,50900,https://www.tgfone.com/product/detail/5437/Samsung-Galaxy-S26-Ultra-5G-12-256GB-AI-Phone-Sky-Blue,out_of_stock
+8806097881629,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5437/Samsung-Galaxy-S26-Ultra-5G-12-256GB-AI-Phone-Sky-Blue,out_of_stock
+6936520893607,Tgfone_Price,13999,https://www.tgfone.com/product/detail/5541/HONOR-600-Lite-5G-8-256GB-Velvet-Black,
+6936520893607,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5541/HONOR-600-Lite-5G-8-256GB-Velvet-Black,
+6942675412006,Tgfone_Price,21999,https://www.tgfone.com/product/detail/5622/OPPO-Reno-16-5G-8-256GB-Dream-Purple,
+6942675412006,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5622/OPPO-Reno-16-5G-8-256GB-Dream-Purple,
+8806099048068,Tgfone_Price,22999,https://www.tgfone.com/product/detail/5459/Samsung-Galaxy-A57-5G-12-256G-Violet,colour TG=Violet vs Awesome Lilac (assumed same)
+8806099048068,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5459/Samsung-Galaxy-A57-5G-12-256G-Violet,colour TG=Violet vs Awesome Lilac (assumed same)
+6942675412020,Tgfone_Price,24999,https://www.tgfone.com/product/detail/5626/OPPO-Reno-16-5G-12-256GB-Twilight-Violet,out_of_stock
+6942675412020,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5626/OPPO-Reno-16-5G-12-256GB-Twilight-Violet,out_of_stock

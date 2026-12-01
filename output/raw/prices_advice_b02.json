@@ -1,0 +1,557 @@
+{
+    "collected_at":  "2026-12-01T17:29:18+07:00",
+    "shop":  "Advice",
+    "batch":  2,
+    "items":  [
+                  {
+                      "Product_Code":  "4711636494007",
+                      "Advice_Price":  43990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a16-fa608uhi-tu124w-jaeger-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410347",
+                      "Advice_Price":  15299,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus256gb-dream-purple"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410200",
+                      "Advice_Price":  15299,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus256gb-twilight-violet"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (notify button); JSON-LD says InStock but no buy button"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675411986",
+                      "Advice_Price":  20399,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-8plus256gb-pop-white"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199274108243",
+                      "Advice_Price":  37490,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-5-16iph11-83s6001gta-luna-grey-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636545112",
+                      "Advice_Price":  74990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-zenbook-14-ux5406aa-sw943wa-scandinavian-white-"
+                                  },
+                      "notes":  [
+                                    "matched by model code UX5406AA-SW943WA; Advice names it Zenbook 14, color Scandinavian White"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636595667",
+                      "Advice_Price":  68990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-zenbook-s16-um5606ga-sr929wa-antrim-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636566650",
+                      "Advice_Price":  31990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-expertbook-p3-p3606cca-mb0204ws-misty-grey-"
+                                  },
+                      "notes":  [
+                                    "matched by model code P3606CCA-MB0204WS"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235376",
+                      "Advice_Price":  74500,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-z-fold8-ultra-5g-12plus512gb-sm-f976bzvgthl-violet-shadow"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636648752",
+                      "Advice_Price":  58990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a18-fa808uh-s9096w-jaeger-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941764457263",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: Realme 14 not listed on Advice"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941764457324",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: Realme 14 not listed on Advice"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204546616",
+                      "Advice_Price":  20999,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v80-5g-8plus256gb-starwish-purple"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "9S7-262223-249",
+                      "Advice_Price":  63990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-prestige-16-aiplus-c3mg-249th-platinum-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235321",
+                      "Advice_Price":  66800,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-z-fold8-ultra-5g-12plus256gb-sm-f976bzwdthl-cream"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235444",
+                      "Advice_Price":  66800,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-z-fold8-ultra-5g-12plus256gb-sm-f976bzkdthl-graphite"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675405176",
+                      "Advice_Price":  28999,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-x9s-12plus256gb-midnight-grey"
+                                  },
+                      "notes":  [
+                                    "Midnight Gray = Midnight Grey"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942103195143",
+                      "Advice_Price":  15490,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-8-8-quot-wi-fi-12plus256gb-huawei-matepad-mini-spruce-green"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412037",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: Advice lists Reno16 only in 8+256GB, no 12+256"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119774",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: Advice has Infinix GT 50 Pro 12+256 only, not 12+512"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119798",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: Advice has Infinix GT 50 Pro 12+256 only, not 12+512"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119811",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: Red Blaze not listed; GT 50 Pro only 12+256"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276133021",
+                      "Advice_Price":  39990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-loq-15ahp11-83tn005rta-luna-grey-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276101686",
+                      "Advice_Price":  57990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-loq-17irx10-83jh00f5ta-luna-grey-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675411993",
+                      "Advice_Price":  20399,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-8plus256gb-twilight-violet"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412013",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: Reno16 12+256 not listed"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520894451",
+                      "Advice_Price":  26999,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/tablet-wi-fi/tablet-honor-wi-fi/tablet-12-3-wifi-12plus256gb-honor-magicpad-4-gray"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048501",
+                      "Advice_Price":  17999,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-a57-5g-12plus256gb-sm-a576bzatthl-gray"
+                                  },
+                      "notes":  [
+                                    "Awesome Gray = Gray"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636163415",
+                      "Advice_Price":  34990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-d3407ha-oled714wa-matte-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881131",
+                      "Advice_Price":  43180,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-s26-ultra-5g-12plus512gb-sm-s948bzkcthl-black"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881629",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: Advice S26 Ultra only 12+512; no 12+256 Sky Blue"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901613",
+                      "Advice_Price":  35990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-nitro-v-15-anv15-a31-r6d6-t001-obsidian-black-"
+                                  },
+                      "notes":  [
+                                    "model NH.U3NST.001 = ANV15-A31-R6D6-T001"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636399852",
+                      "Advice_Price":  37990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s16-oled-d3607ga-oled757wa-cool-silver-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474511447",
+                      "Advice_Price":  53990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-predator-helios-neo-16s-ai-phn16s-71-79s1-abyssal-black-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276246295",
+                      "Advice_Price":  18990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-3-14amn8-82xn00ecta-arctic-grey-"
+                                  },
+                      "notes":  [
+                                    "Advice color Arctic Grey vs file Gray; same model code 82XN00ECTA"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "828132535951",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: 83F300D5TA not listed; Advice has Legion 5 16IAX10H 83LU005KTA only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "828143141226",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: 83VK00B4TA not listed on Advice; only 83VK004BTA and 83VK00B3TA (different variants)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520893607",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: Honor 600 Lite not listed (only Honor 600 Pro)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474923240",
+                      "Advice_Price":  35990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-acer/notebook-acer-swift-air-sfa16-61m-r5mz-light-silver-"
+                                  },
+                      "notes":  [
+                                    "model NX.DHYST.002 = SFA16-61M-R5MZ"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520713",
+                      "Advice_Price":  65990,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g614pm-ts238w-eclipse-gray-"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (notify button); price on page 65990"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520690",
+                      "Advice_Price":  57990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g614ph-ts137w-eclipse-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412006",
+                      "Advice_Price":  20399,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-8plus256gb-dream-purple"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048068",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: A57 12+256 Lilac not listed (Advice has Gray only for 12+256)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901729",
+                      "Advice_Price":  40990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-nitro-v-anv15-a31-r1bt-t002-obsidian-black-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901668",
+                      "Advice_Price":  38990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-nitro-v-15-anv15-a31-r13g-t001-obsidian-black-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412020",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: Reno16 12+256 not listed"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932169396974",
+                      "Advice_Price":  12199,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a6s-8plus256gb-ice-white"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932169396981",
+                      "Advice_Price":  12199,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a6s-8plus256gb-cappuccino-brown"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599255",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: Galaxy Note 20 Ultra not listed"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599392",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: Galaxy Note 20 Ultra not listed"
+                                ]
+                  }
+              ]
+}

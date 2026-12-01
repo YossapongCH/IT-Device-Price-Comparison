@@ -1,0 +1,195 @@
+{
+ "collected_at": "2026-12-01T12:01:00+07:00",
+ "items": [
+  {
+   "Product_Code": "821844723197",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/hp-hyperx-omen-16-ap1022ax"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "4711636662949",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/asus-h7606wx-se912wa"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "199276134370",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/lenovo-legion-pro-5-16adr10-83lt009cta"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "199275064630",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/lenovo-ips3-15iwc11-83rr003vta"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "199276028372",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/lenovo-yoga7-2-in1-14iph11-83tc0051ta"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "4711636509060",
+   "Speedcom_Stock_Availability": "N",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/asus-gx651ax-sr006wa"
+   },
+   "notes": [
+    "out_of_stock (page: สินค้าหมด, add-to-cart disabled, inventory_quantity 0)"
+   ]
+  },
+  {
+   "Product_Code": "4711636530651",
+   "Speedcom_Stock_Availability": "N",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/asus-expertbook-p3-g2-pm3606cha-mb0173ws-ryzen-7"
+   },
+   "notes": [
+    "out_of_stock (page: สินค้าหมด, add-to-cart disabled, inventory_quantity 0)"
+   ]
+  },
+  {
+   "Product_Code": "4711377486040",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/msi-prestige-n16-flip-ai-c1xmt-202thy"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "821844723029",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/hp-omen-16-am2067tx"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "821844103494",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/hp-hypex-omen-15-ga0093tx"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "199276133427",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/%E0%B9%82%E0%B8%99%E0%B9%8A%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%89%E0%B8%84-lenovo-legion-5-15-3-inch-gaming-laptop-15ahp11-83q70069ta-%E0%B8%AA%E0%B8%B5%E0%B8%94%E0%B8%B3-eclipse-black"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "9S7-15Q342-059",
+   "Speedcom_Stock_Availability": "N",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/msi-cyborg-15-b2rwfkg-059th"
+   },
+   "notes": [
+    "out_of_stock (page: สินค้าหมด, add-to-cart disabled, inventory_quantity 0)"
+   ]
+  },
+  {
+   "Product_Code": "199273149674",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/lenovo-tab-legion-zah20007th"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "199276030160",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/lenovo-legion-7-16iax10-83ky007lta"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "199274108250",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/lenovo-ips5-16akp10-83hy008uta"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "4711636487689",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/asus-fa608up-qt024w"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "4711636399845",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/asus-d3407ga-oled719wa"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "4711474993595",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/acer-swift-go-16-ai-sfg16-i71-708e"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  },
+  {
+   "Product_Code": "4711636520720",
+   "Speedcom_Stock_Availability": "Y",
+   "sources": {
+    "Speedcom_Price": "https://speedcom.co.th/products/%E0%B9%82%E0%B8%99%E0%B9%8A%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84-asus-rog-strix-g16-g614pm-ts238w-%E0%B8%AA%E0%B8%B5%E0%B9%80%E0%B8%97%E0%B8%B2-eclipse-gray-copy"
+   },
+   "notes": [
+    "in stock: หยิบใส่ตะกร้า enabled"
+   ]
+  }
+ ]
+}

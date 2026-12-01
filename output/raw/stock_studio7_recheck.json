@@ -1,0 +1,7 @@
+{
+  "collected_at": "2026-12-01T12:05:08+07:00",
+  "items": [
+    {"Product_Code": "195949822872", "Studio7_Stock_Availability": "Y", "sources": {"Studio7_Price": "https://www.studio7thailand.com/th/p/apple-iphone-16-256gb-black-195949822872_dn3o24"}, "notes": ["availableStock 1 (page data), หยิบใส่ตะกร้า active", "price_now 33000"]},
+    {"Product_Code": "195950643992", "Studio7_Stock_Availability": "Y", "sources": {"Studio7_Price": "https://www.studio7thailand.com/th/p/apple-iphone-17-256gb-mist-blue-195950643992_zge30j"}, "notes": ["availableStock 46 (page data)", "price_now 34400"]}
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "collected_at": "2026-12-01T04:34:06+07:00",
+  "items": [
+    {
+      "Product_Code": "6942711313908",
+      "Product_Name": "แท็บเล็ต Huawei MatePad Air Wi-Fi (8+256GB) White",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942711313908",
+        "chipset": "Kirin T93C",
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "display_size_inch": 12.0,
+        "display_type": "OLED",
+        "refresh_rate_hz": null,
+        "main_camera_mp": 50,
+        "front_camera_mp": 12,
+        "battery_mah": 10100,
+        "charging_w": 66,
+        "network_5g": false,
+        "os": "HarmonyOS 4.3"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/tablet-and-accessories/tablet/huawei-tablet/huawei-tablet-matepad-air-wi-fi-8256gb-white-hms-6942711313908_d2lwv6",
+          "https://consumer.huawei.com/th/tablets/matepad-air/specs/",
+          "https://www.courts.com.sg/huawei-matepad-air-8%2B256gb-airy-blue-tablet-hw-wooki-w09dk-blue-IP224466.html"
+        ]
+      },
+      "notes": [
+        "BNN exact-SKU spec table: 12 inch 2800x1840 OLED, RAM 8GB/ROM 256GB, 50MP rear, 12MP front, 10,100 mAh, 66W wired, no SIM (Wi-Fi only), OS 'HarmonyOS' (no version)",
+        "Huawei TH spec page: HarmonyOS 4.3, 10,100 mAh typical (10,000 rated), 66W, PaperMatte OLED",
+        "chipset: BNN writes 'Kirin 93C' (likely typo); Kirin T93C per Courts SG listing of the same 8+256GB model, consistent with sibling SKU 6942711313915",
+        "refresh_rate_hz null: Huawei TH spec page does not state it; BNN description text claims 'max 144Hz' but not in spec table (kept null, consistent with sibling SKU 6942711313915)"
+      ]
+    },
+    {
+      "Product_Code": "6932204520296",
+      "Product_Name": "สมาร์ทโฟน vivo X300 FE (12+512GB) Glow White (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6932204520296",
+        "chipset": "Snapdragon 8 Gen 5",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.31,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 50,
+        "battery_mah": 6500,
+        "charging_w": 90,
+        "network_5g": true,
+        "os": "OriginOS 6"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/vivo-smartphone/vivo-smartphone-x300-fe-12512gb-glow-white-5g-6932204520296_z31p5l",
+          "https://www.vivo.com/eu/products/param/x300-fe"
+        ]
+      },
+      "notes": [
+        "BNN exact-SKU spec table: Snapdragon 8 Gen 5, 12/512, 6.31\" 120Hz AMOLED 2640x1216, 50MP main + 50MP tele + 8MP UW, 50MP front, 6,500 mAh, 90W wired / 40W wireless, 5G, 'Android 16'",
+        "os: BNN lists only 'Android 16'; vivo EU spec page lists 'OriginOS 6' -> used OriginOS 6",
+        "battery 6500 typical (6350 rated) per vivo EU page",
+        "vivo TH spec page did not render specs"
+      ]
+    },
+    {
+      "Product_Code": "6941487218431",
+      "Product_Name": "แท็บเล็ต Huawei MatePad 10.4 Wi-Fi (4+128) Midnight Grey (HMS)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6941487218431",
+        "chipset": "Kirin 820",
+        "ram_gb": 4,
+        "storage_gb": 128,
+        "display_size_inch": 10.4,
+        "display_type": "IPS LCD",
+        "refresh_rate_hz": null,
+        "main_camera_mp": 8,
+        "front_camera_mp": 8,
+        "battery_mah": 7250,
+        "charging_w": 18,
+        "network_5g": false,
+        "os": "EMUI 10.1"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/tablet-and-accessories/tablet/huawei-tablet/huawei-tablet-matepad-104-wi-fi-4128-midnight-grey-hms-6941487218431_zv31kd"
+        ]
+      },
+      "notes": [
+        "Only source: BNN exact-SKU spec table: 'HiSilicon Kirin 820', RAM 4GB/ROM 128GB, 10.4 inch IPS LCD 1200x2000, 8MP rear, 8MP front, 7,250 mAh, 'Fast Charging 18 W', Wi-Fi 802.11ac only (no LTE), 'Android 10, EMUI 10'",
+        "DOUBTFUL: BNN description mentions Kirin 810 in one place (table says Kirin 820). Kirin 820 = MatePad 10.4 New Edition (2021), which press reports say launched with EMUI 10.1 -> os 'EMUI 10' from BNN may be off by a point release",
+        "Huawei official page for this older model no longer available (TH 'matepad-new' URL now redirects to MatePad Air); refresh rate not stated (60Hz panel presumably, left null)",
+        "Round 2: os EMUI 10 -> EMUI 10.1 (BNN description: 'EMUI 10.1 (พัฒนาจาก Android 10')",
+        "Round 2: no acceptable 2nd source for barcode 6941487218431 / model code found. Tried: consumer.huawei.com/th/tablets/matepad-new/specs/ (redirects to MatePad Air), consumer.huawei.com/th/tablets/matepad-new/buy/ (no specs, no model code), consumer.huawei.com/en/tablets/matepad-10-4-new/specs/ (404), web searches for jib/advice/other Thai shops (no listing), barcode search (no hits). Courts SG BACH3-W59 listing 'Product details are currently unavailable'.",
+        "Round 2: checkraka.com/tablet/article/125658 (Thai launch REVIEW, not used as source) describes the Thai Midnight Grey 4+128 unit as Kirin 820, EMUI 10.1, 7,250 mAh, 10W adapter in box -> supports Kirin 820 but does not resolve charging_w; chipset/charging_w left as BNN spec table (Kirin 820 / 18W), unconfirmed"
+      ]
+    },
+    {
+      "Product_Code": "6932554486341",
+      "Product_Name": "สมาร์ทโฟน Xiaomi 17 (12+512GB) Alpine Pink (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6932554486341",
+        "chipset": "Snapdragon 8 Elite Gen 5",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.3,
+        "display_type": "LTPO AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 50,
+        "battery_mah": 6330,
+        "charging_w": 100,
+        "network_5g": true,
+        "os": "HyperOS 3"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/xiaomi-smartphone/xiaomi-smartphone-17-12512-alpine-pink-5g-6932554486341_zv4kmn",
+          "https://www.mi.com/global/product/xiaomi-17/specs/"
+        ]
+      },
+      "notes": [
+        "BNN exact-SKU spec table: Snapdragon 8 Elite Gen 5, 12/512, 6.30\" AMOLED 2656x1220 1.5K LTPO 120Hz, 50MP main + 50MP tele + 50MP UW, 50MP front, 6,330 mAh, 100W wired / 50W wireless, 5G, HyperOS 3",
+        "main_camera_mp 50: BNN marketing text mentions a 200MP telephoto (appears copied from another 17-series model); spec table and Xiaomi global spec page both say 50MP telephoto",
+        "battery 6330 = global version, marked (typ) on Xiaomi global page; mi.com/th returned 403"
+      ]
+    },
+    {
+      "Product_Code": "6932554486389",
+      "Product_Name": "สมาร์ทโฟน Xiaomi 17 (12+512GB) Black (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6932554486389",
+        "chipset": "Snapdragon 8 Elite Gen 5",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.3,
+        "display_type": "LTPO AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 50,
+        "battery_mah": 6330,
+        "charging_w": 100,
+        "network_5g": true,
+        "os": "HyperOS 3"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/xiaomi-smartphone/xiaomi-smartphone-17-12512-black-5g-6932554486389_z31681",
+          "https://www.mi.com/global/product/xiaomi-17/specs/"
+        ]
+      },
+      "notes": [
+        "BNN exact-SKU spec table: Snapdragon 8 Elite Gen 5, 12/512, 6.30\" AMOLED 2656x1220 1.5K LTPO 120Hz, 50MP main + 50MP tele + 50MP UW, 50MP front, 6,330 mAh, 100W wired / 50W wireless, 5G, HyperOS 3",
+        "main_camera_mp 50: BNN marketing text mentions a 200MP telephoto (contradicts its own spec table); Xiaomi global spec page says 50MP telephoto",
+        "battery 6330 = global version, marked (typ) on Xiaomi global page; mi.com/th returned 403"
+      ]
+    },
+    {
+      "Product_Code": "6942103165825",
+      "Product_Name": "แท็บเล็ต Huawei MatePad 11.5 2025 Wi-Fi (8+256) Violet",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942103165825",
+        "chipset": "Kirin 8020",
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "display_size_inch": 11.5,
+        "display_type": "IPS LCD",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 13,
+        "front_camera_mp": 8,
+        "battery_mah": 10100,
+        "charging_w": 40,
+        "network_5g": false,
+        "os": "HarmonyOS 4.3"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/tablet-and-accessories/tablet/huawei-tablet/huawei-tablet-matepad-115-wi-fi-8256gb-violet-2025-hms-6942103165825_z7g8e0",
+          "https://consumer.huawei.com/th/tablets/matepad-11-5-2025/specs/"
+        ]
+      },
+      "notes": [
+        "BNN exact-SKU spec table: Kirin 8020, RAM 8GB/ROM 256GB, 11.5\" TFT LCD (IPS) 2456x1600, 13MP rear, 8MP front, 10,100 mAh, no SIM support (Wi-Fi only), OS 'HarmonyOS'",
+        "Huawei TH spec page: HarmonyOS 4.3, up to 120Hz, 10,100 mAh typical (10,000 rated), 256GB = PaperMatte Edition",
+        "charging_w 40: Huawei TH page gives 10V/4A max and a 40W charger in the box (no wattage line on BNN)",
+        "chipset not on Huawei page; taken from BNN"
+      ]
+    },
+    {
+      "Product_Code": "8806099423865",
+      "Product_Name": "แท็บเล็ต Samsung Galaxy Tab S12+ 5G (12+256GB) Gray",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "8806099423865",
+        "chipset": "Dimensity 9500",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "display_size_inch": 12.6,
+        "display_type": "Dynamic AMOLED 2X",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 13,
+        "front_camera_mp": 12,
+        "battery_mah": 10600,
+        "charging_w": 45,
+        "network_5g": true,
+        "os": "One UI 9"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/tablet-and-accessories/tablet/samsung-tablet/samsung-galaxy-tab-s12-5g-12256gb-gray-8806099423865_dl7w6p",
+          "https://www.samsung.com/my/business/tablets/galaxy-tab-s/galaxy-tab-s12-plus-silver-256gb-sm-x840nzsdxme/"
+        ]
+      },
+      "notes": [
+        "BNN exact-SKU spec table: MTK Dimensity 9500, 12/256, 12.6\" Dynamic AMOLED 2X 120Hz, 13MP rear, 12MP front, 10,600 mAh, 5G (2G/3G/4G/5G), Android 17; description mentions 45W",
+        "Samsung MY page is the Wi-Fi model SM-X840 (same 12/256 config): 2800x1752 120Hz, 13MP rear, 12MP front, 10600 mAh typical (10392 rated), Super Fast Charging 2.0 20-45W, One UI 9; used only for os/battery/charging confirmation, network_5g from BNN 5G SKU",
+        "samsung.com/th spec page not checked/rendered"
+      ]
+    },
+    {
+      "Product_Code": "6942675410637",
+      "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Twilight Violet (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942675410637",
+        "chipset": "Dimensity 7300 Energy",
+        "ram_gb": 8,
+        "storage_gb": 128,
+        "display_size_inch": 6.57,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 50,
+        "battery_mah": 7000,
+        "charging_w": 80,
+        "network_5g": true,
+        "os": "ColorOS 16"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-reno16f-8128-twilight-violet-5g-6942675410637_zv46pw",
+          "https://www.oppo.com/th/smartphones/series-reno/reno16-f/specs/"
+        ]
+      },
+      "notes": [
+        "BNN exact-SKU spec table: MediaTek Dimensity 7300, 8/128, 6.57\" AMOLED 2372x1080 120Hz, 50MP main + 50MP tele + 8MP UW, 50MP front, 7,000 mAh, 80W SUPERVOOC, 5G NR",
+        "OPPO TH spec page (CPH2859): Dimensity 7300-Energy, ColorOS 16.0, 7000 mAh typical (6850 rated), 80W -> chipset written as canonical 'Dimensity 7300 Energy' (round 2 fix, was 'Dimensity 7300')",
+        "BNN product title says 6500mAh but its spec table and OPPO TH say 7000 mAh; BNN FAQ says ColorOS 16.1, OPPO spec page says 16.0 -> 'ColorOS 16'"
+      ]
+    }
+  ],
+  "not_found": []
+}

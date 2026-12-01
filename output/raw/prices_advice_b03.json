@@ -1,0 +1,555 @@
+{
+    "collected_at":  "2026-12-01T22:13:14+07:00",
+    "items":  [
+                  {
+                      "Product_Code":  "6932204521286",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v70-fe-12plus256gb-muse-purple"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; no price shown"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099234898",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-z-fold8-5g-12plus256gb-sm-f971blvdthl-lavender"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; no price shown"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204521309",
+                      "Advice_Price":  14299,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v70-fe-12plus256gb-urban-silver"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204520661",
+                      "Advice_Price":  14299,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v70-fe-12plus256gb-ocean-blue"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636497183",
+                      "Advice_Price":  32990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-d3407ka-oled511wa-matte-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675405282",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-x9-ultra-12plus512gb-canyon-orange"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; no price shown"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675408214",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "product URL shows removed/sold-out notice with no product details"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675408207",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-x9-ultra-16plus1tb-tundra-umber"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; no price shown"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "195951413846",
+                      "Advice_Price":  98400,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/iphone/iphone-18-pro/apple-iphone-18-pro-max-2tb-burgundy-mjy44zp-a-"
+                                  },
+                      "notes":  [
+                                    "online-only price"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "9S7-14T235-281",
+                      "Advice_Price":  71990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-prestige-14-flip-aiplus-the-starry-night-281thy-the-starry-night-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "9S7-15A341-232",
+                      "Advice_Price":  46490,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-prestige-16-aiplus-evo-b2vmg-232th-stellar-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199275064623",
+                      "Advice_Price":  22490,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-3-15iwc11-83rr003uta-luna-grey-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276812964",
+                      "Advice_Price":  21990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-3-14iwc11-83rq0078ta-luna-grey-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636685535",
+                      "Advice_Price":  33990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-f16-fx607vjr-tu297w-mecha-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636562027",
+                      "Advice_Price":  34990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s16-s3607aa-oled503wa-antrim-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636219914",
+                      "Advice_Price":  40990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-expertbook-p5-p5405csa-nz0320ws-gentle-grey-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636584173",
+                      "Advice_Price":  36990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-s5406sa-oled549wa-cool-silver-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "195951419473",
+                      "Advice_Price":  94500,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/iphone/iphone-18-pro/apple-iphone-18-pro-2tb-silver-mjt44zp-a-"
+                                  },
+                      "notes":  [
+                                    "online-only price"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520874491",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "only Honor Pad 10 Wi-Fi listed, no LTE"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636380713",
+                      "Advice_Price":  32990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-s3407ca-ly530wa-matte-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474511478",
+                      "Advice_Price":  45990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-predator-helios-neo-16s-phn16s-71-529c-abyssal-black-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "195950641103",
+                      "Advice_Price":  74800,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/iphone/iphone-17/apple-iphone-17-pro-max-2tb-deep-blue-mg014zp-a-"
+                                  },
+                      "notes":  [
+                                    "online-only price"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "195950640908",
+                      "Advice_Price":  74800,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/iphone/iphone-17/apple-iphone-17-pro-max-2tb-cosmic-orange-mg004zp-a-"
+                                  },
+                      "notes":  [
+                                    "online-only price"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204547231",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v80-lite-5g-6plus256gb-emerald-green"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; no price shown"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204547255",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v80-lite-5g-6plus256gb-dawn-black"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; no price shown"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932554426231",
+                      "Advice_Price":  19799,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17t-12plus512gb-black"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932554426163",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17t-12plus512gb-opal-white"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; no price shown"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711721129500",
+                      "Advice_Price":  28990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-aspire-7-a715-59g-70yv-t002-titanium-black-"
+                                  },
+                      "notes":  [
+                                    "part number NH.DXUST.002 matches"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932554424510",
+                      "Advice_Price":  19799,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17t-12plus512gb-violet"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "DX13260C5016",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not found in Advice search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6939093021422",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-redmi-note17-5g-8plus256gb-celestial-purple"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; no price shown"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "9S7-26VL11-002",
+                      "Advice_Price":  24990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-modern-a16-le-j1m-002thy-platinum-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119781",
+                      "Advice_Price":  14899,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-infinix/infinix-gt50-pro-5g-12plus256gb-silver-glacier"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119767",
+                      "Advice_Price":  14899,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-infinix/infinix-gt50-pro-5g-12plus256gb-black-abyss"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942103180859",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "MatePad 11.5 S 2026 not found in search (out-of-stock items are hidden from search)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520898947",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-honor/honor-600-pro-12plus512gb-orange"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; no price shown"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199273713905",
+                      "Advice_Price":  36990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-2in1/notebook-2in1-lenovo/notebook-lenovo-ideapad-5-2-in-1-15agp11-83um0005ta-luna-grey-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942103181160",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "MatePad 11.5 S 2026 not found in search (out-of-stock items are hidden from search)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675417391",
+                      "Advice_Price":  20999,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-max-5g-8plus256gb-surfing-blue"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636494014",
+                      "Advice_Price":  46990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a16-fa608umi-tu167w-jaeger-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636445979",
+                      "Advice_Price":  21990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-15-m1504fa-bq518wa-mixed-black-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "821844612798",
+                      "Advice_Price":  19990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-hp/notebook-hp-15-fd1578tu-natural-silver-"
+                                  },
+                      "notes":  [
+                                    "part number D95A3PA#AKL matches"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6901443045945",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not found in Advice search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675419272",
+                      "Advice_Price":  16399,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus256gb-surfing-blue"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204547248",
+                      "Advice_Price":  null,
+                      "Advice_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v80-lite-5g-6plus128gb-dawn-black"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; no price shown"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636619516",
+                      "Advice_Price":  41990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook-2in1/notebook-2in1-asus/notebook-asus-vivobook-14-flip-tp3407aa-sg778wa-matte-gray-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675419326",
+                      "Advice_Price":  14599,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus128gb-shine-titanium"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636690690",
+                      "Advice_Price":  23990,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-15-x1504ma-bq3055wa-quiet-blue-"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675419296",
+                      "Advice_Price":  16399,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus256gb-shine-titanium"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675419319",
+                      "Advice_Price":  14599,
+                      "Advice_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Advice_Price":  "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus128gb-bloom-pink"
+                                  },
+                      "notes":  [
+
+                                ]
+                  }
+              ]
+}

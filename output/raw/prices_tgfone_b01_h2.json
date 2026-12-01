@@ -1,0 +1,258 @@
+{
+    "collected_at":  "2026-12-01",
+    "shop":  "tgfone.com",
+    "batch":  "batch_01",
+    "chunk":  "prices_h2",
+    "items":  [
+                  {
+                      "Product_Code":  "6942675421114",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "variant_missing: tgfone \u0027Find X10\u0027 lists Find X10 5G 12/256GB Glow Coral (43,999) and 12/512GB Mist Grey (49,999); no 12/512GB Glow Coral"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "9S7-15Q342-059",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204547705",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: tgfone search \u0027X300\u0027 lists only x300 Ultra and x300 FE; no X300 Pro"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941764452107",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: tgfone search \u0027Realme\u0027 lists C100/C100x/15T/16/16 Pro/16 Pro+; no realme 14 Pro"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941764452169",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: tgfone search \u0027Realme\u0027 lists C100/C100x/15T/16/16 Pro/16 Pro+; no realme 14 Pro"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199273149674",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: tgfone search \u0027Legion\u0027 returned 0 items"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276030160",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199274108250",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942711313908",
+                      "Tgfone_Price":  29990,
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5840/"
+                                  },
+                      "notes":  [
+                                    "HUAWEI Matepad Air WOOKI-W09DK Wifi (8/256GB) : White; product code on page 6942711313908SX"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204520296",
+                      "Tgfone_Price":  31999,
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5547/"
+                                  },
+                      "notes":  [
+                                    "vivo x300 FE 5G (12/512GB) : Glow White; product code on page = 6932204520296 (exact match)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941487218431",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: tgfone search \u0027MatePad\u0027 lists only MatePad Pro Max, MatePad Air, MatePad Mini; no MatePad 10.4"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636487689",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932554486341",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: tgfone search \u0027Xiaomi 17\u0027 lists only Redmi Note 17 series; no Xiaomi 17"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932554486389",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: tgfone search \u0027Xiaomi 17\u0027 lists only Redmi Note 17 series; no Xiaomi 17"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942103165825",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: tgfone search \u0027MatePad\u0027 lists only MatePad Pro Max, MatePad Air, MatePad Mini; no MatePad 11.5 2025"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099423865",
+                      "Tgfone_Price":  46900,
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5902/"
+                                  },
+                      "notes":  [
+                                    "Samsung Galaxy Tab S12+ 5G (12/256GB) : Gray; product code on page 8806099423865BD"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410637",
+                      "Tgfone_Price":  17499,
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5618/"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; product code on page = 6942675410637 (exact match) but page title says \u0027Dream Purple\u0027 (likely site labeling error; no Twilight Violet 8/128 listing exists); was 17,999"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410606",
+                      "Tgfone_Price":  17499,
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5617/"
+                                  },
+                      "notes":  [
+                                    "OPPO Reno 16F 5G (8/128GB) : Dream Purple; product code on page = 6942675410606 (exact match); was 17,999"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410217",
+                      "Tgfone_Price":  18499,
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5619/"
+                                  },
+                      "notes":  [
+                                    "OPPO Reno 16F 5G (8/256GB) : Pop White; product code on page = 6942675410217 (exact match); was 18,999"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636399845",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474993595",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204538925",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "variant_missing: tgfone \u0027X300\u0027 lists X300 FE + Photographer Kit 12/512GB only in Glow White (37,999, OOS); Luxe Black kit only 12/256GB; no 12/512GB Luxe Black kit"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "DC15250I5162",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520720",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636637466",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  }
+              ]
+}

@@ -1,0 +1,478 @@
+{
+ "collected_at": "2026-12-01T00:00:00+07:00",
+ "shop": "ihavecpu",
+ "items": [
+  {
+   "Product_Code": "4711636494007",
+   "Ihavecpu_Price": 43990,
+   "Ihavecpu_Stock_Availability": "N",
+   "sources": {
+    "Ihavecpu_Price": "https://ihavecpu.com/product/44950/x"
+   },
+   "notes": [
+    "exact model; Buy Now button present",
+    "out_of_stock (round2: validator saw สินค้าหมด on product page)"
+   ]
+  },
+  {
+   "Product_Code": "6942675410347",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "6942675410200",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "6942675411986",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "199274108243",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "4711636545112",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "4711636595667",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "4711636566650",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "8806099235376",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "4711636648752",
+   "Ihavecpu_Price": 58990,
+   "Ihavecpu_Stock_Availability": "Y",
+   "sources": {
+    "Ihavecpu_Price": "https://ihavecpu.com/product/48810/x"
+   },
+   "notes": [
+    "exact model; Buy Now button present"
+   ]
+  },
+  {
+   "Product_Code": "6941764457263",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "6941764457324",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "6932204546616",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "9S7-262223-249",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "8806099235321",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "8806099235444",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "6942675405176",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "6942103195143",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "6942675412037",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "4894947119774",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "4894947119798",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "4894947119811",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "199276133021",
+   "Ihavecpu_Price": 39990,
+   "Ihavecpu_Stock_Availability": "Y",
+   "sources": {
+    "Ihavecpu_Price": "https://ihavecpu.com/product/48753/x"
+   },
+   "notes": [
+    "exact model; Buy Now button present"
+   ]
+  },
+  {
+   "Product_Code": "199276101686",
+   "Ihavecpu_Price": 54990,
+   "Ihavecpu_Stock_Availability": "Y",
+   "sources": {
+    "Ihavecpu_Price": "https://ihavecpu.com/product/48754/x"
+   },
+   "notes": [
+    "exact model; Buy Now button present"
+   ]
+  },
+  {
+   "Product_Code": "6942675411993",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "6942675412013",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "6936520894451",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "8806099048501",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "4711636163415",
+   "Ihavecpu_Price": 31990,
+   "Ihavecpu_Stock_Availability": "Y",
+   "sources": {
+    "Ihavecpu_Price": "https://ihavecpu.com/product/37605/x"
+   },
+   "notes": [
+    "exact model; Buy Now button present"
+   ]
+  },
+  {
+   "Product_Code": "8806097881131",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "8806097881629",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "4711474901613",
+   "Ihavecpu_Price": 35990,
+   "Ihavecpu_Stock_Availability": "N",
+   "sources": {
+    "Ihavecpu_Price": "https://ihavecpu.com/product/44677/x"
+   },
+   "notes": [
+    "exact model; Buy Now button present",
+    "out_of_stock (round2: validator saw สินค้าหมด on product page)"
+   ]
+  },
+  {
+   "Product_Code": "4711636399852",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "4711474511447",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "199276246295",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "828132535951",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "828143141226",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {
+    "Ihavecpu_Price": "https://ihavecpu.com/product/49387/x"
+   },
+   "notes": [
+    "exact model; Buy Now button present",
+    "wrong_variant: iHAVECPU sells 83VK004BTA 16GB; Product_Code = 83VK00B4TA 24GB (per BNN/JIB)"
+   ]
+  },
+  {
+   "Product_Code": "6936520893607",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "4711474923240",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "4711636520713",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "4711636520690",
+   "Ihavecpu_Price": 57990,
+   "Ihavecpu_Stock_Availability": "Y",
+   "sources": {
+    "Ihavecpu_Price": "https://ihavecpu.com/product/46784/x"
+   },
+   "notes": [
+    "exact model; Buy Now button present"
+   ]
+  },
+  {
+   "Product_Code": "6942675412006",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "8806099048068",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "4711474901729",
+   "Ihavecpu_Price": 40990,
+   "Ihavecpu_Stock_Availability": "N",
+   "sources": {
+    "Ihavecpu_Price": "https://ihavecpu.com/product/46351/x"
+   },
+   "notes": [
+    "exact model; Buy Now button present",
+    "out_of_stock (round2: validator saw สินค้าหมด on product page)"
+   ]
+  },
+  {
+   "Product_Code": "4711474901668",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search by model returned 0 matching results"
+   ]
+  },
+  {
+   "Product_Code": "6942675412020",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "6932169396974",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "6932169396981",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "8806090599255",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  },
+  {
+   "Product_Code": "8806090599392",
+   "Ihavecpu_Price": null,
+   "Ihavecpu_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold: iHAVECPU has no smartphone/this tablet (quick check: Galaxy/Reno16/MatePad/MagicPad searches show none)"
+   ]
+  }
+ ]
+}

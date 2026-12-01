@@ -1,0 +1,237 @@
+{
+ "collected_at": "2026-12-01T12:00:00+07:00",
+ "items": [
+  {
+   "Product_Code": "8806099235444",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+256GB) Graphite (5G)",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "8806099235444",
+    "chipset": "Snapdragon 8 Elite Gen 5",
+    "ram_gb": 12,
+    "storage_gb": 256,
+    "display_size_inch": 8,
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 200,
+    "front_camera_mp": 10,
+    "battery_mah": 5000,
+    "charging_w": 45,
+    "network_5g": true,
+    "os": "One UI 9"
+   },
+   "sources": {
+    "specs": [
+     "https://deviceguides.vodafone.co.uk/samsung/galaxy-z-fold8-ultra-android-17/specifications",
+     "https://www.samsung.com/ph/mobile/mobile-phone-buying-guide/galaxy-z-fold8-ultra-release-date-specs/"
+    ]
+   },
+   "notes": [
+    "main inner display 8.0in; front 10MP is cover cam per source; 45W from Samsung buying guide/retailers",
+    "round2: display_type normalized per validator"
+   ]
+  },
+  {
+   "Product_Code": "6942675405176",
+   "Product_Name": "สมาร์ทโฟน OPPO Find X9s (12+256GB) Midnight Gray (5G)",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "6942675405176",
+    "chipset": "Dimensity 9500s",
+    "ram_gb": 12,
+    "storage_gb": 256,
+    "display_size_inch": 6.59,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 50,
+    "front_camera_mp": 32,
+    "battery_mah": 7025,
+    "charging_w": 80,
+    "network_5g": true,
+    "os": "ColorOS 16"
+   },
+   "sources": {
+    "specs": [
+     "https://www.notebookcheck.net/Oppo-Find-X9s.1307144.0.html",
+     "https://m.gsmarena.com/oppo_find_x9s_5g-14617.php"
+    ]
+   },
+   "notes": [
+    "80W from GSMArena search snippet"
+   ]
+  },
+  {
+   "Product_Code": "6942103195143",
+   "Product_Name": "แท็บเล็ต Huawei MatePad Mini Wi-Fi (12+256GB) Spruce Green",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "6942103195143",
+    "chipset": "Kirin 9010B",
+    "ram_gb": 12,
+    "storage_gb": 256,
+    "display_size_inch": 8.8,
+    "display_type": "OLED",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 50,
+    "front_camera_mp": 32,
+    "battery_mah": 6400,
+    "charging_w": 66,
+    "network_5g": false,
+    "os": "HarmonyOS 4.3"
+   },
+   "sources": {
+    "specs": [
+     "https://consumer.huawei.com/sg/tablets/matepad-mini/specs/",
+     "https://consumer.huawei.com/om/tablets/matepad-mini/specs/"
+    ]
+   },
+   "notes": [
+    "tablet Wi-Fi only; charging 66W = bundled charger rating; Kirin 9010B from Huawei Oman page; refresh 120 from GSMArena snippet; OS per Huawei SG page 'HarmonyOS 4.3.0'"
+   ]
+  },
+  {
+   "Product_Code": "6942675412037",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (12+256GB) Dream Purple (5G)",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "6942675412037",
+    "chipset": "Snapdragon 7 Gen 4",
+    "ram_gb": 12,
+    "storage_gb": 256,
+    "display_size_inch": 6.32,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 50,
+    "front_camera_mp": 50,
+    "battery_mah": 6700,
+    "charging_w": 80,
+    "network_5g": true,
+    "os": "ColorOS 16"
+   },
+   "sources": {
+    "specs": [
+     "https://www.oppo.com/th/smartphones/series-reno/reno16/specs/"
+    ]
+   },
+   "notes": [
+    "battery typical 6700 (rated 6490)"
+   ]
+  },
+  {
+   "Product_Code": "4894947119774",
+   "Product_Name": "สมาร์ทโฟน Infinix GT 50 Pro (12+512GB) Black Abyss 5G",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "4894947119774",
+    "chipset": "Dimensity 8400 Ultimate",
+    "ram_gb": 12,
+    "storage_gb": 512,
+    "display_size_inch": 6.78,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 144,
+    "main_camera_mp": 50,
+    "front_camera_mp": 13,
+    "battery_mah": 6500,
+    "charging_w": 45,
+    "network_5g": true,
+    "os": "XOS 16"
+   },
+   "sources": {
+    "specs": [
+     "https://www.notebookcheck.net/Super-affordable-gaming-beast-launched-Liquid-cooling-bypass-charging-shoulder-triggers-6-500-mAh-battery.1282288.0.html",
+     "https://www.91mobiles.com/infinix-gt-50-pro-price-in-india"
+    ]
+   },
+   "notes": [
+    "chipset/display/battery/charging from notebookcheck; cameras 50/13 from 91mobiles/smartprix snippets; model has 12+512 variants, color-independent specs"
+   ]
+  },
+  {
+   "Product_Code": "4894947119798",
+   "Product_Name": "สมาร์ทโฟน Infinix GT 50 Pro (12+512GB) Silver Glacier 5G",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "4894947119798",
+    "chipset": "Dimensity 8400 Ultimate",
+    "ram_gb": 12,
+    "storage_gb": 512,
+    "display_size_inch": 6.78,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 144,
+    "main_camera_mp": 50,
+    "front_camera_mp": 13,
+    "battery_mah": 6500,
+    "charging_w": 45,
+    "network_5g": true,
+    "os": "XOS 16"
+   },
+   "sources": {
+    "specs": [
+     "https://www.notebookcheck.net/Super-affordable-gaming-beast-launched-Liquid-cooling-bypass-charging-shoulder-triggers-6-500-mAh-battery.1282288.0.html",
+     "https://www.91mobiles.com/infinix-gt-50-pro-price-in-india"
+    ]
+   },
+   "notes": [
+    "chipset/display/battery/charging from notebookcheck; cameras 50/13 from 91mobiles/smartprix snippets; model has 12+512 variants, color-independent specs"
+   ]
+  },
+  {
+   "Product_Code": "4894947119811",
+   "Product_Name": "สมาร์ทโฟน Infinix GT 50 Pro (12+512GB) Red Blaze 5G",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "4894947119811",
+    "chipset": "Dimensity 8400 Ultimate",
+    "ram_gb": 12,
+    "storage_gb": 512,
+    "display_size_inch": 6.78,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 144,
+    "main_camera_mp": 50,
+    "front_camera_mp": 13,
+    "battery_mah": 6500,
+    "charging_w": 45,
+    "network_5g": true,
+    "os": "XOS 16"
+   },
+   "sources": {
+    "specs": [
+     "https://www.notebookcheck.net/Super-affordable-gaming-beast-launched-Liquid-cooling-bypass-charging-shoulder-triggers-6-500-mAh-battery.1282288.0.html",
+     "https://www.91mobiles.com/infinix-gt-50-pro-price-in-india"
+    ]
+   },
+   "notes": [
+    "chipset/display/battery/charging from notebookcheck; cameras 50/13 from 91mobiles/smartprix snippets; model has 12+512 variants, color-independent specs"
+   ]
+  },
+  {
+   "Product_Code": "6942675411993",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (8+256GB) Twilight Violet (5G)",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "6942675411993",
+    "chipset": "Snapdragon 7 Gen 4",
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "display_size_inch": 6.32,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 50,
+    "front_camera_mp": 50,
+    "battery_mah": 6700,
+    "charging_w": 80,
+    "network_5g": true,
+    "os": "ColorOS 16"
+   },
+   "sources": {
+    "specs": [
+     "https://www.oppo.com/th/smartphones/series-reno/reno16/specs/"
+    ]
+   },
+   "notes": [
+    "battery typical 6700 (rated 6490)"
+   ]
+  }
+ ],
+ "not_found": []
+}

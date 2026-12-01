@@ -1,0 +1,30 @@
+{
+  "data_file": "output/raw/smartphone_specs_b01_c2.json",
+  "checked_at": "2026-12-01T04:43:15+07:00",
+  "round": 2,
+  "passed": [
+    "6942711313908",
+    "6932204520296",
+    "6932554486341",
+    "6932554486389",
+    "6942103165825",
+    "8806099423865",
+    "6942675410637",
+    "6941487218431"
+  ],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "รอบ 1: ผ่าน 6, ไม่ผ่าน 2 (6942675410637 chipset ไม่ใช่ canonical; 6941487218431 os 10 vs 10.1 + chipset 820/810 ขัดกัน)",
+    "รอบ 2: 6942675410637 chipset -> 'Dimensity 7300 Energy' ผ่าน; 6941487218431 os -> 'EMUI 10.1' ผ่าน, chipset Kirin 820 / charging_w 18 ยอมรับจากตาราง spec ของ BNN (แหล่งร้านค้า) + warning ผลรวม ผ่าน 8/8"
+  ],
+  "warnings": [
+    "6941487218431: chipset 'Kirin 820' และ charging_w 18 มีแหล่งร้านค้าเดียว (ตาราง spec BNN 'HiSilicon Kirin 820', 'Fast Charging 18 W'; intro BNN 'Kirin 820') แต่คำอธิบาย BNN ช่วงล่างเขียน 'Kirin 810'. ยืนยันแล้วว่าหน้าผู้ผลิตไม่มี: consumer.huawei.com/en/tablets/matepad-10-4-new/specs/ = 404; collector ยืนยันไม่พบร้านอื่น. รีวิว checkraka (ไม่ใช่แหล่งอ้างอิง) ระบุเครื่องไทยเป็น Kirin 820 / EMUI 10.1 สอดคล้อง. charging_w 18 ยังไม่ได้ยืนยันอิสระ",
+    "6941487218431: refresh_rate_hz null (ช่อง Null ได้)",
+    "6942711313908 (MatePad Air White): chipset 'Kirin T93C' - BNN SKU นี้เขียน 'Kirin 93C'; Courts SG รุ่นเดียวกัน 8+256 เขียน 'Kirin T93c'; Huawei TH ไม่ระบุชิป",
+    "6942711313908: refresh_rate_hz = null แต่คำอธิบาย BNN ระบุ 'อัตราการรีเฟรชสูงสุด 144Hz' (ไม่อยู่ในตาราง; Huawei TH ไม่ระบุ) - ช่อง Null ได้",
+    "6932554486341 / 6932554486389 (Xiaomi 17): main_camera_mp 50 ยอมรับ - ตาราง BNN '50MP (Main) + 50MP (Telephoto) + 50MP (Ultra-wide)'; 200MP ปรากฏแค่ 1 จุดในข้อความการตลาด",
+    "6942103165825: charging_w 40 อนุมานจาก 10V/4A + adapter 40W บน Huawei TH (ไม่ได้เปิดตรวจ)",
+    "ไม่ได้เปิดตรวจหน้าเว็บ (จำกัดจำนวนหน้า): 6932204520296, 6942103165825, 8806099423865 ตรวจเฉพาะรูปแบบ/ความสมเหตุสมผล"
+  ]
+}

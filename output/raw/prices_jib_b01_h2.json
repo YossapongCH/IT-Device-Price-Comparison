@@ -1,0 +1,32 @@
+{
+  "collected_at": "2026-12-01T00:00:00+07:00",
+  "shop": "JIB",
+  "column": "Jib_Price",
+  "items": [
+    { "Product_Code": "6942675421114", "Jib_Price": null, "sources": {}, "notes": ["not_found: no OPPO Find X products on jib.co.th (searched 'FIND X10', 'FIND X')"] },
+    { "Product_Code": "9S7-15Q342-059", "Jib_Price": 38990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/79032/1344"}, "notes": ["out_of_stock"] },
+    { "Product_Code": "6932204547705", "Jib_Price": null, "sources": {}, "notes": ["variant_missing: JIB lists vivo X300 Pro 12GB/256GB Phantom Black only (no Dune Brown)"] },
+    { "Product_Code": "6941764452107", "Jib_Price": null, "sources": {}, "notes": ["not_found: no Realme 14 Pro on jib.co.th (only Realme C-series)"] },
+    { "Product_Code": "6941764452169", "Jib_Price": null, "sources": {}, "notes": ["not_found: no Realme 14 Pro on jib.co.th (only Realme C-series)"] },
+    { "Product_Code": "199273149674", "Jib_Price": null, "sources": {}, "notes": ["not_found: Lenovo Tab Legion / ZAH20007TH not listed"] },
+    { "Product_Code": "199276030160", "Jib_Price": 89990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85876/1352"}, "notes": ["out_of_stock"] },
+    { "Product_Code": "199274108250", "Jib_Price": 38990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/83323/1820"}, "notes": ["JIB colour name: Luna Grey"] },
+    { "Product_Code": "6942711313908", "Jib_Price": null, "sources": {}, "notes": ["not_found: MatePad Air not listed (JIB lists MatePad 11.5/11.5S/12X/Pro 12.2/Mini only)"] },
+    { "Product_Code": "6932204520296", "Jib_Price": null, "sources": {}, "notes": ["variant_missing: JIB lists X300 FE Glow White in 12GB/256GB only; 12GB/512GB only in Luxe Black/Mist Purple"] },
+    { "Product_Code": "6941487218431", "Jib_Price": null, "sources": {}, "notes": ["not_found: MatePad 10.4 not listed"] },
+    { "Product_Code": "4711636487689", "Jib_Price": 63990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/84713/1341"}, "notes": ["out_of_stock", "same SKU FA608UP-QT024W but JIB names colour 'Jaeger Gray' (file says Volt Green)"] },
+    { "Product_Code": "6932554486341", "Jib_Price": null, "sources": {}, "notes": ["not_found: Xiaomi 17 not listed"] },
+    { "Product_Code": "6932554486389", "Jib_Price": null, "sources": {}, "notes": ["not_found: Xiaomi 17 not listed"] },
+    { "Product_Code": "6942103165825", "Jib_Price": 12990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/88745/1167"}, "notes": ["out_of_stock"] },
+    { "Product_Code": "8806099423865", "Jib_Price": 46900, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/88734/14"}, "notes": ["out_of_stock"] },
+    { "Product_Code": "6942675410637", "Jib_Price": 17999, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/87511/9"}, "notes": [] },
+    { "Product_Code": "6942675410606", "Jib_Price": 17999, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/87509/9"}, "notes": [] },
+    { "Product_Code": "6942675410217", "Jib_Price": 18999, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/86508/9"}, "notes": [] },
+    { "Product_Code": "4711636399845", "Jib_Price": 37990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/83039/121"}, "notes": ["sale price after 6,000 instant discount (list 43,990); JIB colour name: Cool Silver"] },
+    { "Product_Code": "4711474993595", "Jib_Price": 42990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85259/1815"}, "notes": ["JIB colour name: Titanium Gray"] },
+    { "Product_Code": "6932204538925", "Jib_Price": null, "sources": {}, "notes": ["variant_missing: JIB lists X300 FE 12GB/512GB Luxe Black without Photographer Kit only"] },
+    { "Product_Code": "DC15250I5162", "Jib_Price": null, "sources": {}, "notes": ["variant_missing: DC15250I5162 not listed; JIB has DC15250I5081/I5082/I7162/I7163"] },
+    { "Product_Code": "4711636520720", "Jib_Price": 76990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/84708/1341"}, "notes": [] },
+    { "Product_Code": "4711636637466", "Jib_Price": 67990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/86255/1341"}, "notes": ["out_of_stock"] }
+  ]
+}

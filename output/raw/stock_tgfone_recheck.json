@@ -1,0 +1,15 @@
+{
+  "collected_at": "2026-12-01T12:05:08+07:00",
+  "items": [
+    {"Product_Code": "8806099235291", "Tgfone_Stock_Availability": "N", "sources": {"Tgfone_Price": "https://www.tgfone.com/product/detail/5682/"}, "notes": ["preorder", "title says จัดส่งสินค้าภายใน 7-14 วันทำการ (cart button active)"]},
+    {"Product_Code": "8806099235369", "Tgfone_Stock_Availability": "Y", "sources": {"Tgfone_Price": "https://www.tgfone.com/product/detail/5680/"}, "notes": []},
+    {"Product_Code": "6942711313915", "Tgfone_Stock_Availability": "Y", "sources": {"Tgfone_Price": "https://www.tgfone.com/product/detail/5839/"}, "notes": []},
+    {"Product_Code": "6942711313908", "Tgfone_Stock_Availability": "Y", "sources": {"Tgfone_Price": "https://www.tgfone.com/product/detail/5840/"}, "notes": []},
+    {"Product_Code": "6932204520296", "Tgfone_Stock_Availability": "Y", "sources": {"Tgfone_Price": "https://www.tgfone.com/product/detail/5547/"}, "notes": []},
+    {"Product_Code": "8806099423865", "Tgfone_Stock_Availability": "Y", "sources": {"Tgfone_Price": "https://www.tgfone.com/product/detail/5902/"}, "notes": []},
+    {"Product_Code": "6942675410637", "Tgfone_Stock_Availability": "N", "sources": {"Tgfone_Price": "https://www.tgfone.com/product/detail/5618/"}, "notes": ["out_of_stock", "page shows OUT OF STOCK; page barcode 6942675410637 matches but page title says Dream Purple (site labelling inconsistency)"]},
+    {"Product_Code": "6942675410606", "Tgfone_Stock_Availability": "Y", "sources": {"Tgfone_Price": "https://www.tgfone.com/product/detail/5617/"}, "notes": []},
+    {"Product_Code": "6942675410217", "Tgfone_Stock_Availability": "Y", "sources": {"Tgfone_Price": "https://www.tgfone.com/product/detail/5619/"}, "notes": []},
+    {"Product_Code": "195950643992", "Tgfone_Stock_Availability": "N", "sources": {"Tgfone_Price": "https://www.tgfone.com/product/detail/5116/Apple-iPhone-17-256GB-Mist-Blue"}, "notes": ["out_of_stock", "page shows OUT OF STOCK"]}
+  ]
+}

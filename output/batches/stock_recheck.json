@@ -1,0 +1,858 @@
+{
+ "Jib_Price": [
+  {
+   "Product_Code": "199274295318",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15AGP11-83Q6001MTA Black",
+   "price": 57990,
+   "url": "https://www.jib.co.th/web/product/readProduct/83697/NOTEBOOK--โน้ตบุ๊ค--LENOVO-LEGION-5-15AGP11-83Q6001MTA---ECLIPSE-BLACK"
+  },
+  {
+   "Product_Code": "821844723197",
+   "Product_Name": "โน๊ตบุ๊ค HP HyperX OMEN 16-ap1022AX Black",
+   "price": 81990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85656/NOTEBOOK--โน้ตบุ๊ค--HP-HYPERX-OMEN-16-AP1022AX---BLACK"
+  },
+  {
+   "Product_Code": "196388720286",
+   "Product_Name": "โน๊ตบุ๊ค Microsoft Surface Laptop 13.8 inch M10/16/512 Platinum (EP2-59033)",
+   "price": 60990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85878/1821/NOTEBOOK--โน้ตบุ๊ค--MICROSOFT-SURFACE-LAPTOP-13-8-INCH-M10-16GB-512GB---PLATINUM"
+  },
+  {
+   "Product_Code": "8806099235291",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+512GB) Cream (5G)",
+   "price": 77900,
+   "url": "https://www.jib.co.th/web/product/readProduct/86598/10/SMARTPHONE--สมาร์ทโฟน--SAMSUNG-GALAXY-Z-FOLD-8-ULTRA---12GB-512GB-CREAM"
+  },
+  {
+   "Product_Code": "4711636662949",
+   "Product_Name": "โน๊ตบุ๊ค Asus ProArt P16 H7606WX-SE912WA Nano Black",
+   "price": 164990,
+   "url": "https://www.jib.co.th/web/product/readProduct/86448/1816/NOTEBOOK--โน้ตบุ๊ค--ASUS-PROART-P16-H7606WX-SE912WA---NANO-BLACK"
+  },
+  {
+   "Product_Code": "199276134370",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion Pro 5 16ADR10-83LT009CTA Eclipse Black",
+   "price": 84990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85841/1352"
+  },
+  {
+   "Product_Code": "199275064630",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 15IWC11-83RR003VTA Luna Gray",
+   "price": 33490,
+   "url": "https://www.jib.co.th/web/product/readProduct/85640/1820"
+  },
+  {
+   "Product_Code": "199276663108",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15IAX11-83VK004BTA Eclipse Black",
+   "price": 69990,
+   "url": "https://www.jib.co.th/web/product/readProduct/87823/1352"
+  },
+  {
+   "Product_Code": "199276028372",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga 7 2-in-1 14IPH11-83TC0051TA Luna Gray",
+   "price": 47990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85681/158"
+  },
+  {
+   "Product_Code": "4711636520683",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Zephyrus G16 GU606AX-TB082WA Gray",
+   "price": 189990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85192/1341"
+  },
+  {
+   "Product_Code": "4711636520362",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Zephyrus G16 GU606AR-TB056WA Gray",
+   "price": 139990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85195/1341"
+  },
+  {
+   "Product_Code": "4711636509060",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Zephyrus Duo 16 GX651AX-SR006WA Stellar Grey",
+   "price": 235990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85199/1341"
+  },
+  {
+   "Product_Code": "4711636530651",
+   "Product_Name": "โน๊ตบุ๊ค Asus ExpertBook P3 PM3606CHA-MB0173WS Misty Gray",
+   "price": 31990,
+   "url": "https://www.jib.co.th/web/product/readProduct/86576/2602"
+  },
+  {
+   "Product_Code": "4711636535243",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G18 G815LW-SA270W Volt Green",
+   "price": 149990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85116/1341"
+  },
+  {
+   "Product_Code": "4711377486040",
+   "Product_Name": "โน๊ตบุ๊ค MSI Prestige N16 Flip AI+ C1XMT-202THY Platinum Gray",
+   "price": 234990,
+   "url": "https://www.jib.co.th/web/product/readProduct/88273/1822"
+  },
+  {
+   "Product_Code": "199276663566",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15IAX11-83VK004CTA Glacier White",
+   "price": 69990,
+   "url": "https://www.jib.co.th/web/product/readProduct/86966/1352"
+  },
+  {
+   "Product_Code": "199276028396",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga Pro 7 15ASH11-83W50006TA Thunder Gray",
+   "price": 77990,
+   "url": "https://www.jib.co.th/web/product/readProduct/87174/1820"
+  },
+  {
+   "Product_Code": "821844103494",
+   "Product_Name": "โน๊ตบุ๊ค HP HyperX OMEN 15-ga0093TX Black",
+   "price": 74990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85651/1343"
+  },
+  {
+   "Product_Code": "199276133427",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15AHP11-83Q70069TA Eclipse Black",
+   "price": 66990,
+   "url": "https://www.jib.co.th/web/product/readProduct/86478/1352"
+  },
+  {
+   "Product_Code": "199276055408",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA Luna Gray",
+   "price": 34990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85648/1820"
+  },
+  {
+   "Product_Code": "4711636670982",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming 16 FX610JM-TU036W Off Black",
+   "price": 59990,
+   "url": "https://www.jib.co.th/web/product/readProduct/86509/1341"
+  },
+  {
+   "Product_Code": "9S7-15Q342-059",
+   "Product_Name": "โน๊ตบุ๊ค MSI Cyborg 15 B2RWFKG-059TH Black",
+   "price": 38990,
+   "url": "https://www.jib.co.th/web/product/readProduct/79032/1344"
+  },
+  {
+   "Product_Code": "199276030160",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 7 16IAX10-83KY007LTA Glacier White",
+   "price": 89990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85876/1352"
+  },
+  {
+   "Product_Code": "199274108250",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16AKP10-83HY008UTA Gray",
+   "price": 38990,
+   "url": "https://www.jib.co.th/web/product/readProduct/83323/1820"
+  },
+  {
+   "Product_Code": "4711636487689",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A16 FA608UP-QT024W Volt Green",
+   "price": 63990,
+   "url": "https://www.jib.co.th/web/product/readProduct/84713/1341"
+  },
+  {
+   "Product_Code": "6942103165825",
+   "Product_Name": "แท็บเล็ต Huawei MatePad 11.5 2025 Wi-Fi (8+256) Violet",
+   "price": 12990,
+   "url": "https://www.jib.co.th/web/product/readProduct/88745/1167"
+  },
+  {
+   "Product_Code": "8806099423865",
+   "Product_Name": "แท็บเล็ต Samsung Galaxy Tab S12+ 5G (12+256GB) Gray",
+   "price": 46900,
+   "url": "https://www.jib.co.th/web/product/readProduct/88734/14"
+  },
+  {
+   "Product_Code": "6942675410637",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Twilight Violet (5G)",
+   "price": 17999,
+   "url": "https://www.jib.co.th/web/product/readProduct/87511/9"
+  },
+  {
+   "Product_Code": "6942675410606",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Dream Purple (5G)",
+   "price": 17999,
+   "url": "https://www.jib.co.th/web/product/readProduct/87509/9"
+  },
+  {
+   "Product_Code": "6942675410217",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+256GB) Pop White (5G)",
+   "price": 18999,
+   "url": "https://www.jib.co.th/web/product/readProduct/86508/9"
+  },
+  {
+   "Product_Code": "4711636399845",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S14 D3407GA-OLED719WA Silver",
+   "price": 37990,
+   "url": "https://www.jib.co.th/web/product/readProduct/83039/121"
+  },
+  {
+   "Product_Code": "4711474993595",
+   "Product_Name": "โน๊ตบุ๊ค Acer Swift Go 16 AI SFG16-I71-708E Gray",
+   "price": 42990,
+   "url": "https://www.jib.co.th/web/product/readProduct/85259/1815"
+  },
+  {
+   "Product_Code": "4711636520720",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G16 G614PP-TS138W Gray",
+   "price": 76990,
+   "url": "https://www.jib.co.th/web/product/readProduct/84708/1341"
+  },
+  {
+   "Product_Code": "4711636637466",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A14 FA401EA-RG048WA Gray",
+   "price": 67990,
+   "url": "https://www.jib.co.th/web/product/readProduct/86255/1341"
+  },
+  {
+   "Product_Code": "195950643992",
+   "Product_Name": "Apple iPhone 17 256GB Mist Blue",
+   "price": 34900,
+   "url": "https://www.jib.co.th/web/product/readProduct/80294/3129/Apple-iPhone-17-256GB---Mist-Blue"
+  }
+ ],
+ "Speedcom_Price": [
+  {
+   "Product_Code": "821844723197",
+   "Product_Name": "โน๊ตบุ๊ค HP HyperX OMEN 16-ap1022AX Black",
+   "price": 75490,
+   "url": "https://speedcom.co.th/products/hp-hyperx-omen-16-ap1022ax"
+  },
+  {
+   "Product_Code": "4711636662949",
+   "Product_Name": "โน๊ตบุ๊ค Asus ProArt P16 H7606WX-SE912WA Nano Black",
+   "price": 164990,
+   "url": "https://speedcom.co.th/products/asus-h7606wx-se912wa"
+  },
+  {
+   "Product_Code": "199276134370",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion Pro 5 16ADR10-83LT009CTA Eclipse Black",
+   "price": 77490,
+   "url": "https://speedcom.co.th/products/lenovo-legion-pro-5-16adr10-83lt009cta"
+  },
+  {
+   "Product_Code": "199275064630",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 15IWC11-83RR003VTA Luna Gray",
+   "price": 30990,
+   "url": "https://speedcom.co.th/products/lenovo-ips3-15iwc11-83rr003vta"
+  },
+  {
+   "Product_Code": "199276028372",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga 7 2-in-1 14IPH11-83TC0051TA Luna Gray",
+   "price": 46990,
+   "url": "https://speedcom.co.th/products/lenovo-yoga7-2-in1-14iph11-83tc0051ta"
+  },
+  {
+   "Product_Code": "4711636509060",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Zephyrus Duo 16 GX651AX-SR006WA Stellar Grey",
+   "price": 235990,
+   "url": "https://speedcom.co.th/products/asus-gx651ax-sr006wa"
+  },
+  {
+   "Product_Code": "4711636530651",
+   "Product_Name": "โน๊ตบุ๊ค Asus ExpertBook P3 PM3606CHA-MB0173WS Misty Gray",
+   "price": 31990,
+   "url": "https://speedcom.co.th/products/asus-expertbook-p3-g2-pm3606cha-mb0173ws-ryzen-7"
+  },
+  {
+   "Product_Code": "4711377486040",
+   "Product_Name": "โน๊ตบุ๊ค MSI Prestige N16 Flip AI+ C1XMT-202THY Platinum Gray",
+   "price": 234990,
+   "url": "https://speedcom.co.th/products/msi-prestige-n16-flip-ai-c1xmt-202thy"
+  },
+  {
+   "Product_Code": "821844723029",
+   "Product_Name": "โน๊ตบุ๊ค HP HyperX OMEN 16-am2067TX Black",
+   "price": 77490,
+   "url": "https://speedcom.co.th/products/hp-omen-16-am2067tx"
+  },
+  {
+   "Product_Code": "821844103494",
+   "Product_Name": "โน๊ตบุ๊ค HP HyperX OMEN 15-ga0093TX Black",
+   "price": 63490,
+   "url": "https://speedcom.co.th/products/hp-hypex-omen-15-ga0093tx"
+  },
+  {
+   "Product_Code": "199276133427",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15AHP11-83Q70069TA Eclipse Black",
+   "price": 58990,
+   "url": "https://speedcom.co.th/products/%E0%B9%82%E0%B8%99%E0%B9%8A%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%89%E0%B8%84-lenovo-legion-5-15-3-inch-gaming-laptop-15ahp11-83q70069ta-%E0%B8%AA%E0%B8%B5%E0%B8%94%E0%B8%B3-eclipse-black"
+  },
+  {
+   "Product_Code": "9S7-15Q342-059",
+   "Product_Name": "โน๊ตบุ๊ค MSI Cyborg 15 B2RWFKG-059TH Black",
+   "price": 38990,
+   "url": "https://speedcom.co.th/products/msi-cyborg-15-b2rwfkg-059th"
+  },
+  {
+   "Product_Code": "199273149674",
+   "Product_Name": "แท็บเล็ต Lenovo Tab Legion ZAH20007TH Wi-Fi (16+512GB) Black",
+   "price": 29990,
+   "url": "https://speedcom.co.th/products/lenovo-tab-legion-zah20007th"
+  },
+  {
+   "Product_Code": "199276030160",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 7 16IAX10-83KY007LTA Glacier White",
+   "price": 84990,
+   "url": "https://speedcom.co.th/products/lenovo-legion-7-16iax10-83ky007lta"
+  },
+  {
+   "Product_Code": "199274108250",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16AKP10-83HY008UTA Gray",
+   "price": 33990,
+   "url": "https://speedcom.co.th/products/lenovo-ips5-16akp10-83hy008uta"
+  },
+  {
+   "Product_Code": "4711636487689",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A16 FA608UP-QT024W Volt Green",
+   "price": 63990,
+   "url": "https://speedcom.co.th/products/asus-fa608up-qt024w"
+  },
+  {
+   "Product_Code": "4711636399845",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S14 D3407GA-OLED719WA Silver",
+   "price": 37990,
+   "url": "https://speedcom.co.th/products/asus-d3407ga-oled719wa"
+  },
+  {
+   "Product_Code": "4711474993595",
+   "Product_Name": "โน๊ตบุ๊ค Acer Swift Go 16 AI SFG16-I71-708E Gray",
+   "price": 42990,
+   "url": "https://speedcom.co.th/products/acer-swift-go-16-ai-sfg16-i71-708e"
+  },
+  {
+   "Product_Code": "4711636520720",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G16 G614PP-TS138W Gray",
+   "price": 76990,
+   "url": "https://speedcom.co.th/products/%E0%B9%82%E0%B8%99%E0%B9%8A%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84-asus-rog-strix-g16-g614pm-ts238w-%E0%B8%AA%E0%B8%B5%E0%B9%80%E0%B8%97%E0%B8%B2-eclipse-gray-copy"
+  }
+ ],
+ "Advice_Price": [
+  {
+   "Product_Code": "5103250021WH",
+   "Product_Name": "สมาร์ทโฟน OPPO Find N5 (16+512GB) Misty White",
+   "price": 48099,
+   "url": "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-n5-16plus512gb-misty-white"
+  },
+  {
+   "Product_Code": "196388720286",
+   "Product_Name": "โน๊ตบุ๊ค Microsoft Surface Laptop 13.8 inch M10/16/512 Platinum (EP2-59033)",
+   "price": 59490,
+   "url": "https://www.advice.co.th/product/notebook/notebook-ms-surface/notebook-microsoft-surface-laptop-13-8in-m10-16-512-ep2-59033-platinum"
+  },
+  {
+   "Product_Code": "6942711307822",
+   "Product_Name": "สมาร์ทโฟน Huawei Pura 90s Pro Max (12+512GB) Graphite Black",
+   "price": 35590,
+   "url": "https://www.advice.co.th/product/smartphone/smartphone-huawei/huawei-pura-90s-pro-max-12plus512gb-graphite-black"
+  },
+  {
+   "Product_Code": "4711636662949",
+   "Product_Name": "โน๊ตบุ๊ค Asus ProArt P16 H7606WX-SE912WA Nano Black",
+   "price": 145990,
+   "url": "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-proart-p16-h7606wx-se912wa-nano-black-"
+  },
+  {
+   "Product_Code": "199276134370",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion Pro 5 16ADR10-83LT009CTA Eclipse Black",
+   "price": 67490,
+   "url": "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-pro-5-16adr10-83lt009cta-eclipse-black-"
+  },
+  {
+   "Product_Code": "199276663108",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15IAX11-83VK004BTA Eclipse Black",
+   "price": 59290,
+   "url": "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-5-15iax11-83vk004bta-eclipse-black-"
+  },
+  {
+   "Product_Code": "199276028372",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga 7 2-in-1 14IPH11-83TC0051TA Luna Gray",
+   "price": 43490,
+   "url": "https://www.advice.co.th/product/notebook-2in1/notebook-2in1-lenovo/notebook-lenovo-yoga-7-2-in-1-14iph11-83tc0051ta-luna-grey-"
+  },
+  {
+   "Product_Code": "4711636509060",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Zephyrus Duo 16 GX651AX-SR006WA Stellar Grey",
+   "price": 210990,
+   "url": "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-zephyrus-duo-16-gx651ax-sr006wa-stellar-grey-"
+  },
+  {
+   "Product_Code": "4711636530651",
+   "Product_Name": "โน๊ตบุ๊ค Asus ExpertBook P3 PM3606CHA-MB0173WS Misty Gray",
+   "price": 27490,
+   "url": "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-expertbook-p3-pm3606cha-mb0173ws-misty-grey-"
+  },
+  {
+   "Product_Code": "4711636535243",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G18 G815LW-SA270W Volt Green",
+   "price": 136490,
+   "url": "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g18-g815lw-sa270w-volt-green-"
+  },
+  {
+   "Product_Code": "4711377486040",
+   "Product_Name": "โน๊ตบุ๊ค MSI Prestige N16 Flip AI+ C1XMT-202THY Platinum Gray",
+   "price": 225990,
+   "url": "https://www.advice.co.th/product/notebook/notebook-msi/notebook-rtx-spark-msi-prestige-n16-flip-aiplus-c1xmt-202thy-platinum-gray-"
+  },
+  {
+   "Product_Code": "6942675411931",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (12+512GB) Twilight Violet (5G)",
+   "price": 22999,
+   "url": "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16-5g-12plus512gb-twilight-viloet"
+  },
+  {
+   "Product_Code": "199276028396",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga Pro 7 15ASH11-83W50006TA Thunder Gray",
+   "price": 70690,
+   "url": "https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-yoga-pro-7-15ash11-83w50006ta-thunder-grey-"
+  },
+  {
+   "Product_Code": "196388335244",
+   "Product_Name": "ปากกาพร้อมคีย์บอร์ด Microsoft Sig Flex KB+Pen SC Thai Black (8YU-00019) (Pro11/13)",
+   "price": 17190,
+   "url": "https://www.advice.co.th/product/notebook-2in1/microsoft-surface-accessories/microsoft-surface-pro-13-inch-keyboard-black-with-pen-8yu-00019-"
+  },
+  {
+   "Product_Code": "6942711313915",
+   "Product_Name": "แท็บเล็ต Huawei MatePad Air Wi-Fi (8+256GB) Airy Blue",
+   "price": 23490,
+   "url": "https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-12-quot-wi-fi-8plus256gb-huawei-matepad-air-airy-blue"
+  },
+  {
+   "Product_Code": "199276133427",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15AHP11-83Q70069TA Eclipse Black",
+   "price": 48790,
+   "url": "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-lenovo/notebook-lenovo-legion-5-15ahp11-83q70069ta-eclipse-black-"
+  },
+  {
+   "Product_Code": "4711636670982",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming 16 FX610JM-TU036W Off Black",
+   "price": 53990,
+   "url": "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-f16-fx610jm-tu036w-off-black-"
+  },
+  {
+   "Product_Code": "6932554484187",
+   "Product_Name": "สมาร์ทโฟน Xiaomi 17 Ultra (16+512GB) Black (5G)",
+   "price": 39320,
+   "url": "https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17-ultra-16plus512gb-black"
+  },
+  {
+   "Product_Code": "6932204547705",
+   "Product_Name": "สมาร์ทโฟน vivo X300 Pro (12+256GB) Dune Brown (5G)",
+   "price": 31619,
+   "url": "https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-x300-pro-12plus256gb-dune-brown"
+  },
+  {
+   "Product_Code": "199273149674",
+   "Product_Name": "แท็บเล็ต Lenovo Tab Legion ZAH20007TH Wi-Fi (16+512GB) Black",
+   "price": 31990,
+   "url": "https://www.advice.co.th/product/tablet-wi-fi/tablet-lenovo-wi-fi/tablet-8-8-quot-wi-fi-16plus512gb-lenovo-legion-tab-gen-5-zah20007th-eclipse-black"
+  },
+  {
+   "Product_Code": "199274108250",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16AKP10-83HY008UTA Gray",
+   "price": 28990,
+   "url": "https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-5-16akp10-83hy008uta-luna-grey-"
+  },
+  {
+   "Product_Code": "6942711313908",
+   "Product_Name": "แท็บเล็ต Huawei MatePad Air Wi-Fi (8+256GB) White",
+   "price": 24999,
+   "url": "https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-12-quot-wi-fi-8plus256gb-huawei-matepad-air-white"
+  },
+  {
+   "Product_Code": "6932204520296",
+   "Product_Name": "สมาร์ทโฟน vivo X300 FE (12+512GB) Glow White (5G)",
+   "price": 27289,
+   "url": "https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-x300-fe-12plus512gb-glow-white"
+  },
+  {
+   "Product_Code": "6932554486341",
+   "Product_Name": "สมาร์ทโฟน Xiaomi 17 (12+512GB) Alpine Pink (5G)",
+   "price": 28810,
+   "url": "https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17-12plus512gb-alpine-pink"
+  },
+  {
+   "Product_Code": "6932554486389",
+   "Product_Name": "สมาร์ทโฟน Xiaomi 17 (12+512GB) Black (5G)",
+   "price": 28810,
+   "url": "https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17-12plus512gb-black"
+  },
+  {
+   "Product_Code": "6942103165825",
+   "Product_Name": "แท็บเล็ต Huawei MatePad 11.5 2025 Wi-Fi (8+256) Violet",
+   "price": 12850,
+   "url": "https://www.advice.co.th/product/tablet-wi-fi/tablet-huawei-wi-fi/tablet-11-5-quot-wi-fi-8plus256gb-huawei-matepad-2025-new-violet"
+  },
+  {
+   "Product_Code": "8806099423865",
+   "Product_Name": "แท็บเล็ต Samsung Galaxy Tab S12+ 5G (12+256GB) Gray",
+   "price": 45500,
+   "url": "https://www.advice.co.th/product/tablet-cellular/tablet-samsung-cellular/tablet-12-6-quot-5g-12plus256gb-samsung-galaxy-tab-s12plus-x846bzaathl-gray"
+  },
+  {
+   "Product_Code": "6942675410637",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Twilight Violet (5G)",
+   "price": 16399,
+   "url": "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus128gb-twilight-violet"
+  },
+  {
+   "Product_Code": "6942675410217",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+256GB) Pop White (5G)",
+   "price": 15299,
+   "url": "https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-reno16f-5g-8plus256gb-pop-white"
+  },
+  {
+   "Product_Code": "4711636399845",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S14 D3407GA-OLED719WA Silver",
+   "price": 33990,
+   "url": "https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-d3407ga-oled719wa-cool-silver-"
+  },
+  {
+   "Product_Code": "4711474993595",
+   "Product_Name": "โน๊ตบุ๊ค Acer Swift Go 16 AI SFG16-I71-708E Gray",
+   "price": 38990,
+   "url": "https://www.advice.co.th/product/notebook/notebook-acer/notebook-acer-swift-go-16-ai-sfg16-i71-708e-titanium-gray-"
+  },
+  {
+   "Product_Code": "DC15250I5162",
+   "Product_Name": "โน๊ตบุ๊ค Dell 15 DC15250I5162 Silver",
+   "price": 24990,
+   "url": "https://www.advice.co.th/product/notebook/notebook-dell/notebook-dell-dc15250-dc15250i5162-platinum-silver-"
+  },
+  {
+   "Product_Code": "4711636520720",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G16 G614PP-TS138W Gray",
+   "price": 69990,
+   "url": "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-rog-strix-g16-g614pp-ts138w-eclipse-gray-"
+  },
+  {
+   "Product_Code": "4711636637466",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A14 FA401EA-RG048WA Gray",
+   "price": 63990,
+   "url": "https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a14-fa401ea-rg048wa-jaeger-gray-"
+  },
+  {
+   "Product_Code": "195950643992",
+   "Product_Name": "Apple iPhone 17 256GB Mist Blue",
+   "price": 34290,
+   "url": "https://www.advice.co.th/product/iphone/iphone-17/apple-iphone-17-256gb-mist-blue-mg6l4zp-a-"
+  }
+ ],
+ "It_City_Price": [
+  {
+   "Product_Code": "196388720286",
+   "Product_Name": "โน๊ตบุ๊ค Microsoft Surface Laptop 13.8 inch M10/16/512 Platinum (EP2-59033)",
+   "price": 65990,
+   "url": "https://www.itcity.in.th/product/Pre-Order-(Notebook)-Surface-Laptop-13.8in-M10Snapdragon-X2-Plus16GB512GB-Platinum_PRD202606011718"
+  },
+  {
+   "Product_Code": "8806099235291",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+512GB) Cream (5G)",
+   "price": 77900,
+   "url": "https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025"
+  },
+  {
+   "Product_Code": "199275064630",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 15IWC11-83RR003VTA Luna Gray",
+   "price": 28990,
+   "url": "https://www.itcity.in.th/product/(Notebook)-LENOVO-IDP-SLIM-3-15IWC11-83RR003VTA_PRD202607011868"
+  },
+  {
+   "Product_Code": "4711377486040",
+   "Product_Name": "โน๊ตบุ๊ค MSI Prestige N16 Flip AI+ C1XMT-202THY Platinum Gray",
+   "price": 234990,
+   "url": "https://www.itcity.in.th/product/(Notebook)-MSI-Prestige-N16-Flip-AI%2B-C1XMT-202THY_PRD202610012628"
+  },
+  {
+   "Product_Code": "8806099235369",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+256GB) Violet Shadow (5G)",
+   "price": 69900,
+   "url": "https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025"
+  },
+  {
+   "Product_Code": "199276055408",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA Luna Gray",
+   "price": 30490,
+   "url": "https://www.itcity.in.th/product/(Notebook)-LENOVO-IDP-SLIM-5-16IMH10-83V7007HTA_PRD202608012238"
+  },
+  {
+   "Product_Code": "4711636670982",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming 16 FX610JM-TU036W Off Black",
+   "price": 59990,
+   "url": "https://www.itcity.in.th/product/By-order-(Notebook-Gaming)-ASUS-TUF-Gaming-F16-FX610JM-TU036W_PRD202611012921"
+  },
+  {
+   "Product_Code": "6942675421114",
+   "Product_Name": "สมาร์ทโฟน OPPO Find X10 (12+512GB) Glow Coral 5G",
+   "price": 49999,
+   "url": "https://www.itcity.in.th/product/OPPO-Find-X10-5G-6.59-200-MP-8000-mAh_PRD202610012633"
+  },
+  {
+   "Product_Code": "6932204547705",
+   "Product_Name": "สมาร์ทโฟน vivo X300 Pro (12+256GB) Dune Brown (5G)",
+   "price": 36999,
+   "url": "https://www.itcity.in.th/product/VIVO-X300-Pro-(12%2B256GB)-6.78-Dimensity-9500-200MP-ZEISS-90W_PRD202608012274"
+  },
+  {
+   "Product_Code": "6932204520296",
+   "Product_Name": "สมาร์ทโฟน vivo X300 FE (12+512GB) Glow White (5G)",
+   "price": 31999,
+   "url": "https://www.itcity.in.th/product/VIVO-X300-FE-3-Snapdragon-8-Gen-5_PRD202605011496"
+  },
+  {
+   "Product_Code": "8806099423865",
+   "Product_Name": "แท็บเล็ต Samsung Galaxy Tab S12+ 5G (12+256GB) Gray",
+   "price": 42900,
+   "url": "https://www.itcity.in.th/product/SAMSUNG-Galaxy-Tab-S12%2B-X846BZAATHL-5G-(12%2B256GB)-12.6-13MP-10600-mAh_PRD202609012555"
+  },
+  {
+   "Product_Code": "6942675410637",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Twilight Violet (5G)",
+   "price": 17999,
+   "url": "https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686"
+  },
+  {
+   "Product_Code": "6942675410606",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Dream Purple (5G)",
+   "price": 17999,
+   "url": "https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686"
+  },
+  {
+   "Product_Code": "6942675410217",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+256GB) Pop White (5G)",
+   "price": 18999,
+   "url": "https://www.itcity.in.th/product/OPPO-Reno16-F-5G-(CPH2859)-6.57-50MP-7000-mah_PRD202606011686"
+  },
+  {
+   "Product_Code": "4711474993595",
+   "Product_Name": "โน๊ตบุ๊ค Acer Swift Go 16 AI SFG16-I71-708E Gray",
+   "price": 42990,
+   "url": "https://www.itcity.in.th/product/(Notebook)-ACER-Swift-Go-16-AI-SFG16-I71-708E_PRD202607011771"
+  },
+  {
+   "Product_Code": "DC15250I5162",
+   "Product_Name": "โน๊ตบุ๊ค Dell 15 DC15250I5162 Silver",
+   "price": 32990,
+   "url": "https://www.itcity.in.th/product/(Notebook)-DELL-DC15250I5162-ODC1525000401GTH-Notebook_PRD202603011207"
+  }
+ ],
+ "Tgfone_Price": [
+  {
+   "Product_Code": "8806099235291",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+512GB) Cream (5G)",
+   "price": 77900,
+   "url": "https://www.tgfone.com/product/detail/5682/"
+  },
+  {
+   "Product_Code": "8806099235369",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+256GB) Violet Shadow (5G)",
+   "price": 69900,
+   "url": "https://www.tgfone.com/product/detail/5680/"
+  },
+  {
+   "Product_Code": "6942711313915",
+   "Product_Name": "แท็บเล็ต Huawei MatePad Air Wi-Fi (8+256GB) Airy Blue",
+   "price": 29990,
+   "url": "https://www.tgfone.com/product/detail/5839/"
+  },
+  {
+   "Product_Code": "6942711313908",
+   "Product_Name": "แท็บเล็ต Huawei MatePad Air Wi-Fi (8+256GB) White",
+   "price": 29990,
+   "url": "https://www.tgfone.com/product/detail/5840/"
+  },
+  {
+   "Product_Code": "6932204520296",
+   "Product_Name": "สมาร์ทโฟน vivo X300 FE (12+512GB) Glow White (5G)",
+   "price": 31999,
+   "url": "https://www.tgfone.com/product/detail/5547/"
+  },
+  {
+   "Product_Code": "8806099423865",
+   "Product_Name": "แท็บเล็ต Samsung Galaxy Tab S12+ 5G (12+256GB) Gray",
+   "price": 46900,
+   "url": "https://www.tgfone.com/product/detail/5902/"
+  },
+  {
+   "Product_Code": "6942675410637",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Twilight Violet (5G)",
+   "price": 17499,
+   "url": "https://www.tgfone.com/product/detail/5618/"
+  },
+  {
+   "Product_Code": "6942675410606",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Dream Purple (5G)",
+   "price": 17499,
+   "url": "https://www.tgfone.com/product/detail/5617/"
+  },
+  {
+   "Product_Code": "6942675410217",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+256GB) Pop White (5G)",
+   "price": 18499,
+   "url": "https://www.tgfone.com/product/detail/5619/"
+  },
+  {
+   "Product_Code": "195950643992",
+   "Product_Name": "Apple iPhone 17 256GB Mist Blue",
+   "price": 34900,
+   "url": "https://www.tgfone.com/product/detail/5116/Apple-iPhone-17-256GB-Mist-Blue"
+  }
+ ],
+ "Ihavecpu_Price": [
+  {
+   "Product_Code": "199275064630",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 15IWC11-83RR003VTA Luna Gray",
+   "price": 29990,
+   "url": "https://ihavecpu.com/product/48729/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-3-15iwc11-83rr003vta-(luna-grey)-(2y)"
+  },
+  {
+   "Product_Code": "199276663108",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15IAX11-83VK004BTA Eclipse Black",
+   "price": 69990,
+   "url": "https://ihavecpu.com/product/49387/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15iax11-83vk004bta-(eclipse-black)-(3y)"
+  },
+  {
+   "Product_Code": "199276028372",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga 7 2-in-1 14IPH11-83TC0051TA Luna Gray",
+   "price": 42990,
+   "url": "https://ihavecpu.com/product/48501/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-yoga-7-2-in-1-14iph11-83tc0051ta-(luna-grey)-(3y)"
+  },
+  {
+   "Product_Code": "4711636530651",
+   "Product_Name": "โน๊ตบุ๊ค Asus ExpertBook P3 PM3606CHA-MB0173WS Misty Gray",
+   "price": 31990,
+   "url": "https://ihavecpu.com/product/49500/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%81%E0%B8%A3)-asus-expertbook-p3-pm3606cha-mb0173ws-(misty-grey)-(2y)"
+  },
+  {
+   "Product_Code": "4711636535243",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G18 G815LW-SA270W Volt Green",
+   "price": 149990,
+   "url": "https://ihavecpu.com/product/50177/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-rog-strix-g18-g815lw-sa270w-(volt-green)-(3y)"
+  },
+  {
+   "Product_Code": "4711377486040",
+   "Product_Name": "โน๊ตบุ๊ค MSI Prestige N16 Flip AI+ C1XMT-202THY Platinum Gray",
+   "price": 234990,
+   "url": "https://ihavecpu.com/product/51464/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-msi-prestige-n16-flip-ai-c1xmt-202thy-(stellar-gray)-(2y)"
+  },
+  {
+   "Product_Code": "199276663566",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15IAX11-83VK004CTA Glacier White",
+   "price": 69990,
+   "url": "https://ihavecpu.com/product/49473/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15iax11-83vk004cta-(glacier-white)-(3y)"
+  },
+  {
+   "Product_Code": "821844103494",
+   "Product_Name": "โน๊ตบุ๊ค HP HyperX OMEN 15-ga0093TX Black",
+   "price": 69990,
+   "url": "https://ihavecpu.com/product/47874/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-hp-hyperx-omen-15-ga0093tx-(shadow-black)-(2y)"
+  },
+  {
+   "Product_Code": "199276133427",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15AHP11-83Q70069TA Eclipse Black",
+   "price": 63990,
+   "url": "https://ihavecpu.com/product/49317/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15ahp11-83q70069ta-(eclipse-black)-(3y)"
+  },
+  {
+   "Product_Code": "199276055408",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA Luna Gray",
+   "price": 29990,
+   "url": "https://ihavecpu.com/product/48751/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-5-16imh10-83v7007hta-(luna-grey)-(2y)"
+  },
+  {
+   "Product_Code": "4711636670982",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming 16 FX610JM-TU036W Off Black",
+   "price": 59990,
+   "url": "https://ihavecpu.com/product/49324/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-tuf-gaming-16-fx610jm-tu036w-(off-black)-(2y)"
+  },
+  {
+   "Product_Code": "199273149674",
+   "Product_Name": "แท็บเล็ต Lenovo Tab Legion ZAH20007TH Wi-Fi (16+512GB) Black",
+   "price": 29990,
+   "url": "https://ihavecpu.com/product/49582/tablet-(%E0%B9%81%E0%B8%97%E0%B9%87%E0%B8%9A%E0%B9%80%E0%B8%A5%E0%B9%87%E0%B8%95)-lenovo-legion-tab-zah20007th-(eclipse-black)-(1y)"
+  },
+  {
+   "Product_Code": "199274108250",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16AKP10-83HY008UTA Gray",
+   "price": 28990,
+   "url": "https://ihavecpu.com/product/46335/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-5-16akp10-83hy008uta-(luna-grey)-(2y)"
+  },
+  {
+   "Product_Code": "4711636487689",
+   "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming A16 FA608UP-QT024W Volt Green",
+   "price": 58990,
+   "url": "https://ihavecpu.com/product/49541/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-tuf-gaming-a16-fa608up-qt024w-(jaeger-gray)-(2y)"
+  },
+  {
+   "Product_Code": "4711636399845",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S14 D3407GA-OLED719WA Silver",
+   "price": 37990,
+   "url": "https://ihavecpu.com/product/48139/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-vivobook-s14-d3407ga-oled719wa-(cool-silver)-(3y)"
+  }
+ ],
+ "Jaymart_Price": [
+  {
+   "Product_Code": "8806099235369",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+256GB) Violet Shadow (5G)",
+   "price": 69900,
+   "url": "https://jaymartstore.com/products/3G72bk9GawLhzS5jVP8JRK7u9QJ"
+  },
+  {
+   "Product_Code": "6942675411931",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (12+512GB) Twilight Violet (5G)",
+   "price": 25999,
+   "url": "https://jaymartstore.com/products/3Gq97nAMbsAWClySuUdz8Ky9eGD"
+  },
+  {
+   "Product_Code": "6942675421114",
+   "Product_Name": "สมาร์ทโฟน OPPO Find X10 (12+512GB) Glow Coral 5G",
+   "price": 49999,
+   "url": "https://jaymartstore.com/products/3KfS9b4VsCvNOlTDZMdxQ8flGjE"
+  },
+  {
+   "Product_Code": "6932204547705",
+   "Product_Name": "สมาร์ทโฟน vivo X300 Pro (12+256GB) Dune Brown (5G)",
+   "price": 36999,
+   "url": "https://jaymartstore.com/products/3IA3Qz19R7TWsXqRsUK70ycPvqF"
+  },
+  {
+   "Product_Code": "6942675410637",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Twilight Violet (5G)",
+   "price": 17499,
+   "url": "https://jaymartstore.com/products/3F1Ht8BC1icxMgA0811o0pLRmpm"
+  },
+  {
+   "Product_Code": "6942675410606",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+128GB) Dream Purple (5G)",
+   "price": 17499,
+   "url": "https://jaymartstore.com/products/3F1Ht8BC1icxMgA0811o0pLRmpm"
+  },
+  {
+   "Product_Code": "6942675410217",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+256GB) Pop White (5G)",
+   "price": 18499,
+   "url": "https://jaymartstore.com/products/3F1JQg6DUU857yljHycEv2YvCqS"
+  },
+  {
+   "Product_Code": "195950643992",
+   "Product_Name": "Apple iPhone 17 256GB Mist Blue",
+   "price": 34900,
+   "url": "https://jaymartstore.com/products/32XLYxTCZ1toDAkRktWfHEsKcKF"
+  }
+ ],
+ "Studio7_Price": [
+  {
+   "Product_Code": "195949822872",
+   "Product_Name": "Apple iPhone 16 256GB Black",
+   "price": 33500,
+   "url": null
+  },
+  {
+   "Product_Code": "195950643992",
+   "Product_Name": "Apple iPhone 17 256GB Mist Blue",
+   "price": 34900,
+   "url": null
+  }
+ ]
+}

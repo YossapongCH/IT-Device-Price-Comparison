@@ -1,0 +1,32 @@
+{
+  "collected_at": "2026-12-01T00:00:00+07:00",
+  "shop": "ihavecpu",
+  "column": "Ihavecpu_Price",
+  "items": [
+    {"Product_Code": "6942675421114", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "9S7-15Q342-059", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: search 'B2RWFKG' 0 results"]},
+    {"Product_Code": "6932204547705", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "6941764452107", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "6941764452169", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "199273149674", "Ihavecpu_Price": 29990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/49582/tablet-(%E0%B9%81%E0%B8%97%E0%B9%87%E0%B8%9A%E0%B9%80%E0%B8%A5%E0%B9%87%E0%B8%95)-lenovo-legion-tab-zah20007th-(eclipse-black)-(1y)"}, "notes": ["iHAVECPU does sell some tablets: this listing surfaced incidentally in a 'Legion Pro 5' notebook search; product page confirms ZAH20007TH, 16GB LPDDR5T, 512GB UFS, Wi-Fi, Eclipse Black; list price 34990"]},
+    {"Product_Code": "199276030160", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: search '83KY007LTA' 0 results"]},
+    {"Product_Code": "199274108250", "Ihavecpu_Price": 28990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/46335/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-5-16akp10-83hy008uta-(luna-grey)-(2y)"}, "notes": ["exact 83HY008UTA (site color 'Luna Grey', master 'Gray'); list price 32990"]},
+    {"Product_Code": "6942711313908", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: tablet, not searched per instruction"]},
+    {"Product_Code": "6932204520296", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "6941487218431", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: tablet, not searched per instruction"]},
+    {"Product_Code": "4711636487689", "Ihavecpu_Price": 58990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/49541/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-tuf-gaming-a16-fa608up-qt024w-(jaeger-gray)-(2y)"}, "notes": ["same SKU code FA608UP-QT024W but site labels color 'Jaeger Gray' vs master 'Volt Green' - please verify color; list price 67990"]},
+    {"Product_Code": "6932554486341", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "6932554486389", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "6942103165825", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: tablet, not searched per instruction"]},
+    {"Product_Code": "8806099423865", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: tablet, not searched per instruction"]},
+    {"Product_Code": "6942675410637", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "6942675410606", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "6942675410217", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "4711636399845", "Ihavecpu_Price": 37990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/48139/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-vivobook-s14-d3407ga-oled719wa-(cool-silver)-(3y)"}, "notes": ["exact D3407GA-OLED719WA (Cool Silver); list price 42990"]},
+    {"Product_Code": "4711474993595", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: search 'SFG16' 0 results"]},
+    {"Product_Code": "6932204538925", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "DC15250I5162", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: search 'DC15250' 0 results"]},
+    {"Product_Code": "4711636520720", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: search 'G614PP' 0 results"]},
+    {"Product_Code": "4711636637466", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: search 'FA401EA' 0 results"]}
+  ]
+}

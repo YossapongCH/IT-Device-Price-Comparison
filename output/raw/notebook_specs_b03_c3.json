@@ -1,0 +1,110 @@
+{
+  "collected_at": "2026-12-01T12:00:00+07:00",
+  "items": [
+    {
+      "Product_Code": "4711636445979",
+      "Product_Name": "โน๊ตบุ๊ค Asus Vivobook Go 15 M1504FA-BQ518WA Black",
+      "Brand": "ASUS",
+      "Model": "90NB0ZR2-M071H0",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636445979",
+        "cpu": "AMD Ryzen 5 40",
+        "ram_gb": 8,
+        "storage_gb": 512,
+        "display_size_inch": 15.6,
+        "gpu": "AMD Radeon Graphics",
+        "storage_type": "SSD M.2 PCIe 3.0 NVMe",
+        "display_resolution": "1920x1080",
+        "refresh_rate_hz": 60,
+        "weight_kg": 1.63,
+        "battery_wh": 42
+      },
+      "sources": { "specs": ["https://www.bnn.in.th/th/p/asus-notebook-vivobook-go-15-m1504fa-bq518wa-black-a-4711636445979_d12k25"] },
+      "notes": ["cpu 'AMD Ryzen 5 40' เป็นชื่อตามหน้า BNN และไม่พบใน cpu_benchmark.csv"]
+    },
+    {
+      "Product_Code": "821844612798",
+      "Product_Name": "โน๊ตบุ๊ค HP 15-fd1578TU Silver",
+      "Brand": "HP",
+      "Model": "D95A3PA#AKL",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "821844612798",
+        "cpu": "Intel Core 5 120U",
+        "ram_gb": 8,
+        "storage_gb": 512,
+        "display_size_inch": 15.6,
+        "gpu": "Intel Graphics",
+        "storage_type": "SSD M.2 PCIe NVMe",
+        "display_resolution": "1920x1080",
+        "refresh_rate_hz": null,
+        "weight_kg": 1.64,
+        "battery_wh": 41
+      },
+      "sources": { "specs": ["https://www.bnn.in.th/th/p/hp-notebook-15-fd1578tu-silver-821844612798_zwg8go"] },
+      "notes": [
+        "refresh_rate_hz ไม่พบใน BNN, hp.com/th-th (D95A3PA) และ Advice A0181432",
+        "weight_kg: BNN 1.64, hp.com ระบุ 1.65 (ใช้ค่า BNN)",
+        "cpu ไม่พบใน cpu_benchmark.csv"
+      ]
+    },
+    {
+      "Product_Code": "4711636619516",
+      "Product_Name": "โน๊ตบุ๊ค Asus Vivobook 14 Flip TP3407AA-SG778WA Gray",
+      "Brand": "ASUS",
+      "Model": "90NB17C1-M00660",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636619516",
+        "cpu": "Intel Core Ultra 7 355",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 14.0,
+        "gpu": "Intel Graphics",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": null,
+        "weight_kg": 1.33,
+        "battery_wh": 70
+      },
+      "sources": { "specs": ["https://www.bnn.in.th/th/p/asus-notebook-vivobook-14-flip-tp3407aa-sg778wa-gray-4711636619516_dx9p8e"] },
+      "notes": [
+        "refresh_rate_hz ไม่พบใน BNN, asus.com/th techspec (ส่วน TP3407AA) และ Advice; ค่า 60Hz ที่พบเป็นของ TP3407SA จึงไม่ใช้",
+        "cpu ไม่พบใน cpu_benchmark.csv"
+      ]
+    },
+    {
+      "Product_Code": "4711636690690",
+      "Product_Name": "โน๊ตบุ๊ค Asus Vivobook 15 X1504MA-BQ3055WA Quiet Blue",
+      "Brand": "ASUS",
+      "Model": "X1504MA-BQ3055WA",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636690690",
+        "cpu": "Intel Core 3 304",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 15.6,
+        "gpu": "Intel Graphics",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1080",
+        "refresh_rate_hz": 60,
+        "weight_kg": 1.70,
+        "battery_wh": 42
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/asus-notebook-vivobook-15-x1504ma-bq3055wa-quiet-blue-i-4711636690690_zpx87x",
+          "https://www.bnn.in.th/th/p/asus-notebook-vivobook-15-x1504ma-bq3055wa-quiet-blue-i-4711636690690_zpx87x",
+          "https://www.jib.co.th/web/product/readProduct/87357"
+        ]
+      },
+      "notes": [
+        "refresh_rate_hz มาจาก JIB (รหัสรุ่นเดียวกัน) เพราะ BNN ไม่ระบุ",
+        "cpu ไม่พบใน cpu_benchmark.csv"
+      ]
+    }
+  ],
+  "not_found": []
+}

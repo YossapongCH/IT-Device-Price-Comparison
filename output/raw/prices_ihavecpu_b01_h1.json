@@ -1,0 +1,32 @@
+{
+  "collected_at": "2026-12-01T00:00:00+07:00",
+  "shop": "ihavecpu",
+  "column": "Ihavecpu_Price",
+  "items": [
+    {"Product_Code": "6942711307822", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "199276134370", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: search '83LT009CTA' 0 results; 'Legion Pro 5' search shows no Legion Pro 5 notebook"]},
+    {"Product_Code": "199275064630", "Ihavecpu_Price": 29990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/48729/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-3-15iwc11-83rr003vta-(luna-grey)-(2y)"}, "notes": ["exact 83RR003VTA Luna Grey; list price 37990"]},
+    {"Product_Code": "199274168933", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: search '83TC0020TA' 0 results; only 83TC0051TA listed under 'Yoga'"]},
+    {"Product_Code": "199276663108", "Ihavecpu_Price": 69990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/49387/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15iax11-83vk004bta-(eclipse-black)-(3y)"}, "notes": ["exact 83VK004BTA Eclipse Black; list price 74990"]},
+    {"Product_Code": "199276028372", "Ihavecpu_Price": 42990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/48501/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-yoga-7-2-in-1-14iph11-83tc0051ta-(luna-grey)-(3y)"}, "notes": ["exact 83TC0051TA Luna Grey; list price 47990"]},
+    {"Product_Code": "4711636520683", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: searches 'GU606AX-TB082WA', 'GU606A', 'Zephyrus' all 0 results"]},
+    {"Product_Code": "4711636520362", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: searches 'GU606AR-TB056WA', 'GU606A', 'Zephyrus' all 0 results"]},
+    {"Product_Code": "4711636509060", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: searches 'GX651AX', 'Zephyrus' 0 results"]},
+    {"Product_Code": "4711636219952", "Ihavecpu_Price": null, "sources": {}, "notes": ["variant_missing: search 'PM3606' only shows PM3606CHA-MB0173WS, not PM3606CKA-MB0263WS"]},
+    {"Product_Code": "4711636530651", "Ihavecpu_Price": 31990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/49500/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%81%E0%B8%A3)-asus-expertbook-p3-pm3606cha-mb0173ws-(misty-grey)-(2y)"}, "notes": ["exact PM3606CHA-MB0173WS Misty Grey; list price 35990"]},
+    {"Product_Code": "4711636535243", "Ihavecpu_Price": 149990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/50177/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-rog-strix-g18-g815lw-sa270w-(volt-green)-(3y)"}, "notes": ["exact G815LW-SA270W Volt Green; list price 164990"]},
+    {"Product_Code": "4711377486040", "Ihavecpu_Price": 234990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/51464/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-msi-prestige-n16-flip-ai-c1xmt-202thy-(stellar-gray)-(2y)"}, "notes": ["same SKU code C1XMT-202THY but site labels color 'Stellar Gray' vs master 'Platinum Gray' (sibling SKUs -085THY/-086THY are labelled Platinum Gray) - please verify color; list price 245990"]},
+    {"Product_Code": "4711081468981", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: searches 'UX363EA', 'Zenbook Flip' 0 results"]},
+    {"Product_Code": "8806099235369", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "6942675411931", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_sold: iHAVECPU does not sell smartphones (not searched)"]},
+    {"Product_Code": "199276663566", "Ihavecpu_Price": 69990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/49473/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15iax11-83vk004cta-(glacier-white)-(3y)"}, "notes": ["exact 83VK004CTA Glacier White; list price 74990"]},
+    {"Product_Code": "821844723029", "Ihavecpu_Price": null, "sources": {}, "notes": ["variant_missing: search 'am2067TX' 0 results; 'OMEN 16' shows only 16-ap1066AX/ap1037AX/ap0159AX/ap1035AX"]},
+    {"Product_Code": "199276028396", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: search '83W50006TA' 0 results; no Yoga Pro 7 under 'Yoga'"]},
+    {"Product_Code": "196388335244", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: search '8YU-00019' 0 results"]},
+    {"Product_Code": "199274109318", "Ihavecpu_Price": null, "sources": {}, "notes": ["not_found: search '83QM0010TA' 0 results; no Yoga Slim 7 under 'Yoga'"]},
+    {"Product_Code": "821844103494", "Ihavecpu_Price": 69990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/47874/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-hp-hyperx-omen-15-ga0093tx-(shadow-black)-(2y)"}, "notes": ["exact 15-ga0093TX (Shadow Black); list price 75990"]},
+    {"Product_Code": "199276133427", "Ihavecpu_Price": 63990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/49317/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-legion-5-15ahp11-83q70069ta-(eclipse-black)-(3y)"}, "notes": ["exact 83Q70069TA Eclipse Black; list price 68990"]},
+    {"Product_Code": "199276055408", "Ihavecpu_Price": 29990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/48751/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-lenovo-ideapad-slim-5-16imh10-83v7007hta-(luna-grey)-(2y)"}, "notes": ["exact 83V7007HTA Luna Grey; list price 37990"]},
+    {"Product_Code": "4711636670982", "Ihavecpu_Price": 59990, "sources": {"Ihavecpu_Price": "https://ihavecpu.com/product/49324/notebook-(%E0%B9%82%E0%B8%99%E0%B9%89%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84)-asus-tuf-gaming-16-fx610jm-tu036w-(off-black)-(2y)"}, "notes": ["exact FX610JM-TU036W Off Black; list price 64990"]}
+  ]
+}

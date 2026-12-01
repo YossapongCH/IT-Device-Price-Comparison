@@ -1,0 +1,27 @@
+{
+  "data_file": "output/raw/prices_advice_2026-12-01.json",
+  "checked_at": "2026-12-01T00:46:50+07:00",
+  "round": 1,
+  "passed": [
+    "199274295318",
+    "821844723197",
+    "196388720286",
+    "4711636662949",
+    "5103250021WH",
+    "8806099235291",
+    "6932554484187",
+    "6942711313915",
+    "195950643992",
+    "195949822872"
+  ],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "รอบ 1: ผ่านทั้ง 10 สินค้า (ราคา 6 รายการตรงหน้าเว็บ)"
+  ],
+  "warnings": [
+    "Verified all 6 prices on source pages (online price): 196388720286=59,490 (EP2-59033 Platinum 16/512); 4711636662949=145,990 (H7606WX-SE912WA Nano Black); 5103250021WH=48,099 (Find N5 16+512 Misty White); 6932554484187=39,320 (17 Ultra 16+512 Black); 6942711313915=23,490 (MatePad Air 12in 8+256 Airy Blue); 195950643992=34,290 (iPhone 17 256GB Mist Blue MG6L4ZP/A, coupon IP17HNY not applied - correct).",
+    "Spot-check null 8806099235291: Advice search 'fold8 ultra' lists only 12+256 Graphite, 12+512 Violet Shadow, 12+256 Cream - null correct.",
+    "6942711313915: Advice 23,490 vs TGFone 29,990 (27.7% diff, under 30%); both verified on page."
+  ]
+}

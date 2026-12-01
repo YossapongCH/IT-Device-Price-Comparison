@@ -1,0 +1,26 @@
+{
+  "data_file": "output/raw/prices_speedcom_2026-12-01.json",
+  "checked_at": "2026-12-01T00:46:50+07:00",
+  "round": 1,
+  "passed": [
+    "199274295318",
+    "821844723197",
+    "196388720286",
+    "4711636662949",
+    "5103250021WH",
+    "8806099235291",
+    "6932554484187",
+    "6942711313915",
+    "195950643992",
+    "195949822872"
+  ],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "รอบ 1: ผ่านทั้ง 10 สินค้า (ราคา 2 รายการตรงหน้าเว็บ)"
+  ],
+  "warnings": [
+    "Verified in browser: 821844723197=75,490 sale (regular 84,990), 'HP HyperX OMEN 16-ap1022AX สีดำ', sold out; 4711636662949=164,990, 'ASUS ProArt H7606WX-SE912WA สีดำ', add-to-cart shown.",
+    "Spot-check null 195950643992: /products/apple-iphone-17-256gb offers Midnight/Lavender/Sage/White only - null correct."
+  ]
+}

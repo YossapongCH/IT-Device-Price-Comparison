@@ -1,0 +1,32 @@
+{
+  "collected_at": "2026-12-01",
+  "shop": "IT City",
+  "notes": [
+    "itcity.co.th is IT City's corporate site; its footer 'Online Shopping' link points to the store at www.itcity.in.th, which was used for all searches.",
+    "Site search and product pages render with JavaScript; read via browser. Searched with /product-category?search=<term>."
+  ],
+  "items": [
+    { "Product_Code": "199274295318", "It_City_Price": null, "sources": {},
+      "notes": ["not_found: site search '83Q6001MTA' = 0 items; 'legion 5' returns only a Legion monitor (no Legion 5 15AGP11 listed)"] },
+    { "Product_Code": "821844723197", "It_City_Price": null, "sources": {},
+      "notes": ["not_found: search 'omen' lists only OMEN 15 15-gb0xxxAX models; no 16-ap1022AX"] },
+    { "Product_Code": "196388720286", "It_City_Price": 65990,
+      "sources": { "It_City_Price": "https://www.itcity.in.th/product/Pre-Order-(Notebook)-Surface-Laptop-13.8in-M10Snapdragon-X2-Plus16GB512GB-Platinum_PRD202606011718" },
+      "notes": ["Listed as '[Pre-Order] Surface Laptop 13.8in M10/Snapdragon X2 Plus/16GB/512GB Platinum' (SKU CO6-011764, 1 left); page does not show the EP2-59033 code but name/config/colour match exactly"] },
+    { "Product_Code": "4711636662949", "It_City_Price": null, "sources": {},
+      "notes": ["not_found: search 'proart' returns only an RTX 5070Ti graphics card; no ProArt P16 notebooks"] },
+    { "Product_Code": "5103250021WH", "It_City_Price": null, "sources": {},
+      "notes": ["not_found: search 'find n5' = 0 items; old product page PRD202504009462 now returns 404 (delisted)"] },
+    { "Product_Code": "8806099235291", "It_City_Price": 77900,
+      "sources": { "It_City_Price": "https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-Ultra-(12256GB)(12512GB)(161TB)-(SM-F976BZKDTHL)-5000-mAh-200MP_PRD202607012025" },
+      "notes": ["Price shown after selecting Cream + 12+512 GB (variant title 'Galaxy Z Fold8 Ultra CREAM (12+512GB)', SKU CE1-007681); default 12+256 Graphite shows 69,900", "out_of_stock: page shows 'สินค้าหมด' (sold out online)"] },
+    { "Product_Code": "6932554484187", "It_City_Price": null, "sources": {},
+      "notes": ["not_found: search 'xiaomi 17 ultra' = 0 items"] },
+    { "Product_Code": "6942711313915", "It_City_Price": null, "sources": {},
+      "notes": ["not_found: search 'matepad' = 0 items"] },
+    { "Product_Code": "195950643992", "It_City_Price": null, "sources": {},
+      "notes": ["not_sold: search 'iphone' returns only cases/films/flash drives; no iPhone handsets sold online"] },
+    { "Product_Code": "195949822872", "It_City_Price": null, "sources": {},
+      "notes": ["not_sold: search 'iphone' returns only cases/films/flash drives; no iPhone handsets sold online"] }
+  ]
+}

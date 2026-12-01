@@ -1,0 +1,27 @@
+{
+  "data_file": "output/raw/prices_tgfone_2026-12-01.json",
+  "checked_at": "2026-12-01T00:46:50+07:00",
+  "round": 1,
+  "passed": [
+    "199274295318",
+    "821844723197",
+    "196388720286",
+    "4711636662949",
+    "5103250021WH",
+    "8806099235291",
+    "6932554484187",
+    "6942711313915",
+    "195950643992",
+    "195949822872"
+  ],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "รอบ 1: ผ่านทั้ง 10 สินค้า (ราคา 3 รายการตรงหน้าเว็บ)"
+  ],
+  "warnings": [
+    "Verified: 8806099235291=77,900 (Fold 8 Ultra 12/512GB Cream, code 8806099235291, ships in 7-14 working days); 6942711313915=29,990 (MatePad Air WOOKI-W09DK 12in 8/256GB Airy Blue, code 6942711313915SX, no discount shown); 195950643992=34,900 (iPhone 17 256GB Mist Blue, code 195950643992, Out Of Stock).",
+    "8806099235291: consider tagging 'preorder' since title says ships in 7-14 working days.",
+    "6942711313915: 29,990 vs Advice 23,490 (27.7% diff) - both match their pages."
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "collected_at": "2026-12-01T04:37:15+07:00",
+  "items": [
+    {
+      "Product_Code": "6942711307822",
+      "Product_Name": "สมาร์ทโฟน Huawei Pura 90s Pro Max (12+512GB) Graphite Black",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942711307822",
+        "chipset": "Kirin 9030S",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.9,
+        "display_type": "LTPO OLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 200,
+        "front_camera_mp": 13,
+        "battery_mah": 6000,
+        "charging_w": 100,
+        "network_5g": true,
+        "os": "EMUI 16"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/huawei-smartphone/huawei-smartphone-pura-90s-promax-12512gb-graphite-black-hms-6942711307822_zewqp4",
+          "https://consumer.huawei.com/th/phones/pura90s-pro-max/specs/"
+        ]
+      },
+      "notes": [
+        "main_camera_mp 200 = periscope telephoto (highest-res rear); main wide is 50MP",
+        "charging_w 100 from Huawei TH spec page (BNN spec table has no wattage)",
+        "battery typical 6000 mAh (rated 5850)"
+      ]
+    },
+    {
+      "Product_Code": "8806099235369",
+      "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+256GB) Violet Shadow (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "8806099235369",
+        "chipset": "Snapdragon 8 Elite Gen 5",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "display_size_inch": 8.0,
+        "display_type": "Dynamic AMOLED 2X",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 200,
+        "front_camera_mp": 10,
+        "battery_mah": 5000,
+        "charging_w": 45,
+        "network_5g": true,
+        "os": "One UI 9"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/samsung-smartphone/samsung-smartphone-galaxy-z-fold-8-ultra-12256gb-violet-5g-8806099235369_d486qe",
+          "https://www.samsung.com/my/mobile/mobile-phone-buying-guide/galaxy-z-fold8-ultra-release-date-specs/"
+        ]
+      },
+      "notes": [
+        "display_size_inch = main (inner) 8.0\"; cover screen 6.5\"",
+        "BNN lists OS as Android 17; Samsung page confirms One UI 9 (Android 17)",
+        "front camera: 10MP inner and 10MP cover"
+      ]
+    },
+    {
+      "Product_Code": "6942675411931",
+      "Product_Name": "สมาร์ทโฟน OPPO Reno16 (12+512GB) Twilight Violet (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942675411931",
+        "chipset": "Snapdragon 7 Gen 4",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.32,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 50,
+        "battery_mah": 6700,
+        "charging_w": 80,
+        "network_5g": true,
+        "os": "ColorOS 16"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-reno16-12512-twilight-violet-5g-f-6942675411931_dynpww",
+          "https://www.oppo.com/th/smartphones/series-reno/reno16/specs/"
+        ]
+      },
+      "notes": [
+        "OPPO TH spec page lists only 8+256 and 12+256 variants; 12+512 confirmed by BNN listing for this SKU",
+        "BNN lists OS as Android 16; OPPO TH spec page says ColorOS 16.0"
+      ]
+    },
+    {
+      "Product_Code": "6942675421114",
+      "Product_Name": "สมาร์ทโฟน OPPO Find X10 (12+512GB) Glow Coral 5G",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942675421114",
+        "chipset": "Dimensity 9600M",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.59,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 144,
+        "main_camera_mp": 200,
+        "front_camera_mp": 50,
+        "battery_mah": 8000,
+        "charging_w": 80,
+        "network_5g": true,
+        "os": "ColorOS 17"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-find-x10-12512-glow-coral-5g-f-6942675421114_z7gy78",
+          "https://www.oppo.com/th/smartphones/series-find-x/find-x10/specs/"
+        ]
+      },
+      "notes": [
+        "refresh_rate_hz 144 = max (BNN 'Max 144Hz'); OPPO page: adaptive 1-120Hz, up to 144Hz in some games",
+        "battery typical 8000 mAh (rated 7770)",
+        "BNN shows out of stock"
+      ]
+    },
+    {
+      "Product_Code": "6932204547705",
+      "Product_Name": "สมาร์ทโฟน vivo X300 Pro (12+256GB) Dune Brown (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6932204547705",
+        "chipset": "Dimensity 9500",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "display_size_inch": 6.78,
+        "display_type": "LTPO AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 200,
+        "front_camera_mp": 50,
+        "battery_mah": 6510,
+        "charging_w": 90,
+        "network_5g": true,
+        "os": "OriginOS 6"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/vivo-smartphone/vivo-smartphone-x300-pro-12256gb-dune-brown-5g-f-6932204547705_d89x8l",
+          "https://www.vivo.com/th/products/param/x300-pro"
+        ]
+      },
+      "notes": [
+        "main_camera_mp 200 = telephoto (highest-res rear); main wide is 50MP",
+        "BNN lists OS as Android 16; vivo TH param page says OriginOS 6 (Android 16)",
+        "display_type: BNN 'AMOLED (8T LTPO)'"
+      ]
+    },
+    {
+      "Product_Code": "6941764452107",
+      "Product_Name": "สมาร์ทโฟน Realme 14 Pro (12+512GB) Suede Grey (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6941764452107",
+        "chipset": "Dimensity 7300 Energy",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.77,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 16,
+        "battery_mah": 6000,
+        "charging_w": 45,
+        "network_5g": true,
+        "os": "realme UI 6"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/realme-smartphone/realme-smartphone-14-pro-12512-suede-grey-5g-6941764452107_dmx1pe",
+          "https://www.realme.com/th/realme-14-pro-5g/specs"
+        ]
+      },
+      "notes": [
+        "chipset: BNN 'Dimensity 7300'; realme TH spec 'Dimensity 7300 Energy'",
+        "display_type: BNN 'AMOLED'; realme TH says curved OLED",
+        "BNN lists OS as Android 15; realme TH says realme UI 6.0 (Android 15)"
+      ]
+    },
+    {
+      "Product_Code": "6941764452169",
+      "Product_Name": "สมาร์ทโฟน Realme 14 Pro (12+512GB) Pearl White (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6941764452169",
+        "chipset": "Dimensity 7300 Energy",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.77,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 16,
+        "battery_mah": 6000,
+        "charging_w": 45,
+        "network_5g": true,
+        "os": "realme UI 6"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/realme-smartphone/realme-smartphone-14-pro-12512-pearl-white-5g-6941764452169_zvj1mw",
+          "https://www.realme.com/th/realme-14-pro-5g/specs"
+        ]
+      },
+      "notes": [
+        "chipset: BNN 'Dimensity 7300'; realme TH spec 'Dimensity 7300 Energy'",
+        "display_type: BNN 'AMOLED'; realme TH says curved OLED",
+        "BNN lists OS as Android 15; realme TH says realme UI 6.0 (Android 15)"
+      ]
+    },
+    {
+      "Product_Code": "199273149674",
+      "Product_Name": "แท็บเล็ต Lenovo Tab Legion ZAH20007TH Wi-Fi (16+512GB) Black",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "199273149674",
+        "chipset": "Snapdragon 8 Elite Gen 5",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 8.8,
+        "display_type": "IPS LCD",
+        "refresh_rate_hz": 165,
+        "main_camera_mp": 50,
+        "front_camera_mp": 8,
+        "battery_mah": 9000,
+        "charging_w": 68,
+        "network_5g": false,
+        "os": "Android 16"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/lenovo-tablet-tab-legion-zah20007th-wi-fi-12256gb-black-199273149674_zj1xeo",
+          "https://www.lenovo.com/th/th/p/tablets/android-tablets/legion-tab-series/lenovo-legion-tab-gen-5-8.8-inch-snapdragon/len103g0003"
+        ]
+      },
+      "notes": [
+        "Legion Tab Gen 5 (8.8\"); Wi-Fi only, no SIM -> network_5g false",
+        "charging_w 68 = max wired charging supported, confirmed on Lenovo TH product page (len103g0003): 'แบตเตอรี่ 9000mAh ... รวมถึงการชาร์จเร็ว 68W และการชาร์จแบบบายพาส'. BNN table '45W' and Lenovo TH box list 'USB-C 65W/45W charger*' (*some countries only) refer to the bundled adapter, not device max",
+        "BNN URL slug says 12256gb but page title/spec say 16+512GB",
+        "BNN shows out of stock"
+      ]
+    }
+  ],
+  "not_found": []
+}

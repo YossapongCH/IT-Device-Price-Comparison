@@ -1,0 +1,30 @@
+{
+  "data_file": "output/raw/smartphone_specs_b01_c1.json",
+  "checked_at": "2026-12-01T04:43:15+07:00",
+  "round": 2,
+  "passed": [
+    "6942711307822",
+    "8806099235369",
+    "6942675411931",
+    "6942675421114",
+    "6932204547705",
+    "6941764452107",
+    "6941764452169",
+    "199273149674"
+  ],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "รอบ 1: ผ่าน 7, ไม่ผ่าน 0, unresolved 1 (199273149674 charging_w 45 vs 68 - หน้า Lenovo 403)",
+    "รอบ 2: ตรวจซ้ำ 199273149674 -> ผ่าน (Lenovo TH เปิดได้ผ่าน browser: 'การชาร์จเร็ว 68W'; '65W/45W USB-C ที่ชาร์จ*' = อะแดปเตอร์ในกล่อง) ผลรวม ผ่าน 8/8"
+  ],
+  "warnings": [
+    "199273149674: charging_w 68 ยืนยันจาก lenovo.com/th (len103g0003) 'รวมถึงการชาร์จเร็ว 68W'; ตาราง BNN 'USB-C 45W Quick charge' และหน้า Lenovo '65W/45W USB-C ที่ชาร์จ*' เป็นอะแดปเตอร์ ไม่ใช่ค่าสูงสุดที่เครื่องรับได้ (schema = ชาร์จสายสูงสุด)",
+    "199273149674: URL BNN slug เขียน 12256gb แต่หน้าเว็บเป็น 16+512GB (ตาราง 'RAM 16GB / ROM 512GB'; Lenovo TH 'สูงสุด 16GB' / 'สูงสุด 512GB')",
+    "6942675421114 (Find X10): refresh_rate_hz 144 ยอมรับ - BNN ตาราง 'Refresh Rate Max 144Hz' และ oppo.com/th ระบุ 'สูงสุด 144Hz (เฉพาะบางสถานการณ์การเล่นเกม)', adaptive 1-120Hz",
+    "6942711307822 / 6932204547705: main_camera_mp 200 เป็นกล้องเทเลโฟโต้ (ละเอียดสุดตาม schema); Pura 90s Pro Max ยืนยันจาก consumer.huawei.com/th",
+    "display_type ใช้ชื่อตามแหล่ง: 'LTPO OLED' (Huawei) vs 'LTPO AMOLED' (vivo/Xiaomi) และ 'Dynamic AMOLED 2X' (Samsung) - รูปแบบสอดคล้องกันทุกไฟล์ ไม่ตีกลับ",
+    "Realme 14 Pro: chipset 'Dimensity 7300 Energy' = รูปแบบ canonical (realme.com/th)",
+    "ไม่ได้เปิดตรวจหน้าเว็บ (จำกัดจำนวนหน้า): 8806099235369, 6942675411931, 6932204547705 ตรวจเฉพาะรูปแบบ/ความสมเหตุสมผล"
+  ]
+}

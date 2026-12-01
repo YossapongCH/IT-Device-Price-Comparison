@@ -1,0 +1,17 @@
+{
+  "data_file": "output/raw/notebook_specs_b03_c3.json",
+  "checked_at": "2026-12-01T21:00:00+07:00",
+  "round": 1,
+  "passed": ["4711636445979", "821844612798", "4711636619516", "4711636690690"],
+  "failed": [],
+  "unresolved": [],
+  "history": ["รอบ 1: ผ่านทั้ง 4 สินค้า"],
+  "warnings": [
+    "4711636445979: 'AMD Ryzen 5 40' ตรงกับหน้า BNN และเป็นชื่อจริง (AMD เปลี่ยนชื่อจาก Ryzen 5 7520U ตามผลค้นเว็บ เช่น https://www.tomshardware.com/pc-components/cpus/amd-rebrands-ryzen-7035-7020-series-mobile-processors-zen-2-and-zen-3-chips-receive-new-identities) ไม่พบใน cpu_benchmark.csv",
+    "cpu ทั้ง 4 รุ่นไม่พบใน reference/cpu_benchmark.csv จากการ Grep",
+    "821844612798, 4711636619516: refresh_rate_hz = null",
+    "821844612798: weight_kg BNN 1.64, collector จดว่า hp.com ระบุ 1.65",
+    "821844612798, 4711636619516, 4711636690690: ไม่ได้ spot-check หน้าเว็บ",
+    "ไฟล์นี้ไม่มีคีย์ product_id และ Group_id (ไฟล์ c1/c2 มี) แต่ scripts/save_to_db.py อ่านสองคีย์นี้ ให้ตรวจก่อนบันทึกลงฐานข้อมูล"
+  ]
+}

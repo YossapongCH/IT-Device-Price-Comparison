@@ -1,0 +1,20 @@
+{
+  "data_file": "output/raw/notebook_specs_b01_c2.json",
+  "checked_at": "2026-12-01T04:40:43+07:00",
+  "round": 2,
+  "passed": ["4711636530651", "4711636535243", "4711377486040", "4711081468981", "199276663566", "821844723029", "199276028396", "4711636219952"],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "Round 1: 8 items checked. 7 passed, 1 failed (4711636219952: gpu spelling inconsistent with other files). Pages opened for this file: 7. JIB 85116 and rog.asus.com/th Strix G18 2026 spec (lists G815LW-SA270W) both give Core Ultra 9 290HX Plus. That is the only CPU on the ASUS page. Advice A0181815 says 285HX but matches on every other value, so its CPU text is outdated. bnn Prestige N16 Flip page: 'NVIDIA RTX Spark N1X with 6144-core GPU and 20-core CPU', 128GB, 2TB PCIe Gen4, 16 inch UHD+ 16:10 120Hz (= 3840x2400), 1.9 kg, 99.9Wh. JIB 80147 (PM3606CKA) matches the data. bnn PM3606CHA: 'Storage : 512GB SSD M.2 NVMe PCIe 4.0' in the feature bullets. bnn Legion 5 83VK004CTA: '512GB SSD M.2 PCIe 4.0x4 NVMe', 1.93 kg. bnn Legion 7 16IAX10 confirms 290HX Plus (relevant to 821844723029 naming).",
+    "Round 2: rechecked only 4711636219952, which now passes. The data file shows specs.gpu = 'AMD Radeon 860M Graphics', consistent with the 780M/8060S spelling. No pages opened. Results for the other 7 items are carried over from round 1."
+  ],
+  "warnings": [
+    "4711636535243: cpu 'Intel Core Ultra 9 290HX Plus' was verified on JIB and the ASUS manufacturer page. Advice still lists 285HX for the same model code. Price collectors should note that the Advice page text is outdated, although the model code matches.",
+    "4711377486040: cpu 'NVIDIA RTX Spark N1X' was verified on the BNN page and the MSI spec sheet. It is an ARM SoC and is not in cpu_benchmark.csv. The gpu value 'NVIDIA Blackwell RTX 6144-core GPU' is the shop/MSI wording. It includes a core count, but there is no separate chip name, so it is accepted. BNN price is 234,990, which is above the 200,000 notebook sanity range. The price is real per the page.",
+    "4711636219952: the JIB description mentions '2.5K', but its spec table says WUXGA 1920x1200. The data uses the spec table. JIB is the only source, and the asus.com/th techspec URL tried redirected to the homepage. A second source (BNN/Advice/ASUS) would settle the resolution. refresh_rate_hz is null (nullable, not listed).",
+    "4711636530651, 4711081468981: refresh_rate_hz is null (nullable, not listed on page).",
+    "4711636219952 storage_type 'SSD PCIe NVMe' and 821844723029 'SSD M.2 PCIe NVMe' have no PCIe generation. That is acceptable for a nullable field.",
+    "cpu values not in reference/cpu_benchmark.csv (newer than the file): AMD Ryzen AI 7 350, AMD Ryzen 7 8840HS, Intel Core Ultra 9 290HX Plus, NVIDIA RTX Spark N1X, Intel Core Ultra 7 251HX, AMD Ryzen AI Max+ 388. 'Intel Core i7-1165G7' matches the csv entry 'Intel Core i7-1165G7 @ 2.80GHz' (the clock suffix is omitted)."
+  ]
+}

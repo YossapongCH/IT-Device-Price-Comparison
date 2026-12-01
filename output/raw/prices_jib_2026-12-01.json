@@ -1,0 +1,32 @@
+{
+  "collected_at": "2026-12-01",
+  "shop": "JIB",
+  "items": [
+    { "Product_Code": "199274295318", "Jib_Price": 57990,
+      "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/83697/NOTEBOOK--โน้ตบุ๊ค--LENOVO-LEGION-5-15AGP11-83Q6001MTA---ECLIPSE-BLACK"},
+      "notes": ["Listed price 57,990; page marked temporarily out of stock"] },
+    { "Product_Code": "821844723197", "Jib_Price": 81990,
+      "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85656/NOTEBOOK--โน้ตบุ๊ค--HP-HYPERX-OMEN-16-AP1022AX---BLACK"},
+      "notes": ["Listed price 81,990; page marked temporarily out of stock; not shown in site search results"] },
+    { "Product_Code": "196388720286", "Jib_Price": 60990,
+      "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85878/1821/NOTEBOOK--โน้ตบุ๊ค--MICROSOFT-SURFACE-LAPTOP-13-8-INCH-M10-16GB-512GB---PLATINUM"},
+      "notes": ["Matched via search EP2-59033"] },
+    { "Product_Code": "4711636662949", "Jib_Price": 164990,
+      "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/86448/1816/NOTEBOOK--โน้ตบุ๊ค--ASUS-PROART-P16-H7606WX-SE912WA---NANO-BLACK"},
+      "notes": ["Listed price 164,990; temporarily out of stock"] },
+    { "Product_Code": "5103250021WH", "Jib_Price": null, "sources": {},
+      "notes": ["JIB search 'FIND N5' / 'OPPO FIND' returns 0 items - not sold"] },
+    { "Product_Code": "8806099235291", "Jib_Price": 77900,
+      "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/86598/10/SMARTPHONE--สมาร์ทโฟน--SAMSUNG-GALAXY-Z-FOLD-8-ULTRA---12GB-512GB-CREAM"},
+      "notes": ["Listed price 77,900; temporarily out of stock"] },
+    { "Product_Code": "6932554484187", "Jib_Price": null, "sources": {},
+      "notes": ["JIB search 'XIAOMI 17' shows no Xiaomi 17 Ultra - not sold"] },
+    { "Product_Code": "6942711313915", "Jib_Price": null, "sources": {},
+      "notes": ["JIB search 'MATEPAD AIR' returns 0 items - not sold"] },
+    { "Product_Code": "195950643992", "Jib_Price": 34900,
+      "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/80294/3129/Apple-iPhone-17-256GB---Mist-Blue"},
+      "notes": ["Listed price 34,900; temporarily out of stock (Lavender variant shows 34,390 but colour differs)"] },
+    { "Product_Code": "195949822872", "Jib_Price": null, "sources": {},
+      "notes": ["JIB search 'IPHONE 16' returns only cases - handset not sold"] }
+  ]
+}

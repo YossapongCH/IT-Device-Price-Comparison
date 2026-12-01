@@ -1,0 +1,31 @@
+{
+  "collected_at": "2026-12-01",
+  "shop": "Speedcom",
+  "notes": [
+    "speedcom.co.th returns HTTP 429 to WebFetch; pages were read in the browser. Searched with /search?q=<term>&type=product."
+  ],
+  "items": [
+    { "Product_Code": "199274295318", "Speedcom_Price": null, "sources": {},
+      "notes": ["not_found: search '83Q6001MTA' = 0 results; '15AGP11' returns only IdeaPad 5 2-in-1 15AGP11-83UM0005TA (different model)"] },
+    { "Product_Code": "821844723197", "Speedcom_Price": 75490,
+      "sources": { "Speedcom_Price": "https://speedcom.co.th/products/hp-hyperx-omen-16-ap1022ax" },
+      "notes": ["Exact model 'HP HyperX OMEN 16-inch Gaming Laptop PC 16-ap1022AX สีดำ'; sale price 75,490 (regular 84,990)", "out_of_stock: page shows 'สินค้าหมด ติดต่อ Line: @SpeedCom'"] },
+    { "Product_Code": "196388720286", "Speedcom_Price": null, "sources": {},
+      "notes": ["not_found: search 'EP2-59033' = 0 results; 'Surface' returns only Microsoft software, no Surface Laptop"] },
+    { "Product_Code": "4711636662949", "Speedcom_Price": 164990,
+      "sources": { "Speedcom_Price": "https://speedcom.co.th/products/asus-h7606wx-se912wa" },
+      "notes": ["Exact model 'ASUS ProArt H7606WX-SE912WA Ryzen AI 9 สีดำ' (black); price 164,990, add-to-cart available (in stock)"] },
+    { "Product_Code": "5103250021WH", "Speedcom_Price": null, "sources": {},
+      "notes": ["not_found: search 'Find N5' = 0 results"] },
+    { "Product_Code": "8806099235291", "Speedcom_Price": null, "sources": {},
+      "notes": ["not_found: search 'Fold8' = 0 results; 'Z Fold' returns no Fold models"] },
+    { "Product_Code": "6932554484187", "Speedcom_Price": null, "sources": {},
+      "notes": ["not_found: search 'Xiaomi 17 Ultra' / '17 Ultra' / barcode return no Xiaomi 17 Ultra"] },
+    { "Product_Code": "6942711313915", "Speedcom_Price": null, "sources": {},
+      "notes": ["not_found: search 'MatePad' returns no Huawei products"] },
+    { "Product_Code": "195950643992", "Speedcom_Price": null, "sources": {},
+      "notes": ["colour_not_sold: https://speedcom.co.th/products/apple-iphone-17-256gb offers only Midnight/Lavender/Sage/White (29,900, sold out); no Mist Blue"] },
+    { "Product_Code": "195949822872", "Speedcom_Price": null, "sources": {},
+      "notes": ["not_found: search '\"iPhone 16\"' and barcode return no iPhone 16 listing"] }
+  ]
+}

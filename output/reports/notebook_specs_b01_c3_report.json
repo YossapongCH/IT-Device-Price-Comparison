@@ -1,0 +1,20 @@
+{
+  "data_file": "output/raw/notebook_specs_b01_c3.json",
+  "checked_at": "2026-12-01T04:39:31+07:00",
+  "round": 1,
+  "passed": ["199274109318", "821844103494", "199276133427", "199276055408", "4711636670982", "9S7-15Q342-059", "199276030160"],
+  "failed": [],
+  "unresolved": [
+    {"product_id": "196388335244", "reason": "not a notebook (mis-grouped in master file)"}
+  ],
+  "history": [
+    "Round 1: 7 items passed and 1 is unresolved (196388335244, Microsoft Sig Flex keyboard + pen accessory, listed in not_found). Pages opened for this file: 2. JIB 79032 confirms B2RWFKG-059TH: Intel Core 5 210H, 16GB, 512GB PCIe 4.0 NVMe M.2, 15.6 inch 1920x1080 144Hz, RTX 5060, 2.10 kg, 55.2Wh. bnn Legion 7 16IAX10-83KY007LTA confirms 'Intel Core Ultra 9 290HX Plus', RTX 5060, 32GB, 1TB M.2 NVMe PCIe 4.0 x4, 16.0 inch 2560x1600 240Hz, 2.0 kg, 84Wh."
+  ],
+  "warnings": [
+    "9S7-15Q342-059: the only source is JIB (MSI TH store and Speedcom returned HTTP 429). Every value matches the JIB page.",
+    "199276055408: weight is 1.82 kg on BNN and 1.85 kg on JIB. The BNN value was used. Small difference; accepted.",
+    "199274109318: display_resolution comes from JIB because the BNN page has none. Same model code 83QM0010TA, so accepted.",
+    "821844103494: the BNN page has a stray heading 'HP HyperX OMEN 15-gb0045AX'. The values were cross-checked with JIB (D81KPPA#AKL). Not opened in this round.",
+    "cpu values not in reference/cpu_benchmark.csv (newer than the file): Intel Core Ultra 7 355, Intel Core i9-14900HX, AMD Ryzen 7 250, Intel Core Ultra 5 135H, Intel Core i7-14650HX, Intel Core 5 210H, Intel Core Ultra 9 290HX Plus."
+  ]
+}

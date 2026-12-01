@@ -1,0 +1,27 @@
+{
+  "data_file": "output/raw/stock_jaymart_recheck.json",
+  "checked_at": "2026-12-01T12:14:17+07:00",
+  "round": 1,
+  "passed": [
+    "8806099235369", "6942675411931", "6942675421114", "6932204547705",
+    "6942675410637", "6942675410606", "6942675410217", "195950643992"
+  ],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "รอบ 1: ตรวจครบ 8/8 จากข้อมูลรุ่นย่อยที่ฝังในหน้าสินค้า (stock ต่อสี) ตรงทุกตัว"
+  ],
+  "verified_on_page": {
+    "195950643992": "N ok: iPhone 17 256GB สี มิสต์บลู stock 0 (ดำ stock 4)",
+    "6942675421114": "N ok: Find X10 12/512GB สี Glow Coral stock 0",
+    "8806099235369": "Y ok: Fold8 Ultra 12/256GB Violet Shadow stock 44 ฿69,900",
+    "6942675411931": "Y ok: Reno 16 12/512GB Twilight Violet stock 1 ฿26,999 (promo 25,999)",
+    "6932204547705": "Y ok: X300 Pro 12/256GB Dune Brown stock 6 ฿36,999",
+    "6942675410637": "Y ok: Reno16F 8/128GB Twilight Violet stock 22",
+    "6942675410606": "Y ok: Reno16F 8/128GB Dream Purple stock 121",
+    "6942675410217": "Y ok: Reno16F 8/256GB Pop White stock 338"
+  },
+  "warnings": [
+    "6942675411931 เหลือ stock 1 อาจหมดเร็ว"
+  ]
+}

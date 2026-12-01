@@ -1,0 +1,26 @@
+{
+  "collected_at": "2026-12-01",
+  "shop": "iHAVECPU",
+  "items": [
+    { "Product_Code": "199274295318", "Ihavecpu_Price": null, "sources": {},
+      "notes": ["Search 83Q6001MTA / 15AGP11 = 0 items; 'LEGION 5' lists only 15AHP11/15IAX11/15AHP10 models - not sold"] },
+    { "Product_Code": "821844723197", "Ihavecpu_Price": null, "sources": {},
+      "notes": ["Search AP1022AX = 0; 'OMEN 16' lists only AP1066AX/AP1037AX/AP1035AX/AP0159AX - not sold"] },
+    { "Product_Code": "196388720286", "Ihavecpu_Price": null, "sources": {},
+      "notes": ["Search 'SURFACE LAPTOP' = 0; no Microsoft Surface notebooks listed - not sold"] },
+    { "Product_Code": "4711636662949", "Ihavecpu_Price": null, "sources": {},
+      "notes": ["Search H7606WX = 0; 'PROART P16' lists only H7607BA-SE803WA - not sold"] },
+    { "Product_Code": "5103250021WH", "Ihavecpu_Price": null, "sources": {},
+      "notes": ["Search 'OPPO' / 'FIND N5' = 0 items - shop does not sell smartphones"] },
+    { "Product_Code": "8806099235291", "Ihavecpu_Price": null, "sources": {},
+      "notes": ["Search FOLD8 = 0; 'GALAXY Z' returns only screen films - not sold"] },
+    { "Product_Code": "6932554484187", "Ihavecpu_Price": null, "sources": {},
+      "notes": ["Search 'XIAOMI' = 0 items - not sold"] },
+    { "Product_Code": "6942711313915", "Ihavecpu_Price": null, "sources": {},
+      "notes": ["Search MATEPAD = 0; 'HUAWEI' returns only smart watches - not sold"] },
+    { "Product_Code": "195950643992", "Ihavecpu_Price": null, "sources": {},
+      "notes": ["Search 'IPHONE' returns only films/accessories - handset not sold"] },
+    { "Product_Code": "195949822872", "Ihavecpu_Price": null, "sources": {},
+      "notes": ["Search 'IPHONE' returns only films/accessories - handset not sold"] }
+  ]
+}

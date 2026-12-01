@@ -1,0 +1,141 @@
+{
+  "collected_at": "2026-12-01T11:59:10+07:00",
+  "items": [
+    {
+      "Product_Code": "4711474923240",
+      "Product_Name": "โน๊ตบุ๊ค Acer Swift Air 16 SFA16-61M-R5MZ Silver",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711474923240",
+        "cpu": "AMD Ryzen AI 5 330",
+        "ram_gb": 16,
+        "storage_gb": 1024,
+        "display_size_inch": 16.0,
+        "gpu": "AMD Radeon Graphics",
+        "storage_type": "SSD M.2 PCIe NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": null,
+        "weight_kg": 1.1,
+        "battery_wh": 50
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/acer-notebook-swift-air-16-sfa16-61m-r5mz-silver-a-4711474923240_zwg8xg"
+        ]
+      },
+      "notes": [
+        "bnn lists GPU only as 'AMD Radeon Graphics' (Ryzen AI 5 330 iGPU = Radeon 820M per AMD, but not stated on page, so kept as listed)",
+        "refresh rate not stated on bnn; acer.com / store.acer.com timed out; null",
+        "Model NX.DHYST.002 matches SFA16-61M-R5MZ Light Silver (Acer TH store search snippet)"
+      ]
+    },
+    {
+      "Product_Code": "4711636520713",
+      "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G16 G614PM-TS238W Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636520713",
+        "cpu": "AMD Ryzen 9 8940HX",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2560x1600",
+        "refresh_rate_hz": 300,
+        "weight_kg": 2.5,
+        "battery_wh": 90
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/notebook/gaming-notebook/asus-gaming-notebook/asus-notebook-rog-strix-g16-g614pm-ts238w-gray-a-4711636520713_r64nxm"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "Product_Code": "4711636520690",
+      "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G16 G614PH-TS137W Eclipse Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636520690",
+        "cpu": "AMD Ryzen 9 8940HX",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5050 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2560x1600",
+        "refresh_rate_hz": 300,
+        "weight_kg": 2.5,
+        "battery_wh": 90
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/notebook/gaming-notebook/asus-gaming-notebook/asus-notebook-rog-strix-g16-g614ph-ts137w-gray-a-4711636520690_z7gwg1",
+          "https://www.jib.co.th/web/product/readProduct/84710"
+        ]
+      },
+      "notes": [
+        "refresh_rate_hz 300 from JIB (bnn page does not state refresh rate)"
+      ]
+    },
+    {
+      "Product_Code": "4711474901729",
+      "Product_Name": "โน๊ตบุ๊ค Acer Nitro V 15 ANV15-A31-R1BT Black",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711474901729",
+        "cpu": "AMD Ryzen 7 170",
+        "ram_gb": 16,
+        "storage_gb": 1024,
+        "display_size_inch": 15.6,
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1080",
+        "refresh_rate_hz": 180,
+        "weight_kg": 2.1,
+        "battery_wh": 76
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/notebook/gaming-notebook/acer-gaming-notebook/acer-notebook-nitro-v-15-anv15-a31-r1bt-black-a-4711474901729_zj1yxo",
+          "https://www.advice.co.th/nescen-n001/product/productdetail/A0179681"
+        ]
+      },
+      "notes": [
+        "battery_wh 76 from Advice (ANV15-A31-R1BT/T002, NH.U3PST.002, '4-Cell, 76Wh'); bnn lists only '3 Cell' with no Wh - cell count conflicts, verify",
+        "Advice confirms Model NH.U3PST.002 = ANV15-A31-R1BT"
+      ]
+    },
+    {
+      "Product_Code": "4711474901668",
+      "Product_Name": "โน๊ตบุ๊ค Acer Nitro V 15 ANV15-A31-R13G Black",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711474901668",
+        "cpu": "AMD Ryzen 5 150",
+        "ram_gb": 16,
+        "storage_gb": 1024,
+        "display_size_inch": 15.6,
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1080",
+        "refresh_rate_hz": 180,
+        "weight_kg": 2.1,
+        "battery_wh": 76
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/notebook/gaming-notebook/acer-gaming-notebook/acer-notebook-nitro-v-15-anv15-a31-r13g-black-a-4711474901668_dyn7q2",
+          "https://www.advice.co.th/nescen-n001/product/productdetail/A0179680"
+        ]
+      },
+      "notes": [
+        "battery_wh 76 from Advice (ANV15-A31-R13G/T001, NH.U3PST.001, '4-Cell, 76Wh'); bnn lists '4 Cell' without Wh",
+        "Advice confirms Model NH.U3PST.001 = ANV15-A31-R13G"
+      ]
+    }
+  ],
+  "not_found": []
+}

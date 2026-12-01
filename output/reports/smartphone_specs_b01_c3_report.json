@@ -1,0 +1,20 @@
+{
+  "data_file": "output/raw/smartphone_specs_b01_c3.json",
+  "checked_at": "2026-12-01T04:43:15+07:00",
+  "round": 2,
+  "passed": [
+    "6932204538925",
+    "6942675410606",
+    "6942675410217"
+  ],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "รอบ 1: ผ่าน 1, ไม่ผ่าน 2 (6942675410606, 6942675410217 chipset สะกด 'Dimensity 7300-Energy' ไม่ตรง canonical)",
+    "รอบ 2: ทั้ง 2 สินค้าแก้ chipset เป็น 'Dimensity 7300 Energy' -> ผ่าน ผลรวม ผ่าน 3/3"
+  ],
+  "warnings": [
+    "6932204538925: ไม่ได้เปิดหน้า BNN/vivo TH ตรวจ (จำกัดจำนวนหน้า) ค่าตรงกับ X300 FE 12+512 ในไฟล์ c2 ทุกช่อง",
+    "Reno16 F ช่องอื่นตรงกับ oppo.com/th (CPH2859: 'ColorOS 16.0', '7000 mAh (ทั่วไป)', '80 W SUPERVOOC'); oppo.com/th เขียนชิป 'MediaTek Dimensity 7300-Energy' แต่ใช้รูป canonical 'Dimensity 7300 Energy' ให้ตรงกันทุกไฟล์"
+  ]
+}

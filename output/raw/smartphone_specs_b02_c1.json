@@ -1,0 +1,256 @@
+{
+ "collected_at": "2026-12-01T12:00:12+07:00",
+ "items": [
+  {
+   "Product_Code": "6942675410347",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+256GB) Dream Purple (5G)",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "6942675410347",
+    "chipset": "Dimensity 7300 Energy",
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "display_size_inch": 6.57,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 50,
+    "front_camera_mp": 50,
+    "battery_mah": 7000,
+    "charging_w": 80,
+    "network_5g": true,
+    "os": "ColorOS 16"
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-reno16f-8256-dream-purple-5g-6942675410347_z31mpl",
+     "https://www.oppo.com/th/smartphones/series-reno/reno16-f/specs/"
+    ]
+   },
+   "notes": [
+    "bnn page title says 6500mAh but spec table says 7,000 mAh; oppo.com/th: 7000 mAh typical (6850 rated)",
+    "chipset: oppo.com/th 'Dimensity 7300-Energy' (bnn lists 'Dimensity 7300')",
+    "os: oppo.com/th lists ColorOS 16.0; bnn FAQ mentions ColorOS 16.1 -> used manufacturer value"
+   ]
+  },
+  {
+   "Product_Code": "6942675410200",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 F (8+256GB) Twilight Violet (5G)",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "6942675410200",
+    "chipset": "Dimensity 7300 Energy",
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "display_size_inch": 6.57,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 50,
+    "front_camera_mp": 50,
+    "battery_mah": 7000,
+    "charging_w": 80,
+    "network_5g": true,
+    "os": "ColorOS 16"
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-reno16f-8256-twilight-violet-5g-6942675410200_rqnypx",
+     "https://www.oppo.com/th/smartphones/series-reno/reno16-f/specs/"
+    ]
+   },
+   "notes": [
+    "bnn page title says 6500mAh but spec table says 7,000 mAh; oppo.com/th: 7000 mAh typical (6850 rated)",
+    "chipset: oppo.com/th 'Dimensity 7300-Energy' (bnn lists 'Dimensity 7300')",
+    "os: oppo.com/th lists ColorOS 16.0; bnn FAQ mentions ColorOS 16.1 -> used manufacturer value"
+   ]
+  },
+  {
+   "Product_Code": "6942675411986",
+   "Product_Name": "สมาร์ทโฟน OPPO Reno16 (8+256GB) Pop White (5G)",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "6942675411986",
+    "chipset": "Snapdragon 7 Gen 4",
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "display_size_inch": 6.32,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 50,
+    "front_camera_mp": 50,
+    "battery_mah": 6700,
+    "charging_w": 80,
+    "network_5g": true,
+    "os": "ColorOS 16"
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-reno16-8256-pop-white-5g-6942675411986_zwgq8p",
+     "https://www.oppo.com/th/smartphones/series-reno/reno16/specs/"
+    ]
+   },
+   "notes": [
+    "battery 6700 mAh typical (6490 rated) per oppo.com/th",
+    "rear cameras 50+50+50MP"
+   ]
+  },
+  {
+   "Product_Code": "8806099235376",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+512GB) Violet Shadow (5G)",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "8806099235376",
+    "chipset": "Snapdragon 8 Elite Gen 5",
+    "ram_gb": 12,
+    "storage_gb": 512,
+    "display_size_inch": 8.0,
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 200,
+    "front_camera_mp": 10,
+    "battery_mah": 5000,
+    "charging_w": 45,
+    "network_5g": true,
+    "os": "One UI 9"
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/samsung-smartphone-galaxy-z-fold-8-ultra-12512gb-violet-5g-8806099235376_zgemoj"
+    ]
+   },
+   "notes": [
+    "display_size = 8.0\" main (inner) screen; cover screen 6.5\"",
+    "front camera 10MP (inner) + 10MP cover camera",
+    "os: bnn spec table says Android 17, description names One UI 9; samsung.com/th spec page did not state the version",
+    "battery 5,000 mAh as listed by bnn (typical/rated not distinguished)"
+   ]
+  },
+  {
+   "Product_Code": "6941764457263",
+   "Product_Name": "สมาร์ทโฟน Realme 14 (12+512GB) Storm Titatium (5G)",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "6941764457263",
+    "chipset": "Snapdragon 6 Gen 4",
+    "ram_gb": 12,
+    "storage_gb": 512,
+    "display_size_inch": 6.67,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 50,
+    "front_camera_mp": 16,
+    "battery_mah": 6000,
+    "charging_w": 45,
+    "network_5g": true,
+    "os": "realme UI 6"
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/realme-smartphone/realme-smartphone-14-12512-storm-titatium-5g-6941764457263_z3qw89",
+     "https://www.realme.com/th/realme-14-5g/specs"
+    ]
+   },
+   "notes": [
+    "battery 6000 mAh typical (5860 rated) per realme.com/th",
+    "os: realme.com/th 'realme UI 6.0' (Android 15); bnn only says Android 15",
+    "round2: os normalized per validator"
+   ]
+  },
+  {
+   "Product_Code": "6941764457324",
+   "Product_Name": "สมาร์ทโฟน Realme 14 (12+512GB) Mecha Silver (5G)",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "6941764457324",
+    "chipset": "Snapdragon 6 Gen 4",
+    "ram_gb": 12,
+    "storage_gb": 512,
+    "display_size_inch": 6.67,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 50,
+    "front_camera_mp": 16,
+    "battery_mah": 6000,
+    "charging_w": 45,
+    "network_5g": true,
+    "os": "realme UI 6"
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/realme-smartphone/realme-smartphone-14-12512-mecha-silver-5g-6941764457324_dn3p22",
+     "https://www.realme.com/th/realme-14-5g/specs"
+    ]
+   },
+   "notes": [
+    "battery 6000 mAh typical (5860 rated) per realme.com/th",
+    "os: realme.com/th 'realme UI 6.0' (Android 15); bnn only says Android 15",
+    "round2: os normalized per validator"
+   ]
+  },
+  {
+   "Product_Code": "6932204546616",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน vivo V80 (8+256GB) Starwish Purple 5G",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "6932204546616",
+    "chipset": "Snapdragon 7 Gen 4",
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "display_size_inch": 6.59,
+    "display_type": "AMOLED",
+    "refresh_rate_hz": 144,
+    "main_camera_mp": 50,
+    "front_camera_mp": 50,
+    "battery_mah": 7200,
+    "charging_w": 90,
+    "network_5g": true,
+    "os": "OriginOS 7"
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/vivo-smartphone/vivo-smartphone-v80-8256gb-starwish-purple-5g-f-6932204546616_zj14l5",
+     "https://www.vivo.com/th/products/param/v80",
+     "https://www.jib.co.th/web/product/readProduct/88806/SMARTPHONE--สมาร์ทโฟน--VIVO-V80-5G---8GB-256GB-STARWISH-PURPLE"
+    ]
+   },
+   "notes": [
+    "os: vivo.com/th 'OriginOS 7' based on Android 17; bnn only says Android 17",
+    "battery 7200 mAh: vivo.com/th lists single figure, typical/rated not distinguished",
+    "rear cameras 50 (main) + 50 (tele) + 8 (UW)"
+   ]
+  },
+  {
+   "Product_Code": "8806099235321",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 Ultra (12+256GB) Cream (5G)",
+   "Product_Group_ID": 2,
+   "specs": {
+    "product_code": "8806099235321",
+    "chipset": "Snapdragon 8 Elite Gen 5",
+    "ram_gb": 12,
+    "storage_gb": 256,
+    "display_size_inch": 8.0,
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_rate_hz": 120,
+    "main_camera_mp": 200,
+    "front_camera_mp": 10,
+    "battery_mah": 5000,
+    "charging_w": 45,
+    "network_5g": true,
+    "os": "One UI 9"
+   },
+   "sources": {
+    "specs": [
+     "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/samsung-smartphone/samsung-smartphone-galaxy-z-fold-8-ultra-12256gb-white-5g-8806099235321_dx9p41",
+     "https://www.bnn.in.th/en/p/samsung-smartphone-galaxy-z-fold-8-ultra-12512gb-violet-5g-8806099235376_zgemoj"
+    ]
+   },
+   "notes": [
+    "bnn URL slug says 'white' while product name says Cream; Product_Code matches",
+    "display_size = 8.0\" main (inner) screen; cover screen 6.5\"",
+    "front camera 10MP (inner) + 10MP cover camera",
+    "os: this bnn page says Android 17 only; One UI 9 taken from the sibling 512GB bnn page description (same model)",
+    "battery 5,000 mAh as listed by bnn (typical/rated not distinguished)"
+   ]
+  }
+ ],
+ "not_found": []
+}

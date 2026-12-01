@@ -1,0 +1,555 @@
+{
+    "items":  [
+                  {
+                      "Product_Code":  "4711636494007",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410347",
+                      "Tgfone_Price":  18999,
+                      "Tgfone_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5620/OPPO-Reno-16F-5G-8-256GB-Dream-Purple"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410200",
+                      "Tgfone_Price":  18999,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5621/OPPO-Reno-16F-5G-8-256GB-Twilight-Violet"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675411986",
+                      "Tgfone_Price":  21999,
+                      "Tgfone_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5624/OPPO-Reno-16-5G-8-256GB-Pop-White"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199274108243",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636545112",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636595667",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636566650",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235376",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fold8 Ultra 12/512GB only Cream/Graphite, no Violet Shadow"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636648752",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941764457263",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not found on TG Fone site search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941764457324",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not found on TG Fone site search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204546616",
+                      "Tgfone_Price":  24999,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5927/vivo-V80-5G-8-256GB-Starwish-Purple"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "9S7-262223-249",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235321",
+                      "Tgfone_Price":  69900,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5679/Samsung-Galaxy-Z-Fold-8-Ultra-12-256GB-Cream"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235444",
+                      "Tgfone_Price":  69900,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5678/Samsung-Galaxy-Z-Fold-8-Ultra-12-256GB-Graphite"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675405176",
+                      "Tgfone_Price":  31999,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5501/OPPO-Find-X9s-5G-12-256GB-Midnight-Grey"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942103195143",
+                      "Tgfone_Price":  18990,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5516/HUAWEI-MatePad-Mini-MCLAREN-W09E-WIFI-12-256GB-Green"
+                                  },
+                      "notes":  [
+                                    "colour TG=Green vs Spruce Green (only green variant)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412037",
+                      "Tgfone_Price":  24999,
+                      "Tgfone_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5625/OPPO-Reno-16-5G-12-256GB-Dream-Purple"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119774",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG has only GT 50 Pro 12/256GB Black Abyss; ours 12+512GB"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119798",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG has only GT 50 Pro 12/256GB Black Abyss; ours 12+512GB"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119811",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG has only GT 50 Pro 12/256GB Black Abyss; ours 12+512GB"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276133021",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276101686",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675411993",
+                      "Tgfone_Price":  21999,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5623/OPPO-Reno-16-5G-8-256GB-Twilight-Violet"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412013",
+                      "Tgfone_Price":  24999,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5627/OPPO-Reno-16-5G-12-256GB-Pop-White"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520894451",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not found on TG Fone site search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048501",
+                      "Tgfone_Price":  22999,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5458/Samsung-Galaxy-A57-5G-12-256G-Gray"
+                                  },
+                      "notes":  [
+                                    "colour TG=Gray vs Awesome Gray"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636163415",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881131",
+                      "Tgfone_Price":  58900,
+                      "Tgfone_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5409/Samsung-Galaxy-S26-Ultra-5G-12-512GB-AI-Phone-Black"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881629",
+                      "Tgfone_Price":  50900,
+                      "Tgfone_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5437/Samsung-Galaxy-S26-Ultra-5G-12-256GB-AI-Phone-Sky-Blue"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901613",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636399852",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474511447",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276246295",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "828132535951",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "828143141226",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520893607",
+                      "Tgfone_Price":  13999,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5541/HONOR-600-Lite-5G-8-256GB-Velvet-Black"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474923240",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520713",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520690",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412006",
+                      "Tgfone_Price":  21999,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5622/OPPO-Reno-16-5G-8-256GB-Dream-Purple"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048068",
+                      "Tgfone_Price":  22999,
+                      "Tgfone_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5459/Samsung-Galaxy-A57-5G-12-256G-Violet"
+                                  },
+                      "notes":  [
+                                    "colour TG=Violet vs Awesome Lilac (assumed same)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901729",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901668",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG Fone does not sell notebooks"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412020",
+                      "Tgfone_Price":  24999,
+                      "Tgfone_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5626/OPPO-Reno-16-5G-12-256GB-Twilight-Violet"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932169396974",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG has only OPPO A6s 8/128GB; ours 8+256GB -\u003e wrong variant"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932169396981",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "TG has only OPPO A6s 8/128GB; ours 8+256GB -\u003e wrong variant"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599255",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not found on TG Fone site search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599392",
+                      "Tgfone_Price":  null,
+                      "Tgfone_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not found on TG Fone site search"
+                                ]
+                  }
+              ],
+    "collected_at":  "2026-12-01T12:00:00+07:00"
+}

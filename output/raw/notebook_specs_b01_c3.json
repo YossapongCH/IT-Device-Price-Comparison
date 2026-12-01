@@ -1,0 +1,184 @@
+{
+  "collected_at": "2026-12-01T04:32:56+07:00",
+  "items": [
+    {
+      "Product_Code": "199274109318",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga Slim 7 14IPH11-83QM0010TA Luna Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199274109318",
+        "cpu": "Intel Core Ultra 7 355",
+        "ram_gb": 32,
+        "storage_gb": 1024,
+        "display_size_inch": 14.0,
+        "gpu": "Intel Graphics",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": 60,
+        "weight_kg": 1.14,
+        "battery_wh": 70
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/notebook/thin-light-notebook/lenovo-thin-light-notebook/lenovo-notebook-yoga-slim-7-14iph11-83qm0010ta-luna-grey-199274109318_dk7y9o",
+          "https://www.jib.co.th/web/product/readProduct/85161"
+        ]
+      },
+      "notes": ["BNN page has no resolution; display_resolution 1920x1200 (OLED WUXGA) from JIB page for same model 83QM0010TA"]
+    },
+    {
+      "Product_Code": "821844103494",
+      "Product_Name": "โน๊ตบุ๊ค HP HyperX OMEN 15-ga0093TX Black",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "821844103494",
+        "cpu": "Intel Core i9-14900HX",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 15.3,
+        "gpu": "NVIDIA GeForce RTX 5070 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2880x1800",
+        "refresh_rate_hz": 120,
+        "weight_kg": 2.21,
+        "battery_wh": 70
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/notebook/gaming-notebook/hp-gaming-notebook/hp-notebook-hyperx-omen-15-ga0093tx-black-a-821844103494_dynq52",
+          "https://www.jib.co.th/web/product/readProduct/85651"
+        ]
+      },
+      "notes": ["BNN page has a stray heading 'HP HyperX OMEN 15-gb0045AX'; title/SKU are 15-ga0093TX and all values cross-checked with JIB (Item# D81KPPA#AKL)"]
+    },
+    {
+      "Product_Code": "199276133427",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15AHP11-83Q70069TA Eclipse Black",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199276133427",
+        "cpu": "AMD Ryzen 7 250",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 15.3,
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2560x1600",
+        "refresh_rate_hz": 165,
+        "weight_kg": 1.87,
+        "battery_wh": 80
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/notebook/gaming-notebook/lenovo-gaming-notebook/lenovo-notebook-legion-5-15ahp11-83q70069ta-eclipse-black-a-199276133427_z7gmq1"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "Product_Code": "199276055408",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA Luna Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199276055408",
+        "cpu": "Intel Core Ultra 5 135H",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 16.0,
+        "gpu": "Intel Arc Graphics",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": 60,
+        "weight_kg": 1.82,
+        "battery_wh": 60
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/notebook/thin-light-notebook/lenovo-thin-light-notebook/lenovo-notebook-ideapad-slim-5i-16imh10-83v7007hta-luna-grey-199276055408_d2lwey",
+          "https://www.jib.co.th/web/product/readProduct/85648"
+        ]
+      },
+      "notes": ["weight: BNN 1.82 kg vs JIB 1.85 kg; used BNN value", "CPU Core Ultra 5 135H confirmed on both BNN and JIB (Meteor Lake on IMH10 model)"]
+    },
+    {
+      "Product_Code": "4711636670982",
+      "Product_Name": "โน๊ตบุ๊ค Asus TUF Gaming 16 FX610JM-TU036W Off Black",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636670982",
+        "cpu": "Intel Core i7-14650HX",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": 144,
+        "weight_kg": 2.2,
+        "battery_wh": 63
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/notebook/gaming-notebook/asus-gaming-notebook/asus-notebook-tuf-gaming-16-fx610jm-tu036w-off-black-4711636670982_d124jl",
+          "https://www.jib.co.th/web/product/readProduct/86509"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "Product_Code": "9S7-15Q342-059",
+      "Product_Name": "โน๊ตบุ๊ค MSI Cyborg 15 B2RWFKG-059TH Black",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "9S7-15Q342-059",
+        "cpu": "Intel Core 5 210H",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 15.6,
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1080",
+        "refresh_rate_hz": 144,
+        "weight_kg": 2.1,
+        "battery_wh": 55.2
+      },
+      "sources": {
+        "specs": [
+          "https://www.jib.co.th/web/product/readProduct/79032"
+        ]
+      },
+      "notes": ["No BNN page found for B2RWFKG-059TH (only 057TH/058TH variants); specs from JIB (Item# B2RWFKG-059TH). MSI TH store / Speedcom pages returned HTTP 429, not cross-checked"]
+    },
+    {
+      "Product_Code": "199276030160",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 7 16IAX10-83KY007LTA Glacier White",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199276030160",
+        "cpu": "Intel Core Ultra 9 290HX Plus",
+        "ram_gb": 32,
+        "storage_gb": 1024,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2560x1600",
+        "refresh_rate_hz": 240,
+        "weight_kg": 2.0,
+        "battery_wh": 84
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/lenovo-notebook-legion-7-16iax10-83ky007lta-glacier-white-199276030160_d48l64",
+          "https://www.jib.co.th/web/product/readProduct/85876"
+        ]
+      },
+      "notes": []
+    }
+  ],
+  "not_found": [
+    {
+      "Product_Code": "196388335244",
+      "reason": "Not a notebook: 'Microsoft Sig Flex KB+Pen SC Thai Black (8YU-00019)' is a keyboard + pen accessory for Surface Pro 11/13; has no CPU/RAM/storage/display, so notebook_specs cannot be filled (mis-grouped as Product_Group_ID 1)"
+    }
+  ]
+}

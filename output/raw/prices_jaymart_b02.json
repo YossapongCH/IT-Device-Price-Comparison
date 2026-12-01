@@ -1,0 +1,537 @@
+﻿{
+    "collected_at":  "2026-12-01T17:29:46+07:00",
+    "items":  [
+                  {
+                      "Product_Code":  "4711636494007",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410347",
+                      "Jaymart_Price":  18499,
+                      "Jaymart_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jaymart_Price":  "https://jaymartstore.com/products/3F1JQg6DUU857yljHycEv2YvCqS"
+                                  },
+                      "notes":  null
+                  },
+                  {
+                      "Product_Code":  "6942675410200",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart sells Reno16F 8/256 only in Dream Purple"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675411986",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart Reno16 8/256 page is Twilight Violet only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199274108243",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636545112",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636595667",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636566650",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235376",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Fold8 Ultra 12/512 not listed on Jaymart"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636648752",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941764457263",
+                      "Jaymart_Price":  9699,
+                      "Jaymart_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jaymart_Price":  "https://jaymartstore.com/products/realme-14-5g-512gb"
+                                  },
+                      "notes":  null
+                  },
+                  {
+                      "Product_Code":  "6941764457324",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart realme 14 12/512 page is Storm Titanium only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204546616",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart V80 8/256 page is Wander Green, not Starwish Purple"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "9S7-262223-249",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235321",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart Fold8 Ultra 12/256 page is Graphite only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235444",
+                      "Jaymart_Price":  69900,
+                      "Jaymart_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jaymart_Price":  "https://jaymartstore.com/products/3G72bk9GawLhzS5jVP8JRK7u9QJ"
+                                  },
+                      "notes":  null
+                  },
+                  {
+                      "Product_Code":  "6942675405176",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart Find X9s 12/256 page is Sunset Orange, not Midnight Gray"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942103195143",
+                      "Jaymart_Price":  15990,
+                      "Jaymart_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jaymart_Price":  "https://jaymartstore.com/products/3Cf97sCCXIwZyrsffGBOfdDXqZU"
+                                  },
+                      "notes":  "preorder"
+                  },
+                  {
+                      "Product_Code":  "6942675412037",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart Reno16 12/256 page is Twilight Violet only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119774",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart GT50 Pro 12/512 page is Red Blaze only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119798",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart GT50 Pro 12/512 page is Red Blaze only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119811",
+                      "Jaymart_Price":  19999,
+                      "Jaymart_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jaymart_Price":  "https://jaymartstore.com/products/3JcQav378HXGv6Dvc6lX8vej4TH"
+                                  },
+                      "notes":  null
+                  },
+                  {
+                      "Product_Code":  "199276133021",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276101686",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675411993",
+                      "Jaymart_Price":  21999,
+                      "Jaymart_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jaymart_Price":  "https://jaymartstore.com/products/3F1AUFXaikDiuvXMWHZzVKLLrPH"
+                                  },
+                      "notes":  null
+                  },
+                  {
+                      "Product_Code":  "6942675412013",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart Reno16 12/256 page is Twilight Violet only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520894451",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not listed on Jaymart brand page"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048501",
+                      "Jaymart_Price":  21999,
+                      "Jaymart_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jaymart_Price":  "https://jaymartstore.com/products/3AhmFsZMIrQeUowTXfi1ZlrgeoQ"
+                                  },
+                      "notes":  "preorder"
+                  },
+                  {
+                      "Product_Code":  "4711636163415",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881131",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart S26 Ultra 12/512 page is Sky Blue, not Black"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881629",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart S26 Ultra 12/256 page is Cobalt Violet, not Sky Blue (12/512 is Sky Blue)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901613",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636399852",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474511447",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276246295",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "828132535951",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "828143141226",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520893607",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart Honor 600 Lite 8/256 page is Desert Gold, not Velvet Black"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474923240",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520713",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520690",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412006",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart Reno16 8/256 page is Twilight Violet only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048068",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart A57 12/256 page is Gray only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901729",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901668",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "notebook model not on Jaymart brand listing"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412020",
+                      "Jaymart_Price":  23999,
+                      "Jaymart_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jaymart_Price":  "https://jaymartstore.com/products/3F1Cpxm1tsKaWrPhVP7rPoVd2Mh"
+                                  },
+                      "notes":  null
+                  },
+                  {
+                      "Product_Code":  "6932169396974",
+                      "Jaymart_Price":  13599,
+                      "Jaymart_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jaymart_Price":  "https://jaymartstore.com/products/3BNLrL77rlkLn2T2COx5qgSV2n9"
+                                  },
+                      "notes":  null
+                  },
+                  {
+                      "Product_Code":  "6932169396981",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "Jaymart A6s 8/256 page is Ice White only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599255",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not listed on Jaymart brand page"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599392",
+                      "Jaymart_Price":  null,
+                      "Jaymart_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not listed on Jaymart brand page"
+                                ]
+                  }
+              ]
+}

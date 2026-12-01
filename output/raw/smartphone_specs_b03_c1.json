@@ -1,0 +1,265 @@
+{
+  "collected_at": "2026-12-01T12:00:00+07:00",
+  "items": [
+    {
+      "Product_Code": "6932204521286",
+      "Product_Name": "สมาร์ทโฟน vivo V70 FE (12+256GB) Muse Purple (5G)",
+      "Brand": "VIVO",
+      "Model": "Vivo V70 FE (12+256GB) (5G) F+",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6932204521286",
+        "chipset": "Dimensity 7360 Turbo",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "display_size_inch": 6.83,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 200,
+        "front_camera_mp": 32,
+        "battery_mah": 7000,
+        "charging_w": 90,
+        "network_5g": true,
+        "os": "OriginOS 6"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/vivo-smartphone/vivo-smartphone-v70-fe-12256gb-muse-purple-5g-6932204521286_zwgk4p",
+          "https://www.vivo.com/th/products/param/v70-fe"
+        ]
+      },
+      "notes": [
+        "BNN product page (exact SKU) spec table; BNN lists OS as 'Android 16'",
+        "os OriginOS 6 (on Android 16) from vivo TH spec page"
+      ]
+    },
+    {
+      "Product_Code": "8806099234898",
+      "Product_Name": "สมาร์ทโฟน Samsung Galaxy Z Fold8 (12+256GB) Lavender (5G)",
+      "Brand": "SAMSUNG",
+      "Model": "Samsung Z Fold8 (12+256) (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "8806099234898",
+        "chipset": "Snapdragon 8 Elite Gen 5",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "display_size_inch": 7.6,
+        "display_type": "Dynamic AMOLED 2X",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 10,
+        "battery_mah": 4800,
+        "charging_w": 45,
+        "network_5g": true,
+        "os": "One UI 9"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/samsung-smartphone/samsung-smartphone-galaxy-z-fold-8-12256gb-light-violet-5g-8806099234898_zpxpkp",
+          "https://www.samsung.com/th/business/smartphones/galaxy-z/galaxy-z-fold8-lavender-512gb-sm-f971blvgthl/",
+          "https://www.samsung.com/mm/smartphones/galaxy-z-fold8/"
+        ]
+      },
+      "notes": [
+        "BNN product page (exact SKU): inner 7.6\" / cover 5.5\", 45W wired, OS 'Android 17'",
+        "os One UI 9 (Android 17): Samsung announced One UI 9 debuts on Galaxy Z Fold8 (seen via search excerpt); same convention as Fold8 Ultra",
+        "display size = inner screen"
+      ]
+    },
+    {
+      "Product_Code": "6932204521309",
+      "Product_Name": "สมาร์ทโฟน vivo V70 FE (12+256GB) Urban Silver (5G)",
+      "Brand": "VIVO",
+      "Model": "Vivo V70 FE (12+256GB) (5G) F+",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6932204521309",
+        "chipset": "Dimensity 7360 Turbo",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "display_size_inch": 6.83,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 200,
+        "front_camera_mp": 32,
+        "battery_mah": 7000,
+        "charging_w": 90,
+        "network_5g": true,
+        "os": "OriginOS 6"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/vivo-smartphone/vivo-smartphone-v70-fe-12256gb-urban-silver-5g-6932204521309_dn8og6",
+          "https://www.vivo.com/th/products/param/v70-fe"
+        ]
+      },
+      "notes": [
+        "BNN product page (exact SKU) spec table; BNN lists OS as 'Android 16'",
+        "os OriginOS 6 (on Android 16) from vivo TH spec page"
+      ]
+    },
+    {
+      "Product_Code": "6932204520661",
+      "Product_Name": "สมาร์ทโฟน vivo V70 FE (12+256GB) Ocean Blue (5G)",
+      "Brand": "VIVO",
+      "Model": "Vivo V70 FE (12+256GB) (5G) F+",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6932204520661",
+        "chipset": "Dimensity 7360 Turbo",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "display_size_inch": 6.83,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 200,
+        "front_camera_mp": 32,
+        "battery_mah": 7000,
+        "charging_w": 90,
+        "network_5g": true,
+        "os": "OriginOS 6"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/vivo-smartphone/vivo-smartphone-v70-fe-12256gb-ocean-blue-5g-6932204520661_zj1mv8",
+          "https://www.vivo.com/th/products/param/v70-fe"
+        ]
+      },
+      "notes": [
+        "BNN product page (exact SKU) spec table; BNN lists OS as 'Android 16'",
+        "os OriginOS 6 (on Android 16) from vivo TH spec page"
+      ]
+    },
+    {
+      "Product_Code": "6942675405282",
+      "Product_Name": "สมาร์ทโฟน OPPO Find X9 Ultra (12+512GB) Canyon Orange (5G)",
+      "Brand": "OPPO",
+      "Model": "Oppo Find X9 Ultra (12+512) (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942675405282",
+        "chipset": "Snapdragon 8 Elite Gen 5",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.82,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 144,
+        "main_camera_mp": 200,
+        "front_camera_mp": 50,
+        "battery_mah": 7050,
+        "charging_w": 100,
+        "network_5g": true,
+        "os": "ColorOS 16"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-find-x9-ultra-12512-canyon-orange-5g-6942675405282_zo7ymx"
+        ]
+      },
+      "notes": [
+        "BNN product page (exact SKU): 'Flexible AMOLED', max 144Hz, 100W SuperVOOC wired (50W wireless)",
+        "main_camera_mp 200: both wide and telephoto are 200MP"
+      ]
+    },
+    {
+      "Product_Code": "6942675408214",
+      "Product_Name": "สมาร์ทโฟน OPPO Find X9 Ultra (16+1TB) Canyon Orange (5G)",
+      "Brand": "OPPO",
+      "Model": "Oppo Find X9 Ultra (16+1TB) (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942675408214",
+        "chipset": "Snapdragon 8 Elite Gen 5",
+        "ram_gb": 16,
+        "storage_gb": 1024,
+        "display_size_inch": 6.82,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 144,
+        "main_camera_mp": 200,
+        "front_camera_mp": 50,
+        "battery_mah": 7050,
+        "charging_w": 100,
+        "network_5g": true,
+        "os": "ColorOS 16"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-find-x9-ultra-161tb-canyon-orange-5g-6942675408214_zo7ym0"
+        ]
+      },
+      "notes": [
+        "BNN product page (exact SKU): 'Flexible AMOLED', max 144Hz, 100W SuperVOOC wired (50W wireless)",
+        "main_camera_mp 200: both wide and telephoto are 200MP"
+      ]
+    },
+    {
+      "Product_Code": "6942675408207",
+      "Product_Name": "สมาร์ทโฟน OPPO Find X9 Ultra (16+1TB) Tundra Umber (5G)",
+      "Brand": "OPPO",
+      "Model": "Oppo Find X9 Ultra (16+1TB) (5G)",
+      "Product_Group_ID": 2,
+      "specs": {
+        "product_code": "6942675408207",
+        "chipset": "Snapdragon 8 Elite Gen 5",
+        "ram_gb": 16,
+        "storage_gb": 1024,
+        "display_size_inch": 6.82,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 144,
+        "main_camera_mp": 200,
+        "front_camera_mp": 50,
+        "battery_mah": 7050,
+        "charging_w": 100,
+        "network_5g": true,
+        "os": "ColorOS 16"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-find-x9-ultra-161tb-tundra-umber-5g-6942675408207_zgeyk5"
+        ]
+      },
+      "notes": [
+        "BNN product page (exact SKU): 'Flexible AMOLED', max 144Hz, 100W SuperVOOC wired (50W wireless)",
+        "main_camera_mp 200: both wide and telephoto are 200MP"
+      ]
+    },
+    {
+      "Product_Code": "195951413846",
+      "Product_Name": "Apple iPhone 18 Pro Max 2TB Burgundy",
+      "Brand": "APPLE",
+      "Model": "iPhone 18 Pro Max",
+      "Product_Group_ID": 3,
+      "specs": {
+        "product_code": "195951413846",
+        "chipset": "Apple A20 Pro",
+        "ram_gb": 12,
+        "storage_gb": 2048,
+        "display_size_inch": 6.9,
+        "display_type": "OLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 48,
+        "front_camera_mp": 18,
+        "battery_mah": 5391,
+        "charging_w": 60,
+        "network_5g": true,
+        "os": "iOS 27"
+      },
+      "sources": {
+        "specs": [
+          "https://www.studio7thailand.com/th/p/apple-iphone-series/iphone-18-pro/apple-iphone-18-pro-max-2tb-burgundy-195951413846_dx91m1",
+          "https://www.apple.com/th/iphone-18-pro/specs/",
+          "https://www.macrumors.com/2026/09/10/iphone-18-pro-max-battery-capacities-ram/",
+          "https://en.wikipedia.org/wiki/IPhone_18_Pro"
+        ]
+      },
+      "notes": [
+        "BNN page for this exact 2TB Burgundy SKU not found via search; Studio7 page (exact SKU) + Apple TH specs used",
+        "RAM 12GB and battery not published by Apple: from MacRumors / Wikipedia",
+        "battery 5391 = nano-SIM model (Apple TH lists Nano-SIM + eSIM; MacRumors: eSIM-only markets do not include Thailand); eSIM-only is 5567",
+        "charging_w 60 = Apple's stated adapter wattage (50% in ~15 min with 60W or higher); Apple publishes no max wattage"
+      ]
+    }
+  ],
+  "not_found": []
+}

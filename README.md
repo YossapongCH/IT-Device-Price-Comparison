@@ -6,18 +6,37 @@
 ## ระบบทำงานยังไง
 
 ```
-คุณพิมพ์สั่ง: "เก็บราคา notebook จาก Banana IT 5 รุ่น"
+คุณพิมพ์สั่ง: "/collect-prices" + รายการสินค้า (product_id + ชื่อ) + mode (specs / prices / all)
         │
         ▼
 Skill: collect-prices  (คุมขั้นตอนทั้งหมด)
         │
-        ├─► Agent 1: price-collector   เปิดเว็บ → ดึง spec + ราคา → output/raw/*.json
+        ├─► Agent 1: price-collector   หา spec + ราคา 5 ร้าน (Advice, JIB, IT City, Jaymart, TG Phone)
+        │                              → output/raw/*.json
         │
-        ├─► Agent 2: data-validator    ตรวจความครบ → output/reports/*_report.json
-        │        └─ ไม่ผ่าน → ตีกลับให้ Agent 1 หาใหม่ วนจนกว่าจะถูก (เกิน 5 รอบจะถามผู้ใช้ก่อน)
+        ├─► Agent 2: data-validator    ตรวจครบ/รูปแบบ/สมเหตุสมผล/ตรงหน้าเว็บ → output/reports/*_report.json
+        │        └─ ไม่ผ่าน → ตีกลับให้ Agent 1 หาใหม่ สูงสุด 3 รอบ (ไม่ผ่านจริง → unresolved)
         │
-        └─► Agent 3: db-loader         บันทึกรุ่นที่ผ่าน → output/products.xlsx
+        └─► Agent 3: db-loader         บันทึกสินค้าที่ผ่าน → output/it_devices.db (+ it_devices.xlsx)
 ```
+
+### ตารางในฐานข้อมูล
+```
+IT_Device_List (product_id, ชื่อ, แบรนด์, รุ่น, ราคา 5 ร้าน, Group_id)
+   ├── notebook_specs   (Group_id = "1")
+   └── smartphone_specs (Group_id = "2")
+```
+รายละเอียดทุกคอลัมน์อยู่ใน `schema.md`
+
+### ไฟล์อ้างอิง (`reference/`)
+| ไฟล์ | ใช้ทำอะไร |
+|---|---|
+| `cpu_benchmark.csv` | คะแนน CPU (PassMark, ถึงปี 2022) ใช้สะกดชื่อ `cpu` ให้ตรงกับ `cpuName` และดู `cpuMark` |
+| `smartphones.csv` | spec มือถือ (ตลาดอินเดีย ~2023) ใช้อ้างอิงชื่อชิป |
+| `cpu_r23.csv` | คะแนน Cinebench R23 ของ CPU (Kaggle + เติมรุ่นใหม่) จับคู่กับ `notebook_specs.cpu` ผ่านคอลัมน์ `map_name` |
+| `smartphone_cpu_stats.csv` | คะแนน Geekbench / AnTuTu ของชิปมือถือ (Kaggle + เติมรุ่นใหม่) จับคู่กับ `smartphone_specs.chipset` ผ่าน `map_name` |
+
+ทุกแถวในไฟล์คะแนนมีคอลัมน์ `source` (ลิงก์ที่มา) และ `note` ถ้าเป็นข้อมูลที่เติมเอง ต้องดู `geekbench_version` / `antutu_version` ก่อนเทียบคะแนน เพราะคนละเวอร์ชันเทียบกันตรง ๆ ไม่ได้
 
 ## ไฟล์แต่ละตัวคืออะไร
 
@@ -28,8 +47,10 @@ Skill: collect-prices  (คุมขั้นตอนทั้งหมด)
 | `.claude/agents/price-collector.md` | **Agent 1** บทบาท + วิธีเก็บข้อมูล | ปรับวิธีหาข้อมูล |
 | `.claude/agents/data-validator.md` | **Agent 2** เกณฑ์ตรวจ | ปรับเกณฑ์ เช่น ช่วงราคา |
 | `.claude/agents/db-loader.md` | **Agent 3** สั่งรันสคริปต์บันทึก | เปลี่ยนที่เก็บข้อมูล |
-| `scripts/save_to_excel.py` | สคริปต์บันทึกลง Excel (ส่วนเดียวที่เป็นโค้ด) | เพิ่มช่องใน schema แล้วต้องเพิ่มคอลัมน์ตรงนี้ด้วย |
-| `output/products.xlsx` | **ผลลัพธ์** ชีต notebook / smartphone / price_history | ไม่ต้องแก้ เปิดดูได้เลย |
+| `scripts/save_to_db.py` | สคริปต์บันทึกลงฐานข้อมูล SQLite + ส่งออก Excel | เพิ่มช่องใน schema แล้วต้องเพิ่มคอลัมน์ตรงนี้ด้วย |
+| `output/it_devices.db` | **ผลลัพธ์** ฐานข้อมูล 3 ตาราง | ไม่ต้องแก้ |
+| `output/it_devices.xlsx` | สำเนาฐานข้อมูลสำหรับเปิดดูใน Excel (1 ชีตต่อ 1 ตาราง) | ไม่ต้องแก้ เปิดดูได้เลย |
+| `scripts/save_to_excel.py`, `output/products.xlsx` | ระบบเดิม (ก่อนเปลี่ยนเป็น 3 ตาราง) | เก็บไว้ดูเฉย ๆ |
 
 ### ส่วนหัวของไฟล์ agent
 ```
@@ -47,10 +68,9 @@ model: sonnet                 ← โมเดลที่ใช้ (haiku ป�
 1. เปิด **Claude Code** แล้วเลือกโฟลเดอร์ `price-agent` นี้
    (skill และ agent จะใช้ได้เฉพาะเมื่อเปิดโฟลเดอร์นี้)
 2. พิมพ์สั่ง เช่น
-   - `/collect-prices`
-   - `เก็บราคา notebook จาก Banana IT 5 รุ่น`
-   - `เก็บราคา smartphone จาก Studio 7 10 รุ่น`
-3. ดูผลที่ `output/products.xlsx` (ปิดไฟล์ Excel ก่อนรันทุกครั้ง ไม่งั้นบันทึกไม่ได้)
+   - `/collect-prices mode specs หมวด notebook รายการ: 199276055408 Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA`
+   - `/collect-prices mode prices หมวด smartphone รายการ: (วางรายการ product_id + ชื่อ)`
+3. ดูผลที่ `output/it_devices.xlsx` (ปิดไฟล์ Excel ก่อนรันทุกครั้ง ไม่งั้น Excel ไม่อัปเดต)
 
 **ต้องมี:** Python และ `pip install openpyxl`
 

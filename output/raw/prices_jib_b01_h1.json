@@ -1,0 +1,32 @@
+{
+  "collected_at": "2026-12-01T00:00:00+07:00",
+  "shop": "JIB",
+  "column": "Jib_Price",
+  "items": [
+    { "Product_Code": "6942711307822", "Jib_Price": null, "sources": {}, "notes": ["not_found: no Huawei Pura products on jib.co.th (searched 'Pura 90', 'PURA', 'HUAWEI')"] },
+    { "Product_Code": "199276134370", "Jib_Price": 84990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85841/1352"}, "notes": ["matched by Product_Name code 83LT009CTA; Model column says 83LT002YTA (not checked)"] },
+    { "Product_Code": "199275064630", "Jib_Price": 33490, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85640/1820"}, "notes": [] },
+    { "Product_Code": "199274168933", "Jib_Price": null, "sources": {}, "notes": ["variant_missing: 83TC0020TA not listed; JIB has 83TC0021TA/83TC0050TA/83TC0051TA only"] },
+    { "Product_Code": "199276663108", "Jib_Price": 69990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/87823/1352"}, "notes": [] },
+    { "Product_Code": "199276028372", "Jib_Price": 47990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85681/158"}, "notes": [] },
+    { "Product_Code": "4711636520683", "Jib_Price": 189990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85192/1341"}, "notes": ["JIB colour name: Eclipse Gray"] },
+    { "Product_Code": "4711636520362", "Jib_Price": 139990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85195/1341"}, "notes": ["JIB colour name: Eclipse Gray"] },
+    { "Product_Code": "4711636509060", "Jib_Price": 235990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85199/1341"}, "notes": [] },
+    { "Product_Code": "4711636219952", "Jib_Price": null, "sources": {}, "notes": ["variant_missing: PM3606CKA-MB0263WS not listed; JIB has PM3606CKA-MB0300WS only"] },
+    { "Product_Code": "4711636530651", "Jib_Price": 31990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/86576/2602"}, "notes": [] },
+    { "Product_Code": "4711636535243", "Jib_Price": 149990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85116/1341"}, "notes": [] },
+    { "Product_Code": "4711377486040", "Jib_Price": 234990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/88273/1822"}, "notes": [] },
+    { "Product_Code": "4711081468981", "Jib_Price": null, "sources": {}, "notes": ["not_found: no UX363 results on jib.co.th"] },
+    { "Product_Code": "8806099235369", "Jib_Price": null, "sources": {}, "notes": ["variant_missing: JIB lists Z Fold 8 Ultra 12GB/512GB and 16GB/1TB only (no 12GB/256GB)"] },
+    { "Product_Code": "6942675411931", "Jib_Price": null, "sources": {}, "notes": ["variant_missing: JIB lists Reno16 5G 8/256 and 12/256 only (no 12GB/512GB)"] },
+    { "Product_Code": "199276663566", "Jib_Price": 69990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/86966/1352"}, "notes": [] },
+    { "Product_Code": "821844723029", "Jib_Price": null, "sources": {}, "notes": ["not_found: 16-am2067TX not listed (searched 'am2067TX', 'OMEN 16')"] },
+    { "Product_Code": "199276028396", "Jib_Price": 77990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/87174/1820"}, "notes": [] },
+    { "Product_Code": "196388335244", "Jib_Price": null, "sources": {}, "notes": ["not_found: 8YU-00019 / Signature Flex keyboard not listed"] },
+    { "Product_Code": "199274109318", "Jib_Price": null, "sources": {}, "notes": ["variant_missing: 83QM0010TA not listed; JIB has 83QM004NTA/83QM004PTA/83QM000YTA only"] },
+    { "Product_Code": "821844103494", "Jib_Price": 74990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85651/1343"}, "notes": ["out_of_stock"] },
+    { "Product_Code": "199276133427", "Jib_Price": 66990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/86478/1352"}, "notes": ["out_of_stock"] },
+    { "Product_Code": "199276055408", "Jib_Price": 34990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/85648/1820"}, "notes": ["out_of_stock"] },
+    { "Product_Code": "4711636670982", "Jib_Price": 59990, "sources": {"Jib_Price": "https://www.jib.co.th/web/product/readProduct/86509/1341"}, "notes": [] }
+  ]
+}

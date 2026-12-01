@@ -1,0 +1,258 @@
+{
+    "collected_at":  "2026-12-01",
+    "shop":  "tgfone.com",
+    "batch":  "batch_01",
+    "chunk":  "prices_h1",
+    "items":  [
+                  {
+                      "Product_Code":  "6942711307822",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: tgfone search \u0027Pura\u0027 / \u0027Pura 90s\u0027 lists only Pura 90s Pro (non-Max) and Pura 80 Ultra; no Pura 90s Pro Max"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276134370",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199275064630",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199274168933",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276663108",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276028372",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520683",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520362",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636509060",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636219952",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636530651",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636535243",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711377486040",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711081468981",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235369",
+                      "Tgfone_Price":  69900,
+                      "sources":  {
+                                      "Tgfone_Price":  "https://www.tgfone.com/product/detail/5680/"
+                                  },
+                      "notes":  [
+                                    "Page title \u0027Samsung Galaxy Z Fold 8 Ultra (12/256GB) : Violet shadow\u0027; product code on page = 8806099235369 (exact match)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675411931",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "variant_missing: tgfone search \u0027Reno\u0027 lists Reno 16 5G Twilight Violet only as 8/256GB (21,499) and 12/256GB (23,999); no 12/512GB"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276663566",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "821844723029",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276028396",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "196388335244",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199274109318",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "821844103494",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276133427",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276055408",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636670982",
+                      "Tgfone_Price":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: TG Fone has no notebook category (Product_Group_ID=1); not searched"
+                                ]
+                  }
+              ]
+}

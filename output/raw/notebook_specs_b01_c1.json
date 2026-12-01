@@ -1,0 +1,166 @@
+{
+  "collected_at": "2026-12-01T00:54:12+07:00",
+  "items": [
+    {
+      "Product_Code": "199276134370",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo Legion Pro 5 16ADR10-83LT009CTA Eclipse Black",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199276134370",
+        "cpu": "AMD Ryzen 7 8745HX",
+        "ram_gb": 32,
+        "storage_gb": 1024,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2560x1600",
+        "refresh_rate_hz": 165,
+        "weight_kg": 2.3,
+        "battery_wh": 80
+      },
+      "sources": { "specs": ["https://www.bnn.in.th/th/p/notebook/gaming-notebook/lenovo-gaming-notebook/lenovo-notebook-legion-pro-5-16adr10-83lt009cta-eclipse-black-a-199276134370_dm5vmx"] },
+      "notes": ["Fact Table Model = 83LT002YTA but Product_Name/Product_Code = 83LT009CTA; specs taken from the 83LT009CTA page matching Product_Code"]
+    },
+    {
+      "Product_Code": "199275064630",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 15IWC11-83RR003VTA Luna Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199275064630",
+        "cpu": "Intel Core 7 350",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 15.3,
+        "gpu": "Intel Graphics",
+        "storage_type": "SSD M.2 2242 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": 60,
+        "weight_kg": 1.59,
+        "battery_wh": 50
+      },
+      "sources": { "specs": ["https://www.bnn.in.th/th/p/notebook/thin-light-notebook/lenovo-thin-light-notebook/lenovo-notebook-ideapad-slim-3-15iwc11-83rr003vta-luna-grey-199275064630_dx98o1"] },
+      "notes": ["cpu not in reference/cpu_benchmark.csv; spelled per page"]
+    },
+    {
+      "Product_Code": "199274168933",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga 7 2-in-1 14IPH11-83TC0020TA Luna Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199274168933",
+        "cpu": "Intel Core Ultra 5 325",
+        "ram_gb": 24,
+        "storage_gb": 1024,
+        "display_size_inch": 14.0,
+        "gpu": "Intel Graphics",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2880x1800",
+        "refresh_rate_hz": 120,
+        "weight_kg": 1.38,
+        "battery_wh": 70
+      },
+      "sources": { "specs": ["https://www.bnn.in.th/th/p/lenovo-notebook-yoga-7-2-in-1-14iph11-83tc0020ta-luna-grey-199274168933_d12wx5"] },
+      "notes": ["Touch screen; cpu not in reference/cpu_benchmark.csv; spelled per page"]
+    },
+    {
+      "Product_Code": "199276663108",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15IAX11-83VK004BTA Eclipse Black",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199276663108",
+        "cpu": "Intel Core Ultra 7 251HX",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 15.3,
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop",
+        "storage_type": "SSD M.2 2242 PCIe 4.0 NVMe",
+        "display_resolution": "2560x1600",
+        "refresh_rate_hz": 165,
+        "weight_kg": 1.87,
+        "battery_wh": 80
+      },
+      "sources": { "specs": ["https://www.bnn.in.th/en/p/notebook/gaming-notebook/lenovo-gaming-notebook/lenovo-notebook-legion-5-15iax11-83vk004bta-eclipse-black-199276663108_r01oqn"] },
+      "notes": ["cpu not in reference/cpu_benchmark.csv; spelled per page"]
+    },
+    {
+      "Product_Code": "199276028372",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga 7 2-in-1 14IPH11-83TC0051TA Luna Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199276028372",
+        "cpu": "Intel Core Ultra 5 322",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 14.0,
+        "gpu": "Intel Graphics",
+        "storage_type": "SSD M.2 2242 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": 60,
+        "weight_kg": 1.38,
+        "battery_wh": 70
+      },
+      "sources": { "specs": ["https://www.bnn.in.th/th/p/notebook/2-in-1-notebook/lenovo-2-in-1-notebook/lenovo-notebook-yoga-7-2-in-1-14iph11-83tc0051ta-luna-grey-199276028372_r64ylv"] },
+      "notes": ["Touch screen; cpu not in reference/cpu_benchmark.csv; spelled per page"]
+    },
+    {
+      "Product_Code": "4711636520683",
+      "Product_Name": "โน๊ตบุ๊ค Asus ROG Zephyrus G16 GU606AX-TB082WA Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636520683",
+        "cpu": "Intel Core Ultra 9 386H",
+        "ram_gb": 64,
+        "storage_gb": 1024,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5090 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2560x1600",
+        "refresh_rate_hz": 240,
+        "weight_kg": 1.95,
+        "battery_wh": 90
+      },
+      "sources": { "specs": ["https://www.jib.co.th/web/product/readProduct/85192"] },
+      "notes": ["No bnn.in.th page found for this Product_Code; specs from JIB page for GU606AX-TB082WA (Eclipse Gray). OLED display. cpu not in reference/cpu_benchmark.csv"]
+    },
+    {
+      "Product_Code": "4711636520362",
+      "Product_Name": "โน๊ตบุ๊ค Asus ROG Zephyrus G16 GU606AR-TB056WA Gray",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636520362",
+        "cpu": "Intel Core Ultra 9 386H",
+        "ram_gb": 32,
+        "storage_gb": 1024,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2560x1600",
+        "refresh_rate_hz": 240,
+        "weight_kg": 1.95,
+        "battery_wh": 90
+      },
+      "sources": { "specs": ["https://www.bnn.in.th/th/p/notebook/gaming-notebook/asus-gaming-notebook/asus-notebook-rog-zephyrus-g16-gu606ar-tb056wa-gray-4711636520362_d12q9q"] },
+      "notes": ["OLED display. cpu not in reference/cpu_benchmark.csv"]
+    },
+    {
+      "Product_Code": "4711636509060",
+      "Product_Name": "โน๊ตบุ๊ค Asus ROG Zephyrus Duo 16 GX651AX-SR006WA Stellar Grey",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636509060",
+        "cpu": "Intel Core Ultra 9 386H",
+        "ram_gb": 64,
+        "storage_gb": 2048,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5090 Laptop",
+        "storage_type": "SSD M.2 PCIe 5.0 NVMe",
+        "display_resolution": "2880x1800",
+        "refresh_rate_hz": 120,
+        "weight_kg": 2.82,
+        "battery_wh": 90
+      },
+      "sources": { "specs": ["https://www.jib.co.th/web/product/readProduct/85199"] },
+      "notes": ["No bnn.in.th page found for this Product_Code; specs from JIB page for GX651AX-SR006WA. Dual-screen model; values are for the main 16-inch 3K OLED panel. cpu not in reference/cpu_benchmark.csv"]
+    }
+  ],
+  "not_found": []
+}

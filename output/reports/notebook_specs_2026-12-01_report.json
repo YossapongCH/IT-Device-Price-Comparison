@@ -1,0 +1,24 @@
+{
+  "data_file": "output/raw/notebook_specs_2026-12-01.json",
+  "checked_at": "2026-12-01T00:34:36+07:00",
+  "round": 2,
+  "passed": ["199274295318", "821844723197", "196388720286", "4711636662949"],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "Round 1: 4 items checked. 2 passed (199274295318, 821844723197) and 2 failed: 196388720286 (battery_wh 54 from notebookcheck, a non-shop/non-manufacturer source) and 4711636662949 (weight_kg disagrees between BNN 1.63 and JIB 1.95).",
+    "Round 2: rechecked only the 2 items that failed in round 1, and both now pass. 196388720286: battery_wh set to null and the notebookcheck URL removed. microsoft.com/en-th/surface/devices/surface-laptop states runtime only (up to 20 h), which confirms there is no Wh figure. 4711636662949: weight_kg set to 1.95, which matches the asus.com/th ProArt P16 H7606 techspec (H7606WX / RTX 5090 = 1.95 kg) and JIB."
+  ],
+  "warnings": [
+    "196388720286: battery_wh is null (nullable field). No shop or manufacturer page states a Wh figure; there is only 4755 mAh (nominal).",
+    "4711636662949: the asus.com techspec page does not label each spec column with its model; H7606WX = 1.95 kg was matched by column order and the RTX 5090 GPU. It also confirms 120Hz, 3840x2400 and 90Wh. The BNN page's 1.63 kg is wrong.",
+    "199274295318: display_size_inch 15.3 accepted. The BNN spec table and intro both say 15.3. The description heading's '15.6 นิ้ว' sits next to 'Full HD', which also contradicts the spec table (2560x1600), so it looks like leftover template text. The PSREF spec sheet (PDF / product page) could not be read.",
+    "199274295318: storage_type 'SSD M.2 PCIe 4.0 NVMe'. BNN says only '1TB SSD M.2'. PCIe 4.0 NVMe could not be verified.",
+    "199274295318, 821844723197: cpu 'AMD Ryzen AI 9 465' is not in reference/cpu_benchmark.csv (newer than the file).",
+    "4711636662949: cpu 'AMD Ryzen AI 9 HX 370' is not in reference/cpu_benchmark.csv.",
+    "196388720286: cpu 'Qualcomm Snapdragon X2 Plus' is not in reference/cpu_benchmark.csv. Shop and Microsoft pages give only 'Snapdragon X2 Plus (10-core)' with no exact chip code.",
+    "196388720286: the product name says 'M10' but the pages list a Snapdragon X2 Plus. The name comes from the master file and must not be edited.",
+    "821844723197: storage_type has no PCIe generation on the page. That is acceptable for a nullable field.",
+    "Round 2 page budget: 2 of 10 pages used."
+  ]
+}

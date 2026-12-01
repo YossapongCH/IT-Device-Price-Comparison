@@ -1,0 +1,356 @@
+{
+    "collected_at":  "2026-12-01T11:55:56+07:00",
+    "items":  [
+                  {
+                      "Product_Code":  "199274295318",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/83697/NOTEBOOK--โน้ตบุ๊ค--LENOVO-LEGION-5-15AGP11-83Q6001MTA---ECLIPSE-BLACK"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "821844723197",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85656/NOTEBOOK--โน้ตบุ๊ค--HP-HYPERX-OMEN-16-AP1022AX---BLACK"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "196388720286",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85878/1821/NOTEBOOK--โน้ตบุ๊ค--MICROSOFT-SURFACE-LAPTOP-13-8-INCH-M10-16GB-512GB---PLATINUM"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235291",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86598/10/SMARTPHONE--สมาร์ทโฟน--SAMSUNG-GALAXY-Z-FOLD-8-ULTRA---12GB-512GB-CREAM"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636662949",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86448/1816/NOTEBOOK--โน้ตบุ๊ค--ASUS-PROART-P16-H7606WX-SE912WA---NANO-BLACK"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276134370",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85841/1352"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199275064630",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85640/1820"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276663108",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/87823/1352"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276028372",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85681/158"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520683",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85192/1341"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520362",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85195/1341"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636509060",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85199/1341"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636530651",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86576/2602"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636535243",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85116/1341"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711377486040",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/88273/1822"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276663566",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86966/1352"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276028396",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/87174/1820"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "821844103494",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85651/1343"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276133427",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86478/1352"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276055408",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85648/1820"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636670982",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86509/1341"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "9S7-15Q342-059",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/79032/1344"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276030160",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85876/1352"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199274108250",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/83323/1820"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636487689",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/84713/1341"
+                                  },
+                      "notes":  [
+                                    "price_now 58990",
+                                    "page shows color JAEGER GRAY (model code FA608UP-QT024W matches)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942103165825",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/88745/1167"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099423865",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/88734/14"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410637",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/87511/9"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410606",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/87509/9"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410217",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86508/9"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636399845",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/83039/121"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474993595",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85259/1815"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520720",
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/84708/1341"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636637466",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86255/1341"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "195950643992",
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/80294/3129/Apple-iPhone-17-256GB---Mist-Blue"
+                                  },
+                      "notes":  [
+                                    "out_of_stock (สินค้าหมดชั่วคราว)"
+                                ]
+                  }
+              ]
+}

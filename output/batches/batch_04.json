@@ -1,0 +1,471 @@
+{
+ "batch": 4,
+ "items": [
+  {
+   "Product_Code": "195950639704",
+   "Product_Name": "Apple iPhone 17 Pro Max 512GB Cosmic Orange",
+   "Model": "iPhone 17 Pro Max",
+   "Brand": "APPLE",
+   "Product_Group_ID": 3,
+   "Studio7_Price_exists": true
+  },
+  {
+   "Product_Code": "9S7-26U221-047",
+   "Product_Name": "โน๊ตบุ๊ค MSI Modern 16S AI+ G3MG-047TH Platinum Gray",
+   "Model": "Modern 16S AI+ G3MG-047TH",
+   "Brand": "MSI",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "195950644999",
+   "Product_Name": "Apple iPhone 17 512GB Mist Blue",
+   "Model": "iPhone 17",
+   "Brand": "APPLE",
+   "Product_Group_ID": 3,
+   "Studio7_Price_exists": true
+  },
+  {
+   "Product_Code": "4711636388801",
+   "Product_Name": "โน๊ตบุ๊ค Asus S14 Vivobook S3407CA-OLED521WA Gray",
+   "Model": "90NB16J2-M00AR0",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636591713",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook 15 X1504MA-BQ7093WA Blue",
+   "Model": "90NB17I1-M00100",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276628077",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad 5 2-in-1 14APH11-83UJ002KTA Luna Gray",
+   "Model": "83UJ002KTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199274168872",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 16IPH11-83US001XTA Luna Gray",
+   "Model": "83US001XTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "195950645392",
+   "Product_Name": "Apple iPhone 17 512GB Sage",
+   "Model": "iPhone 17",
+   "Brand": "APPLE",
+   "Product_Group_ID": 3,
+   "Studio7_Price_exists": true
+  },
+  {
+   "Product_Code": "4711474915160",
+   "Product_Name": "โน๊ตบุ๊ค Acer Swift Go 14 AI SFG14-75-78NT Blue",
+   "Model": "NX.JM1ST.003",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199273557783",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 16IPH11-83US0002TA Luna Gray",
+   "Model": "83US0002TA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "828132258560",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 16IWC11-83RS005LTA Luna Gray",
+   "Model": "83RS005LTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6939093025994",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi Note 17 (6+256GB) Black (5G)",
+   "Model": "Xiaomi Redmi Note 17 (6+256) (5G) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199275064579",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 14IWC11-83RQ0011TA Luna Gray",
+   "Model": "83RQ0011TA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6939093004630",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน Xiaomi Redmi Note 17 Pro Max (8+256GB) Black (5G)",
+   "Model": "Xiaomi Redmi Note 17 Pro Max (8+256) (5G) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199271877449",
+   "Product_Name": "แท็บเล็ต Lenovo Idea Tab Plus ZAG70716TH Wi-Fi (8+128GB) Luna Gray",
+   "Model": "Tablet Idea Tab Plus Wi-Fi (8+128GB)",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6939093012239",
+   "Product_Name": "สมาร์ทโฟน Xiaomi Redmi Note 17 Pro Max (8+256GB) Cloud Blush (5G)",
+   "Model": "Xiaomi Redmi Note 17 Pro Max (8+256) (5G) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636591706",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook S16 S3607QA-GREEN055WA Green",
+   "Model": "90NB16C4-M00860",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199275064708",
+   "Product_Name": "โน๊ตบุ๊ค LENOVO IdeaPad Slim 3 16IWC11-83RS000XTA Luna Gray",
+   "Model": "83RS000XTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942675400522",
+   "Product_Name": "สมาร์ทโฟน OPPO A6c (4+128GB) Feather White",
+   "Model": "Oppo A6c (4+128)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "195951031361",
+   "Product_Name": "Apple iPhone 17e 512GB White",
+   "Model": "iPhone 17e",
+   "Brand": "APPLE",
+   "Product_Group_ID": 3,
+   "Studio7_Price_exists": true
+  },
+  {
+   "Product_Code": "6942675400515",
+   "Product_Name": "สมาร์ทโฟน OPPO A6c (4+128GB) Stone Brown",
+   "Model": "Oppo A6c (4+128)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "DX13260C5081",
+   "Product_Name": "โน๊ตบุ๊ค Dell XPS 13 DX13260C5081 Sky Blue",
+   "Model": "DX13260C5081",
+   "Brand": "DELL",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636682954",
+   "Product_Name": "โน๊ตบุ๊ค Asus Vivobook X1504VA-SILVER5039WA Cool Silver",
+   "Model": "X1504VA-SILVER5039WA",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711721218327",
+   "Product_Name": "โน๊ตบุ๊ค Acer Gaming Aspire 7 A715-59G-589P Black",
+   "Model": "NH.DXUST.003",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099047948",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy A57 (12+512GB) Awesome Lilac 5G",
+   "Model": "Samsung A57 (12+512) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199275064647",
+   "Product_Name": "โน๊ตบุ๊ค LENOVO IdeaPad Slim 3 15IWC11-83RR003WTA Luna Gray",
+   "Model": "83RR003WTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276029744",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 3 15AMN8-82XQ01MPTA Gray",
+   "Model": "82XQ01MPTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764478848",
+   "Product_Name": "สมาร์ทโฟน Realme C85 (8+256GB) Parrot Purple (5G)",
+   "Model": "Realme C85 (8+256) (5G) F+",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6902176165559",
+   "Product_Name": "สมาร์ทโฟน ZTE Nubia Neo 5 (8+128GB) Silver (5G)",
+   "Model": "ZTE Nubia Neo 5 (8+128GB) (5G) F+",
+   "Brand": "ZTE",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932169397193",
+   "Product_Name": "สมาร์ทโฟน OPPO A6s (8+128GB) Ice White (5G)",
+   "Model": "Oppo A6s (8+128) (5G)",
+   "Brand": "OPPO",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4894947114342",
+   "Product_Name": "สมาร์ทโฟน Infinix Note 60 Pro (8+256GB) Mist Titanium (5G)",
+   "Model": "Infinix Note 60 Pro (8+256) (5G) F+",
+   "Brand": "INFINIX",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "195949822698",
+   "Product_Name": "Apple iPhone 16 128GB Teal",
+   "Model": "iPhone 16",
+   "Brand": "APPLE",
+   "Product_Group_ID": 3,
+   "Studio7_Price_exists": true
+  },
+  {
+   "Product_Code": "6941764478206",
+   "Product_Name": "แท็บเล็ต Realme Pad 3 Wi-Fi (8+256GB) Space Gray",
+   "Model": "Realme Tablet Pad 3 Wi-Fi (8+256) F+",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806097709732",
+   "Product_Name": "แท็บเล็ต Samsung Galaxy Tab S11 5G (12+128GB) Silver",
+   "Model": "Samsung S11 (12+128) (Spen) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942103123030",
+   "Product_Name": "แท็บเล็ต Huawei MatePad 11.5 S Wi-Fi PaperMatte (8+256) Gray (HMS)",
+   "Model": "Huawei MatePad 11.5S PaperMatte (8+256)",
+   "Brand": "HUAWEI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932554497859",
+   "Product_Name": "สมาร์ทโฟน Xiaomi 17T Pro (12+256GB) Deep Blue (5G)",
+   "Model": "Xiaomi 17T Pro (12+256GB) (5G) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932554447434",
+   "Product_Name": "สมาร์ทโฟน Xiaomi 17T Pro (12+512GB) Black (5G)",
+   "Model": "Xiaomi 17T Pro (12+512GB) (5G) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "821844450239",
+   "Product_Name": "โน๊ตบุ๊ค HP 15-fc0841AU Silver",
+   "Model": "D88SMPA#AKL",
+   "Brand": "HP",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "8806099048426",
+   "Product_Name": "สมาร์ทโฟน Samsung Galaxy A57 (12+512GB) Awesome Gray 5G",
+   "Model": "Samsung A57 (12+512) (5G)",
+   "Brand": "SAMSUNG",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711474905352",
+   "Product_Name": "โน๊ตบุ๊ค ACER Aspire Lite AL16-71P-506A Silver",
+   "Model": "NX.DRSS.T001",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6932554498405",
+   "Product_Name": "🔥ราคาดีที่สุด🔥สมาร์ทโฟน Xiaomi 17T Pro (12+512GB) Deep Blue (5G)",
+   "Model": "Xiaomi 17T Pro (12+512GB) (5G) F+",
+   "Brand": "XIAOMI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199274108267",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo IdeaPad Slim 5 16IPH11-83S6001HTA Luna Gray",
+   "Model": "83S6001HTA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711721220061",
+   "Product_Name": "โน๊ตบุ๊ค Acer Aspire Lite 14 AL14-48P-R2D1 Silver",
+   "Model": "NX.X15ST.001",
+   "Brand": "ACER",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "195949822513",
+   "Product_Name": "Apple iPhone 16 128GB Ultramarine",
+   "Model": "iPhone 16",
+   "Brand": "APPLE",
+   "Product_Group_ID": 3,
+   "Studio7_Price_exists": true
+  },
+  {
+   "Product_Code": "9S7-265343-064",
+   "Product_Name": "โน๊ตบุ๊ค MSI Crosshair 16 HX E14WGK-064TH Black",
+   "Model": "E14WGK-064TH",
+   "Brand": "MSI",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "4711636584166",
+   "Product_Name": "โน๊ตบุ๊ค Asus ROG Strix G16 G615LP-TS286W Volt Green",
+   "Model": "G615LP-TS286W",
+   "Brand": "ASUS",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6941764489295",
+   "Product_Name": "สมาร์ทโฟน Realme C100 (6+128GB) Blooming Purple (5G)",
+   "Model": "Realme C100 (6+128) (5G)",
+   "Brand": "REALME",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "199276028556",
+   "Product_Name": "โน๊ตบุ๊ค Lenovo Yoga Slim 7 14AGP110-83QS0046TA Tidal Teal",
+   "Model": "83QS0046TA",
+   "Brand": "LENOVO",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "6942103103926",
+   "Product_Name": "แท็บเล็ต Huawei MatePad 11.5 Wi-Fi (6+128) Midnight Grey",
+   "Model": "Huawei MatePad 11.5 Wi-Fi (8+128)",
+   "Brand": "HUAWEI",
+   "Product_Group_ID": 2,
+   "Studio7_Price_exists": false
+  },
+  {
+   "Product_Code": "826581192619",
+   "Product_Name": "โน๊ตบุ๊ค HP 15-fd1616TU Silver",
+   "Model": "DK3W3PA#AKL",
+   "Brand": "HP",
+   "Product_Group_ID": 1,
+   "Studio7_Price_exists": false
+  }
+ ],
+ "chunks": {
+  "specs_nb1": [
+   "9S7-26U221-047",
+   "4711636388801",
+   "4711636591713",
+   "199276628077",
+   "199274168872",
+   "4711474915160",
+   "199273557783",
+   "828132258560"
+  ],
+  "specs_nb2": [
+   "199275064579",
+   "4711636591706",
+   "199275064708",
+   "DX13260C5081",
+   "4711636682954",
+   "4711721218327",
+   "199275064647",
+   "199276029744"
+  ],
+  "specs_nb3": [
+   "821844450239",
+   "4711474905352",
+   "199274108267",
+   "4711721220061",
+   "9S7-265343-064",
+   "4711636584166",
+   "199276028556",
+   "826581192619"
+  ],
+  "specs_ph1": [
+   "195950639704",
+   "195950644999",
+   "195950645392",
+   "6939093025994",
+   "6939093004630",
+   "199271877449",
+   "6939093012239",
+   "6942675400522"
+  ],
+  "specs_ph2": [
+   "195951031361",
+   "6942675400515",
+   "8806099047948",
+   "6941764478848",
+   "6902176165559",
+   "6932169397193",
+   "4894947114342",
+   "195949822698"
+  ],
+  "specs_ph3": [
+   "6941764478206",
+   "8806097709732",
+   "6942103123030",
+   "6932554497859",
+   "6932554447434",
+   "8806099048426",
+   "6932554498405",
+   "195949822513"
+  ],
+  "specs_ph4": [
+   "6941764489295",
+   "6942103103926"
+  ]
+ }
+}

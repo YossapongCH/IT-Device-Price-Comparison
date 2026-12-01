@@ -1,0 +1,278 @@
+{
+    "collected_at":  "2026-12-01T13:00:00+07:00",
+    "items":  [
+                  {
+                      "Product_Code":  "195951419473",
+                      "Product_Name":  "Apple iPhone 18 Pro 2TB Silver",
+                      "Brand":  "APPLE",
+                      "Model":  "iPhone 18 Pro",
+                      "Group_id":  3,
+                      "Product_Group_ID":  3,
+                      "specs":  {
+                                    "product_code":  "195951419473",
+                                    "chipset":  "Apple A20 Pro",
+                                    "ram_gb":  12,
+                                    "storage_gb":  2048,
+                                    "display_size_inch":  6.3,
+                                    "display_type":  "OLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  48,
+                                    "front_camera_mp":  18,
+                                    "battery_mah":  4056,
+                                    "charging_w":  60,
+                                    "network_5g":  true,
+                                    "os":  "iOS 27"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.studio7thailand.com/th/p/apple-iphone-series/iphone-18-pro/apple-iphone-18-pro-2tb-silver-195951419473_zj1p8v",
+                                                    "https://www.apple.com/th/iphone-18-pro/specs/",
+                                                    "https://www.macrumors.com/2026/09/10/iphone-18-pro-max-battery-capacities-ram/"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN page for this 2TB Silver SKU not found via search; Studio7 page (exact SKU) + Apple TH specs used",
+                                    "RAM 12GB and battery not published by Apple: from MacRumors; battery 4056 = nano-SIM (SIM tray) model, Thailand is nano-SIM + eSIM",
+                                    "charging_w 60 = Apple\u0027s stated adapter wattage (60W or higher); Apple publishes no max wattage"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520874491",
+                      "Product_Name":  "แท็บเล็ต Honor Pad 10 LTE (8+256GB) Gray",
+                      "Brand":  "HONOR",
+                      "Model":  "Honor Pad 10 LTE (8+256GB)",
+                      "Group_id":  2,
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6936520874491",
+                                    "chipset":  "Snapdragon 7 Gen 3",
+                                    "ram_gb":  8,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  12.1,
+                                    "display_type":  "TFT LCD",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  8,
+                                    "front_camera_mp":  8,
+                                    "battery_mah":  10100,
+                                    "charging_w":  35,
+                                    "network_5g":  true,
+                                    "os":  "MagicOS 9"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/en/p/honor-tablet-pad-10-lte-8256gb-grey-6936520874491_dk7evg",
+                                                    "https://www.advice.co.th/nescen-n001/product/productdetail/A0173708",
+                                                    "https://www.sanook.com/hitech/1617151/",
+                                                    "https://www.notebookcheck.net/Honor-Pad-10-launched-12-1-inch-screen-Snapdragon-7-Gen-3-and-a-10-100mAh-battery.1024155.0.html"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "charging_w 35 = device max (Sanook TH launch article, Notebookcheck); BNN lists \u0027HONOR SuperCharge Charger 50W\u0027 which describes the charger",
+                                    "display_type TFT LCD from Sanook; OS version MagicOS 9.0 (Android 15) from Advice/Sanook (BNN says only \u0027MagicOS\u0027)",
+                                    "network_5g true: BNN and Advice list 5G NR bands although the model name says LTE"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "195950641103",
+                      "Product_Name":  "Apple iPhone 17 Pro Max 2TB Deep Blue",
+                      "Brand":  "APPLE",
+                      "Model":  "iPhone 17 Pro Max",
+                      "Group_id":  3,
+                      "Product_Group_ID":  3,
+                      "specs":  {
+                                    "product_code":  "195950641103",
+                                    "chipset":  "Apple A19 Pro",
+                                    "ram_gb":  12,
+                                    "storage_gb":  2048,
+                                    "display_size_inch":  6.9,
+                                    "display_type":  "OLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  48,
+                                    "front_camera_mp":  18,
+                                    "battery_mah":  4823,
+                                    "charging_w":  40,
+                                    "network_5g":  true,
+                                    "os":  "iOS 26"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.studio7thailand.com/th/p/apple-iphone-series/iphone-17-pro-series/apple-iphone-17-pro-max-2tb-deep-blue-195950641103_dx9n51",
+                                                    "https://support.apple.com/en-hk/125091",
+                                                    "https://www.macrumors.com/2026/09/10/iphone-18-pro-max-battery-capacities-ram/",
+                                                    "https://www.macrumors.com/2025/09/10/iphone-17-pro-iphone-air-specs-battery-ram/"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN page for this 2TB SKU not found via search; Studio7 page (exact SKU) used, display type/refresh/5G/charging from Apple support specs (HK, nano-SIM + eSIM model)",
+                                    "battery 4823 = nano-SIM (SIM tray) model, quoted in MacRumors 2026-09-10 article (5088 is eSIM-only); RAM 12GB from MacRumors",
+                                    "charging_w 40 = Apple\u0027s stated adapter wattage (50% in 20 min with 40W or higher); Apple publishes no max wattage"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "195950640908",
+                      "Product_Name":  "Apple iPhone 17 Pro Max 2TB Cosmic Orange",
+                      "Brand":  "APPLE",
+                      "Model":  "iPhone 17 Pro Max",
+                      "Group_id":  3,
+                      "Product_Group_ID":  3,
+                      "specs":  {
+                                    "product_code":  "195950640908",
+                                    "chipset":  "Apple A19 Pro",
+                                    "ram_gb":  12,
+                                    "storage_gb":  2048,
+                                    "display_size_inch":  6.9,
+                                    "display_type":  "OLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  48,
+                                    "front_camera_mp":  18,
+                                    "battery_mah":  4823,
+                                    "charging_w":  40,
+                                    "network_5g":  true,
+                                    "os":  "iOS 26"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.studio7thailand.com/th/p/apple-iphone-series/iphone-17-pro-series/apple-iphone-17-pro-max-2tb-cosmic-orange-195950640908_d12lm5",
+                                                    "https://support.apple.com/en-hk/125091",
+                                                    "https://www.macrumors.com/2026/09/10/iphone-18-pro-max-battery-capacities-ram/",
+                                                    "https://www.macrumors.com/2025/09/10/iphone-17-pro-iphone-air-specs-battery-ram/"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN page for this 2TB SKU not found via search; Studio7 page (exact SKU) used, display type/refresh/5G/charging from Apple support specs (HK, nano-SIM + eSIM model)",
+                                    "battery 4823 = nano-SIM (SIM tray) model, quoted in MacRumors 2026-09-10 article (5088 is eSIM-only); RAM 12GB from MacRumors",
+                                    "charging_w 40 = Apple\u0027s stated adapter wattage (50% in 20 min with 40W or higher); Apple publishes no max wattage"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204547231",
+                      "Product_Name":  "สมาร์ทโฟน vivo V80 Lite (6+256GB) Emerald Green 5G",
+                      "Brand":  "VIVO",
+                      "Model":  "Vivo V80 Lite (6+256GB) (5G) F+",
+                      "Group_id":  2,
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6932204547231",
+                                    "chipset":  "Dimensity 7300 Energy",
+                                    "ram_gb":  6,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.83,
+                                    "display_type":  "AMOLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  32,
+                                    "battery_mah":  10000,
+                                    "charging_w":  44,
+                                    "network_5g":  true,
+                                    "os":  "OriginOS 6"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/vivo-smartphone/vivo-smartphone-v80-lite-6256gb-emerald-green-5g-f-6932204547231_dx91n0",
+                                                    "https://www.tgfone.com/product/detail/5889/vivo-V80-lite-5G-6-256GB-Emerald-Green"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU); BNN writes chip \u0027Dimensity 7300e\u0027, written as project canonical \u0027Dimensity 7300 Energy\u0027"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204547255",
+                      "Product_Name":  "สมาร์ทโฟน vivo V80 Lite (6+256GB) Dawn Black 5G",
+                      "Brand":  "VIVO",
+                      "Model":  "Vivo V80 Lite (6+256GB) (5G) F+",
+                      "Group_id":  2,
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6932204547255",
+                                    "chipset":  "Dimensity 7300 Energy",
+                                    "ram_gb":  6,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.83,
+                                    "display_type":  "AMOLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  32,
+                                    "battery_mah":  10000,
+                                    "charging_w":  44,
+                                    "network_5g":  true,
+                                    "os":  "OriginOS 6"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/th/p/vivo-smartphone-v80-lite-6256gb-dawn-black-5g-f-6932204547255_d487x2"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU); BNN writes chip \u0027Dimensity 7300e\u0027, written as project canonical \u0027Dimensity 7300 Energy\u0027"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932554426231",
+                      "Product_Name":  "สมาร์ทโฟน Xiaomi 17T (12+512GB) Black (5G)",
+                      "Brand":  "XIAOMI",
+                      "Model":  "Xiaomi 17T (12+512GB) (5G) F+",
+                      "Group_id":  2,
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6932554426231",
+                                    "chipset":  "Dimensity 8500 Ultra",
+                                    "ram_gb":  12,
+                                    "storage_gb":  512,
+                                    "display_size_inch":  6.59,
+                                    "display_type":  "POLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  32,
+                                    "battery_mah":  6500,
+                                    "charging_w":  67,
+                                    "network_5g":  true,
+                                    "os":  "HyperOS 3"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/xiaomi-smartphone/xiaomi-smartphone-17t-12512-black-5g-6932554426231_dx9mwe"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU)",
+                                    "display_type as BNN (\u0027CrystalRes POLED\u0027); search snippets of mi.com say AMOLED, mi.com returned 403 so not verified"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932554426163",
+                      "Product_Name":  "🔥ราคาดีที่สุด🔥สมาร์ทโฟน Xiaomi 17T (12+512GB) Opal White (5G)",
+                      "Brand":  "XIAOMI",
+                      "Model":  "Xiaomi 17T (12+512GB) (5G) F+",
+                      "Group_id":  2,
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6932554426163",
+                                    "chipset":  "Dimensity 8500 Ultra",
+                                    "ram_gb":  12,
+                                    "storage_gb":  512,
+                                    "display_size_inch":  6.59,
+                                    "display_type":  "POLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  32,
+                                    "battery_mah":  6500,
+                                    "charging_w":  67,
+                                    "network_5g":  true,
+                                    "os":  "HyperOS 3"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/xiaomi-smartphone/xiaomi-smartphone-17t-12512-opal-white-5g-6932554426163_r01pvy"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU)",
+                                    "display_type as BNN (\u0027CrystalRes POLED\u0027); search snippets of mi.com say AMOLED, mi.com returned 403 so not verified"
+                                ]
+                  }
+              ],
+    "not_found":  [
+
+                  ]
+}

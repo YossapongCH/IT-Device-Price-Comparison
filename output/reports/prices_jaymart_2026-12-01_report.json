@@ -1,0 +1,27 @@
+{
+  "data_file": "output/raw/prices_jaymart_2026-12-01.json",
+  "checked_at": "2026-12-01T00:49:46+07:00",
+  "round": 2,
+  "passed": [
+    "199274295318",
+    "821844723197",
+    "196388720286",
+    "4711636662949",
+    "5103250021WH",
+    "8806099235291",
+    "6932554484187",
+    "6942711313915",
+    "195950643992",
+    "195949822872"
+  ],
+  "failed": [],
+  "unresolved": [],
+  "history": [
+    "รอบ 1: ไม่ผ่าน 1 สินค้า (195950643992 iPhone 17 256GB Mist Blue มีราคา 34,900 บนเว็บ แต่ใส่ null)",
+    "รอบ 2: ผ่านทั้ง 10 สินค้า (195950643992 แก้เป็น 34900 + out_of_stock ตรงหน้าเว็บ; notes fetch_blocked ถูกแทนด้วยเหตุผลจริง)"
+  ],
+  "warnings": [
+    "195950643992 re-verified in browser: https://jaymartstore.com/products/32XLYxTCZ1toDAkRktWfHEsKcKF 'Apple iPhone 17 256GB', colour มิสต์บลู SKU 1010029611000241 price 34900 stock 0 (page shows ฿34,900, sold out). Correct with out_of_stock note.",
+    "New not_found / variant_missing notes on the other 9 items are consistent with round-1 browser spot-checks (legion/proart/find n5/matepad air = 0 results; omen only old models; xiaomi 17 only 17T/17T Pro; iphone 16 only 16e; fold8 ultra only 12/256GB)."
+  ]
+}

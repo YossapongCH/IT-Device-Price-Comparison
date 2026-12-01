@@ -1,0 +1,16 @@
+{
+  "data_file": "output/raw/smartphone_specs_b02_c4.json",
+  "checked_at": "2026-12-01T13:00:00+07:00",
+  "round": 1,
+  "passed": ["6942675412020", "6932169396974", "6932169396981", "8806090599255", "8806090599392"],
+  "failed": [],
+  "unresolved": [],
+  "history": ["รอบ 1: ผ่านทั้ง 5 สินค้า"],
+  "warnings": [
+    "Note 20 Ultra: charging 25W ถูกต้อง (PhoneScoop launch specs; 45W เป็นของ Note 10+) ; battery 4500, 108MP/10MP ตรง",
+    "Note 20 Ultra chipset Exynos 990: PhoneScoop (รุ่น US) ระบุ Snapdragon 865+ ส่วนรุ่นไทย 5G ใช้ Exynos 990 ตาม bnn Thai จึงยอมรับ; os 'Android 10' ตรงรูปแบบ (ตอนเปิดตัวมากับ One UI 2.5 — ตระกูลอื่นของ Samsung ในชุดนี้ใช้ One UI; ผ่านเพราะ schema ไม่บังคับ)",
+    "Note 20 Ultra รายการ Mystic Black อ้าง source เป็นหน้า bnn ของสี Bronze (รุ่นเดียวกัน) และ PhoneScoop (ไม่ใช่โดเมนผู้ผลิต)",
+    "OPPO A6s: oppo.com/th ยืนยัน Dimensity 6300, 6.75in LCD 120Hz, 7000mAh, 80W, front 16MP, ColorOS 15; display_type 'LCD' ไม่ตรงตัวอย่าง 'IPS LCD' แต่เว็บไม่ระบุ IPS",
+    "Reno16 12+256 Twilight Violet: oppo.com/th ยืนยันทุกค่า"
+  ]
+}

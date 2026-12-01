@@ -1,0 +1,13 @@
+{
+  "collected_at": "2026-12-01T12:05:08+07:00",
+  "items": [
+    {"Product_Code": "8806099235369", "Jaymart_Stock_Availability": "Y", "sources": {"Jaymart_Price": "https://jaymartstore.com/products/3G72bk9GawLhzS5jVP8JRK7u9QJ"}, "notes": ["variant Violet Shadow stock 44 (page data)"]},
+    {"Product_Code": "6942675411931", "Jaymart_Stock_Availability": "Y", "sources": {"Jaymart_Price": "https://jaymartstore.com/products/3Gq97nAMbsAWClySuUdz8Ky9eGD"}, "notes": ["variant Twilight Violet stock 1 (page data)"]},
+    {"Product_Code": "6942675421114", "Jaymart_Stock_Availability": "N", "sources": {"Jaymart_Price": "https://jaymartstore.com/products/3KfS9b4VsCvNOlTDZMdxQ8flGjE"}, "notes": ["out_of_stock", "variant Glow Coral stock 0 (page data)"]},
+    {"Product_Code": "6932204547705", "Jaymart_Stock_Availability": "Y", "sources": {"Jaymart_Price": "https://jaymartstore.com/products/3IA3Qz19R7TWsXqRsUK70ycPvqF"}, "notes": ["variant Dune Brown stock 6 (page data)"]},
+    {"Product_Code": "6942675410637", "Jaymart_Stock_Availability": "Y", "sources": {"Jaymart_Price": "https://jaymartstore.com/products/3F1Ht8BC1icxMgA0811o0pLRmpm"}, "notes": ["variant Twilight Violet stock 22 (page data)"]},
+    {"Product_Code": "6942675410606", "Jaymart_Stock_Availability": "Y", "sources": {"Jaymart_Price": "https://jaymartstore.com/products/3F1Ht8BC1icxMgA0811o0pLRmpm"}, "notes": ["variant Dream Purple stock 121 (page data)"]},
+    {"Product_Code": "6942675410217", "Jaymart_Stock_Availability": "Y", "sources": {"Jaymart_Price": "https://jaymartstore.com/products/3F1JQg6DUU857yljHycEv2YvCqS"}, "notes": ["variant Pop White stock 338 (page data)"]},
+    {"Product_Code": "195950643992", "Jaymart_Stock_Availability": "N", "sources": {"Jaymart_Price": "https://jaymartstore.com/products/32XLYxTCZ1toDAkRktWfHEsKcKF"}, "notes": ["out_of_stock", "variant มิสต์บลู (Mist Blue) stock 0 (page data)"]}
+  ]
+}

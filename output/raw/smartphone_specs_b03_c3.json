@@ -1,0 +1,262 @@
+{
+    "collected_at":  "2026-12-01T22:13:56+07:00",
+    "items":  [
+                  {
+                      "Product_Code":  "6932554424510",
+                      "Product_Name":  "🔥ราคาดีที่สุด🔥สมาร์ทโฟน Xiaomi 17T (12+512GB) Violet (5G)",
+                      "Brand":  "XIAOMI",
+                      "Model":  "Xiaomi 17T (12+512GB) (5G) F+",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6932554424510",
+                                    "chipset":  "Dimensity 8500 Ultra",
+                                    "ram_gb":  12,
+                                    "storage_gb":  512,
+                                    "display_size_inch":  6.59,
+                                    "display_type":  "POLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  32,
+                                    "battery_mah":  6500,
+                                    "charging_w":  67,
+                                    "network_5g":  true,
+                                    "os":  "HyperOS 3"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/xiaomi-smartphone/xiaomi-smartphone-17t-12512-violet-5g-6932554424510_z7gwx0"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6939093021422",
+                      "Product_Name":  "สมาร์ทโฟน Xiaomi Redmi Note 17 (8+256GB) Celestial Purple (5G)",
+                      "Brand":  "XIAOMI",
+                      "Model":  "Xiaomi Redmi Note 17 (8+256) (5G) F+",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6939093021422",
+                                    "chipset":  "Snapdragon 4 Gen 4",
+                                    "ram_gb":  8,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.99,
+                                    "display_type":  "AMOLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  16,
+                                    "battery_mah":  7700,
+                                    "charging_w":  45,
+                                    "network_5g":  true,
+                                    "os":  "HyperOS 3"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/xiaomi-smartphone/xiaomi-smartphone-redmi-note-17-8256-celestial-purple-5g-f-6939093021422_rqnmn2",
+                                                    "https://www.mi.com/za/product/redmi-note-17-5g/specs/"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU); BNN lists OS \u0027Android 16\u0027",
+                                    "os HyperOS 3 from mi.com regional spec page (seen via search excerpt)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119781",
+                      "Product_Name":  "สมาร์ทโฟน Infinix GT 50 Pro (12+256GB) Silver Glacier 5G",
+                      "Brand":  "INFINIX",
+                      "Model":  "Infinix Gt 50 Pro (12+256) (5G) F+",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "4894947119781",
+                                    "chipset":  "Dimensity 8400 Ultimate",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.78,
+                                    "display_type":  "AMOLED",
+                                    "refresh_rate_hz":  144,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  13,
+                                    "battery_mah":  6500,
+                                    "charging_w":  45,
+                                    "network_5g":  true,
+                                    "os":  "XOS 16"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/infinix-smartphone/infinix-smartphone-gt-50-pro-12256-silver-glacier-5g-4894947119781_z9mnqg",
+                                                    "https://www.gsmarena.com/infinix_gt_50_pro_5g-14497.php"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU); BNN lists OS \u0027Android 16\u0027",
+                                    "os XOS 16 from GSMArena (seen via search excerpt)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119767",
+                      "Product_Name":  "สมาร์ทโฟน Infinix GT 50 Pro (12+256GB) Black Abyss 5G",
+                      "Brand":  "INFINIX",
+                      "Model":  "Infinix Gt 50 Pro (12+256) (5G) F+",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "4894947119767",
+                                    "chipset":  "Dimensity 8400 Ultimate",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.78,
+                                    "display_type":  "AMOLED",
+                                    "refresh_rate_hz":  144,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  13,
+                                    "battery_mah":  6500,
+                                    "charging_w":  45,
+                                    "network_5g":  true,
+                                    "os":  "XOS 16"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/infinix-smartphone/infinix-smartphone-gt-50-pro-12256-black-abyss-5g-4894947119767_zgeylq",
+                                                    "https://www.gsmarena.com/infinix_gt_50_pro_5g-14497.php"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU); BNN lists OS \u0027Android 16\u0027",
+                                    "os XOS 16 from GSMArena (seen via search excerpt)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942103180859",
+                      "Product_Name":  "แท็บเล็ต Huawei MatePad 11.5 S 2026 Wi-Fi PaperMatte (12+256GB) Space Gray",
+                      "Brand":  "HUAWEI",
+                      "Model":  "Huawei MatePad 11.5 S Wi-Fi (12+256) 2026",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6942103180859",
+                                    "chipset":  "Kirin T92C",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  11.5,
+                                    "display_type":  "LCD",
+                                    "refresh_rate_hz":  144,
+                                    "main_camera_mp":  13,
+                                    "front_camera_mp":  8,
+                                    "battery_mah":  8800,
+                                    "charging_w":  40,
+                                    "network_5g":  false,
+                                    "os":  "HarmonyOS 4.3"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/en/p/huawei-matepad-115-s-wi-fi-papermatte-12256-space-gray-2026-hms-6942103180859_dn8v3e",
+                                                    "https://consumer.huawei.com/th/tablets/matepad-11-5-s-2026/specs/"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU): LCD 2800x1840, 8800 mAh, Wi-Fi only, OS \u0027HarmonyOS\u0027 without version",
+                                    "refresh 144Hz and os HarmonyOS 4.3 from Huawei TH spec page",
+                                    "charging_w 40 = Huawei TH stated max wired; BNN lists 22.5W (in-box charger)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520898947",
+                      "Product_Name":  "สมาร์ทโฟน Honor 600 Pro (12+512GB) Orange (5G)",
+                      "Brand":  "HONOR",
+                      "Model":  "Honor 600 Pro (12+512GB) (5G) F+",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6936520898947",
+                                    "chipset":  "Snapdragon 8 Elite",
+                                    "ram_gb":  12,
+                                    "storage_gb":  512,
+                                    "display_size_inch":  6.57,
+                                    "display_type":  "AMOLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  200,
+                                    "front_camera_mp":  50,
+                                    "battery_mah":  7000,
+                                    "charging_w":  80,
+                                    "network_5g":  true,
+                                    "os":  "MagicOS 10"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/th/p/honor-smartphone-600-pro-12512gb-orange-6936520898947_d48w8e",
+                                                    "https://www.honor.com/global/phones/comparison/"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU); BNN lists OS \u0027Android 16\u0027",
+                                    "os MagicOS 10 from HONOR comparison page (seen via search excerpt)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942103181160",
+                      "Product_Name":  "แท็บเล็ต Huawei MatePad 11.5 S 2026 Wi-Fi PaperMatte (12+256GB) Green",
+                      "Brand":  "HUAWEI",
+                      "Model":  "Huawei MatePad 11.5 S Wi-Fi (12+256) 2026",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6942103181160",
+                                    "chipset":  "Kirin T92C",
+                                    "ram_gb":  12,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  11.5,
+                                    "display_type":  "LCD",
+                                    "refresh_rate_hz":  144,
+                                    "main_camera_mp":  13,
+                                    "front_camera_mp":  8,
+                                    "battery_mah":  8800,
+                                    "charging_w":  40,
+                                    "network_5g":  false,
+                                    "os":  "HarmonyOS 4.3"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/en/p/tablet-and-accessories/tablet/huawei-tablet/huawei-matepad-115-s-wi-fi-papermatte-12256-green-2026-hms-6942103181160_d5oeox",
+                                                    "https://consumer.huawei.com/th/tablets/matepad-11-5-s-2026/specs/"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU): LCD 2800x1840, 8800 mAh, Wi-Fi only, OS \u0027HarmonyOS\u0027 without version",
+                                    "refresh 144Hz and os HarmonyOS 4.3 from Huawei TH spec page",
+                                    "charging_w 40 = Huawei TH stated max wired; BNN lists 22.5W (in-box charger)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675417391",
+                      "Product_Name":  "สมาร์ทโฟน OPPO A7 Pro Max (8+256) Surfing Blue 5G",
+                      "Brand":  "OPPO",
+                      "Model":  "OPPO A7 Pro Max (8+256) (5G)",
+                      "Product_Group_ID":  2,
+                      "specs":  {
+                                    "product_code":  "6942675417391",
+                                    "chipset":  "Snapdragon 4 Gen 5",
+                                    "ram_gb":  8,
+                                    "storage_gb":  256,
+                                    "display_size_inch":  6.78,
+                                    "display_type":  "AMOLED",
+                                    "refresh_rate_hz":  120,
+                                    "main_camera_mp":  50,
+                                    "front_camera_mp":  50,
+                                    "battery_mah":  10000,
+                                    "charging_w":  80,
+                                    "network_5g":  true,
+                                    "os":  "ColorOS 16"
+                                },
+                      "sources":  {
+                                      "specs":  [
+                                                    "https://www.bnn.in.th/en/p/smartphone-and-accessories/smartphone/oppo-smartphone/oppo-smartphone-a7-pro-max-8256-surfing-blue-5g-f-6942675417391_zewpg6"
+                                                ]
+                                  },
+                      "notes":  [
+                                    "BNN product page (exact SKU)"
+                                ]
+                  }
+              ],
+    "not_found":  [
+
+                  ]
+}

@@ -1,0 +1,17 @@
+{
+  "data_file": "output/raw/smartphone_specs_b03_c3.json",
+  "checked_at": "2026-12-01T22:17:00+07:00",
+  "round": 1,
+  "passed": ["6932554424510", "6939093021422", "4894947119781", "4894947119767", "6942103180859", "6936520898947", "6942103181160", "6942675417391"],
+  "failed": [],
+  "unresolved": [],
+  "history": ["รอบ 1: ผ่าน 8 ไม่ผ่าน 0 (os 3 รุ่นยังยืนยันจากหน้าเว็บไม่ได้ ดู warnings)"],
+  "warnings": [
+    "6939093021422: os 'HyperOS 3' ยังไม่ได้ยืนยัน - https://www.mi.com/za/product/redmi-note-17-5g/specs/ ตอบ HTTP 403; มีแค่ search excerpt (ช่อง nullable ไม่พบหลักฐานว่าผิด)",
+    "4894947119781, 4894947119767: os 'XOS 16' ยังไม่ได้ยืนยัน - gsmarena redirect ไป tollbit (ไม่ได้ตาม), infinixmobility redirect ไป th. subdomain แต่ครบโควตา 10 หน้า; สะกดตรงกับ Infinix ใน batch 02",
+    "6936520898947: os 'MagicOS 10' ยังไม่ได้ยืนยัน - https://www.honor.com/global/phones/comparison/ ไม่แสดงข้อมูล 600 Pro (หน้าถูกตัด) และ /honor-600-pro/spec/ ไม่มีค่าในเนื้อหา (โหลดด้วย JavaScript); สะกดตรงกับ Honor อื่นในโปรเจกต์",
+    "6942103180859: charging_w 40, refresh 144, HarmonyOS 4.3, แบต 8800, กล้อง 13/8 ยืนยันจาก https://consumer.huawei.com/th/tablets/matepad-11-5-s-2026/specs/ ; BNN ระบุ 'USB Type-C 22.5 W' และไม่ระบุ refresh; ใช้ 40 ถูกต้องตาม schema (ชาร์จสายสูงสุด); chipset Kirin T92C ตรง BNN",
+    "6942103181160: ค่าเหมือน Space Gray ใช้หน้า Huawei เดียวกัน ไม่ได้เปิดหน้า BNN สีเขียว",
+    "Xiaomi 17T Violet และ OPPO A7 Pro Max: ไม่ได้เปิดหน้าเว็บ (จำกัด 10 หน้า)"
+  ]
+}

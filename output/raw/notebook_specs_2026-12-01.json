@@ -1,0 +1,119 @@
+{
+  "collected_at": "2026-12-01T12:00:00+07:00",
+  "items": [
+    {
+      "Product_Code": "199274295318",
+      "Product_Name": "โน๊ตบุ๊ค Lenovo Legion 5 15AGP11-83Q6001MTA Black",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "199274295318",
+        "cpu": "AMD Ryzen AI 9 465",
+        "ram_gb": 16,
+        "storage_gb": 1024,
+        "display_size_inch": 15.3,
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2560x1600",
+        "refresh_rate_hz": 165,
+        "weight_kg": 1.87,
+        "battery_wh": 80
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/lenovo-notebook-legion-5-15agp11-83q6001mta-black-a-199274295318_zge4xq",
+          "https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_15AGP11/Legion_5_15AGP11_Spec.PDF"
+        ]
+      },
+      "notes": [
+        "BNN spec table says 15.3 inch; Thai description text says 15.6 (inconsistent). 15AGP11 platform is 15.3-inch per PSREF/search results, used 15.3.",
+        "CPU 'AMD Ryzen AI 9 465' not present in reference/cpu_benchmark.csv; named per page."
+      ]
+    },
+    {
+      "Product_Code": "821844723197",
+      "Product_Name": "โน๊ตบุ๊ค HP HyperX OMEN 16-ap1022AX Black",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "821844723197",
+        "cpu": "AMD Ryzen AI 9 465",
+        "ram_gb": 24,
+        "storage_gb": 1024,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5070 Laptop",
+        "storage_type": "SSD M.2 NVMe PCIe",
+        "display_resolution": "2560x1600",
+        "refresh_rate_hz": 165,
+        "weight_kg": 2.47,
+        "battery_wh": 83
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/hp-notebook-hyperx-omen-16-ap1022ax-black-a-821844723197_d2lk52"
+        ]
+      },
+      "notes": [
+        "PCIe generation not stated on page.",
+        "CPU 'AMD Ryzen AI 9 465' not present in reference/cpu_benchmark.csv; named per page."
+      ]
+    },
+    {
+      "Product_Code": "196388720286",
+      "Product_Name": "โน๊ตบุ๊ค Microsoft Surface Laptop 13.8 inch M10/16/512 Platinum (EP2-59033)",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "196388720286",
+        "cpu": "Qualcomm Snapdragon X2 Plus",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 13.8,
+        "gpu": "Qualcomm Adreno",
+        "storage_type": "SSD",
+        "display_resolution": "2304x1536",
+        "refresh_rate_hz": 120,
+        "weight_kg": 1.36,
+        "battery_wh": null
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/microsoft-surface-laptop-138in-m1016512-platinum-ep2-59033-196388720286_zpxl8e",
+          "https://www.jib.co.th/web/product/readProduct/85878"
+        ]
+      },
+      "notes": [
+        "Round 2: battery_wh 54 -> null. No shop/manufacturer page states Wh for EP2-59033: BNN, JIB, Advice (A0183449) list only 4755 mAh (nominal); microsoft.com/en-th/surface/devices/surface-laptop lists only runtime hours.",
+        "CPU (10-core X2 Plus) not present in reference/cpu_benchmark.csv; exact SKU suffix (e.g. X2P-xx-xxx) not stated on store pages."
+      ]
+    },
+    {
+      "Product_Code": "4711636662949",
+      "Product_Name": "โน๊ตบุ๊ค Asus ProArt P16 H7606WX-SE912WA Nano Black",
+      "Product_Group_ID": 1,
+      "specs": {
+        "product_code": "4711636662949",
+        "cpu": "AMD Ryzen AI 9 HX 370",
+        "ram_gb": 32,
+        "storage_gb": 1024,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5090 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "3840x2400",
+        "refresh_rate_hz": 120,
+        "weight_kg": 1.95,
+        "battery_wh": 90
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/en/p/asus-notebook-proart-p16-h7606wx-se912wa-a-4711636662949_d1248o",
+          "https://www.jib.co.th/web/product/readProduct/86448",
+          "https://asus.com/th/laptops/for-creators/proart/proart-p16-h7606/techspec"
+        ]
+      },
+      "notes": [
+        "Round 2: weight_kg 1.63 (BNN) -> 1.95 per ASUS TH techspec for H7606WX (RTX 5090): 1.95 kg; matches JIB.",
+        "Refresh rate not on BNN page; 120Hz from JIB page for same Item# H7606WX-SE912WA.",
+        "CPU 'AMD Ryzen AI 9 HX 370' not present in reference/cpu_benchmark.csv; named per page."
+      ]
+    }
+  ],
+  "not_found": []
+}

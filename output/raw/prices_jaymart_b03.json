@@ -1,0 +1,501 @@
+{
+ "collected_at": "2026-12-01T22:21:26+07:00",
+ "items": [
+  {
+   "Product_Code": "6932204521286",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "colour_unverified: 12/256 page (16999) has 3 unlabelled colour swatches, none marked sold out; only Ocean Blue is named. Needs a swatch click to confirm"
+   ]
+  },
+  {
+   "Product_Code": "8806099234898",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "variant_missing: search lists only Z Fold8 12/512GB and Z Fold8 Ultra 12/256GB, no Z Fold8 12/256GB"
+   ]
+  },
+  {
+   "Product_Code": "6932204521309",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "colour_unverified: 12/256 page (16999) has 3 unlabelled colour swatches, none marked sold out; only Ocean Blue is named. Needs a swatch click to confirm"
+   ]
+  },
+  {
+   "Product_Code": "6932204520661",
+   "Jaymart_Price": 16999,
+   "Jaymart_Stock_Availability": "Y",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3BQ5Mzz5uU068TUeZ1QUBJ1RYTa"
+   },
+   "notes": [
+    "colour shown on page: Ocean Blue"
+   ]
+  },
+  {
+   "Product_Code": "4711636497183",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "6942675405282",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3CeQsNtGVJHf8KqaAu0i5UD3VNs"
+   },
+   "notes": [
+    "stock_unverified: 2 colour swatches (page lists Tundra Umber, Canyon Orange), one marked sold out; selected label is Tundra Umber and which swatch is sold out cannot be read without clicking",
+    "round 2: colour variant unverified, set to null per validator"
+   ]
+  },
+  {
+   "Product_Code": "6942675408214",
+   "Jaymart_Price": 67499,
+   "Jaymart_Stock_Availability": "Y",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3CeRMs1tkpNwUd8KQwGYDkywehL"
+   },
+   "notes": [
+    "16/1TB page: 2 swatches (Tundra Umber selected, Canyon Orange listed in page spec), neither marked sold out"
+   ]
+  },
+  {
+   "Product_Code": "6942675408207",
+   "Jaymart_Price": 67499,
+   "Jaymart_Stock_Availability": "Y",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3CeRMs1tkpNwUd8KQwGYDkywehL"
+   },
+   "notes": [
+    "16/1TB page: 2 swatches (Tundra Umber selected, Canyon Orange listed in page spec), neither marked sold out"
+   ]
+  },
+  {
+   "Product_Code": "195951413846",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: not on live search, Apple brand page or iPhone category (only search-engine snippets show it)"
+   ]
+  },
+  {
+   "Product_Code": "9S7-14T235-281",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "9S7-15A341-232",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "199275064623",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "199276812964",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "4711636685535",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "4711636562027",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "4711636219914",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "4711636584173",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "195951419473",
+   "Jaymart_Price": 96900,
+   "Jaymart_Stock_Availability": "N",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3J7Rl9fYOP5ilXHwryQtRtlVe8o"
+   },
+   "notes": [
+    "out_of_stock",
+    "colour Silver selected; all 4 swatches marked sold out"
+   ]
+  },
+  {
+   "Product_Code": "6936520874491",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: Honor Pad search has no Pad 10 LTE"
+   ]
+  },
+  {
+   "Product_Code": "4711636380713",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "4711474511478",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "195950641103",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/32XkUM9ug6pLqGRElAZXftTvDyP"
+   },
+   "notes": [
+    "out_of_stock",
+    "all 3 swatches marked sold out; Deep Blue inferred as one of the 3 swatches (label not shown on page)",
+    "round 2: colour variant unverified, set to null per validator"
+   ]
+  },
+  {
+   "Product_Code": "195950640908",
+   "Jaymart_Price": 80900,
+   "Jaymart_Stock_Availability": "N",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/32XkUM9ug6pLqGRElAZXftTvDyP"
+   },
+   "notes": [
+    "out_of_stock",
+    "colour Cosmic Orange selected; all 3 swatches marked sold out"
+   ]
+  },
+  {
+   "Product_Code": "6932204547231",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search V80 lists only Vivo V80 5G, no V80 Lite"
+   ]
+  },
+  {
+   "Product_Code": "6932204547255",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search V80 lists only Vivo V80 5G, no V80 Lite"
+   ]
+  },
+  {
+   "Product_Code": "6932554426231",
+   "Jaymart_Price": 22999,
+   "Jaymart_Stock_Availability": "Y",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3DbbDG8bwKGCvPAULmTMUnapYhm"
+   },
+   "notes": [
+    "colour shown on page: Black"
+   ]
+  },
+  {
+   "Product_Code": "6932554426163",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "colour_unverified: 12/512 page (22999) has 3 unlabelled colour swatches, none marked sold out; only Black is named"
+   ]
+  },
+  {
+   "Product_Code": "4711721129500",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "6932554424510",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "colour_unverified: 12/512 page (22999) has 3 unlabelled colour swatches, none marked sold out; only Black is named"
+   ]
+  },
+  {
+   "Product_Code": "DX13260C5016",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "6939093021422",
+   "Jaymart_Price": 11999,
+   "Jaymart_Stock_Availability": "Y",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3HiY5uQxx5E3781ULS5zTchyPBm"
+   },
+   "notes": [
+    "colour Celestial Purple selected",
+    "browser tab title says Pre-Order but page body has no pre-order text and shows normal add-to-cart"
+   ]
+  },
+  {
+   "Product_Code": "9S7-26VL11-002",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "4894947119781",
+   "Jaymart_Price": 16999,
+   "Jaymart_Stock_Availability": "Y",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3CSviD0bOIS1yHM2mB0zKgQ65mt"
+   },
+   "notes": [
+    "colour shown on page: Silver Glacier"
+   ]
+  },
+  {
+   "Product_Code": "4894947119767",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "colour_unverified: 12/256 page (16999) has 3 unlabelled swatches; only Silver Glacier is named"
+   ]
+  },
+  {
+   "Product_Code": "6942103180859",
+   "Jaymart_Price": 16990,
+   "Jaymart_Stock_Availability": "N",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/39mUfHH0cxFD5wNmUVZufchllrG"
+   },
+   "notes": [
+    "out_of_stock",
+    "preorder",
+    "2 swatches (gray, green; 12/256 Wi-Fi), both marked sold out; page title says Pre-Order"
+   ]
+  },
+  {
+   "Product_Code": "6936520898947",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "colour_unverified: 12/512 page (26499) names only Midnight Black; 3 swatches, one sold out, Orange not identifiable"
+   ]
+  },
+  {
+   "Product_Code": "199273713905",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "6942103181160",
+   "Jaymart_Price": 16990,
+   "Jaymart_Stock_Availability": "N",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/39mUfHH0cxFD5wNmUVZufchllrG"
+   },
+   "notes": [
+    "out_of_stock",
+    "preorder",
+    "2 swatches (gray, green; 12/256 Wi-Fi), both marked sold out; page title says Pre-Order"
+   ]
+  },
+  {
+   "Product_Code": "6942675417391",
+   "Jaymart_Price": 21999,
+   "Jaymart_Stock_Availability": "Y",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3InZr4UU3LHAmIJSHFPP0LnyxGh"
+   },
+   "notes": [
+    "2 swatches (page lists Surfing Blue, Lunar Black), none sold out"
+   ]
+  },
+  {
+   "Product_Code": "4711636494014",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "4711636445979",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "821844612798",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "6901443045945",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: no MatePad T 10s on search"
+   ]
+  },
+  {
+   "Product_Code": "6942675419272",
+   "Jaymart_Price": 17999,
+   "Jaymart_Stock_Availability": "Y",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3InZ4j67CwEiWSY3dpQC4Xw0thD"
+   },
+   "notes": [
+    "3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out",
+    "page title says 8/256GB but its spec text says 8+128GB"
+   ]
+  },
+  {
+   "Product_Code": "6932204547248",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_found: search V80 lists only Vivo V80 5G, no V80 Lite"
+   ]
+  },
+  {
+   "Product_Code": "4711636619516",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "6942675419326",
+   "Jaymart_Price": 15999,
+   "Jaymart_Stock_Availability": "Y",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3InYHLmLfje7sCSgfGeHNDzmU3J"
+   },
+   "notes": [
+    "3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out"
+   ]
+  },
+  {
+   "Product_Code": "4711636690690",
+   "Jaymart_Price": null,
+   "Jaymart_Stock_Availability": null,
+   "sources": {},
+   "notes": [
+    "not_sold_category"
+   ]
+  },
+  {
+   "Product_Code": "6942675419296",
+   "Jaymart_Price": 17999,
+   "Jaymart_Stock_Availability": "Y",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3InZ4j67CwEiWSY3dpQC4Xw0thD"
+   },
+   "notes": [
+    "3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out",
+    "page title says 8/256GB but its spec text says 8+128GB"
+   ]
+  },
+  {
+   "Product_Code": "6942675419319",
+   "Jaymart_Price": 15999,
+   "Jaymart_Stock_Availability": "Y",
+   "sources": {
+    "Jaymart_Price": "https://jaymartstore.com/products/3InYHLmLfje7sCSgfGeHNDzmU3J"
+   },
+   "notes": [
+    "3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out"
+   ]
+  }
+ ]
+}

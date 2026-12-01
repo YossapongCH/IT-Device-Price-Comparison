@@ -1,0 +1,29 @@
+{
+  "collected_at": "2026-12-01",
+  "shop": "tgfone.com",
+  "items": [
+    { "Product_Code": "199274295318", "Tgfone_Price": null, "sources": {},
+      "notes": ["not_found: tgfone search 'Legion 5' and 'Lenovo' returned 0 items; site has no Notebook category"] },
+    { "Product_Code": "821844723197", "Tgfone_Price": null, "sources": {},
+      "notes": ["not_found: tgfone search 'OMEN' returned 0 items; site has no Notebook category"] },
+    { "Product_Code": "196388720286", "Tgfone_Price": null, "sources": {},
+      "notes": ["not_found: tgfone search 'Surface' returned 0 items"] },
+    { "Product_Code": "4711636662949", "Tgfone_Price": null, "sources": {},
+      "notes": ["not_found: tgfone search 'ProArt' returned 0 items"] },
+    { "Product_Code": "5103250021WH", "Tgfone_Price": null, "sources": {},
+      "notes": ["not_found: tgfone search 'OPPO Find' lists only Find X9/X9s/X9 Ultra/X10; OPPO foldable category has 0 items; no Find N5"] },
+    { "Product_Code": "8806099235291", "Tgfone_Price": 77900,
+      "sources": { "Tgfone_Price": "https://www.tgfone.com/product/detail/5682/" },
+      "notes": ["Page title 'Samsung Galaxy Z Fold 8 Ultra (12/512GB) : Cream (ships in 7-14 working days)'; product code on page = 8806099235291"] },
+    { "Product_Code": "6932554484187", "Tgfone_Price": null, "sources": {},
+      "notes": ["not_found: tgfone search 'Xiaomi 17 Ultra' returned 0 items; 'Xiaomi 17' lists only Redmi Note 17 series"] },
+    { "Product_Code": "6942711313915", "Tgfone_Price": 29990,
+      "sources": { "Tgfone_Price": "https://www.tgfone.com/product/detail/5839/" },
+      "notes": ["HUAWEI Matepad Air WOOKI-W09DK Wifi (8/256GB) : Airy Blue; product code on page 6942711313915SX"] },
+    { "Product_Code": "195950643992", "Tgfone_Price": 34900,
+      "sources": { "Tgfone_Price": "https://www.tgfone.com/product/detail/5116/Apple-iPhone-17-256GB-Mist-Blue" },
+      "notes": ["Listed price, but page shows Out Of Stock"] },
+    { "Product_Code": "195949822872", "Tgfone_Price": null, "sources": {},
+      "notes": ["not_found: tgfone iPhone category (18 items) lists iPhone 18/17/15 only, no iPhone 16 256GB Black"] }
+  ]
+}

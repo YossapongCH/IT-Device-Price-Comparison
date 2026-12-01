@@ -1,0 +1,556 @@
+{
+    "collected_at":  "2026-12-01T12:00:00+07:00",
+    "shop":  "Speedcom",
+    "items":  [
+                  {
+                      "Product_Code":  "4711636494007",
+                      "Speedcom_Price":  50990,
+                      "Speedcom_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/asus-fa608uhi-tu124w"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410347",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: Reno16 F Dream Purple; page by code 404, only one purple variant listed"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410200",
+                      "Speedcom_Price":  16999,
+                      "Speedcom_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/6942675410200"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; matched by exact barcode page (title says purple only); a duplicate \"(Copy)\" page exists"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675411986",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199274108243",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: Speedcom has 83S6001HTA only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636545112",
+                      "Speedcom_Price":  74990,
+                      "Speedcom_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/asus-zenbook-s-14-ux5406aa-sw943wa"
+                                  },
+                      "notes":  [
+                                    "sale price (regular 79990)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636595667",
+                      "Speedcom_Price":  65990,
+                      "Speedcom_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/asus-um5606ga-sr929wa"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636566650",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: Speedcom has P3606CCA-MB0201WS only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235376",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636648752",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941764457263",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941764457324",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204546616",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "9S7-262223-249",
+                      "Speedcom_Price":  63990,
+                      "Speedcom_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/msi-prestige-16-ai-c3mg-249th"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235321",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235444",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675405176",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942103195143",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412037",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119774",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119798",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119811",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276133021",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: Speedcom has 83TN005QTA only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276101686",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: Speedcom has 83JH00CP/CQ/CRTA only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675411993",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412013",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520894451",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048501",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636163415",
+                      "Speedcom_Price":  34990,
+                      "Speedcom_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/asus-d3407ha-oled714wa"
+                                  },
+                      "notes":  [
+                                    "sale price (regular 39990)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881131",
+                      "Speedcom_Price":  46900,
+                      "Speedcom_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/samsung-galaxy-s26-ultra-5g-12-512"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; page code matches, color not stated in title"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881629",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901613",
+                      "Speedcom_Price":  35990,
+                      "Speedcom_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/acer-anv15-a31-r6d6"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; sale price (regular 36990)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636399852",
+                      "Speedcom_Price":  37990,
+                      "Speedcom_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/asus-vivobook-s16-d3607ga-oled757wa"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; sale price (regular 43990)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474511447",
+                      "Speedcom_Price":  52990,
+                      "Speedcom_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/acer-phn16s-71-79s1"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; sale price (regular 55990)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276246295",
+                      "Speedcom_Price":  21490,
+                      "Speedcom_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/lenovo-ips3-14amn8-82xn00ecta"
+                                  },
+                      "notes":  [
+                                    "out_of_stock; sale price (regular 23490)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "828132535951",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "828143141226",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: Speedcom has Legion 5 15IAX11-83VK004ATA (white) only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520893607",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474923240",
+                      "Speedcom_Price":  35990,
+                      "Speedcom_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/acer-swift-air-16-sfa16-61m-r5mz"
+                                  },
+                      "notes":  [
+                                    "sale price (regular 37990)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520713",
+                      "Speedcom_Price":  65990,
+                      "Speedcom_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/asus-rog-strix-g16-g614pm-ts238w"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520690",
+                      "Speedcom_Price":  62990,
+                      "Speedcom_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Speedcom_Price":  "https://speedcom.co.th/products/asus-rog-strix-g16-g614ph-ts137w-eclipse-gray"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412006",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048068",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901729",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901668",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412020",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932169396974",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932169396981",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_sold: no matching product on Speedcom search"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599255",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: Note 20 Ultra 8+256 only"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599392",
+                      "Speedcom_Price":  null,
+                      "Speedcom_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "wrong_variant: Note 20 Ultra 8+256 only"
+                                ]
+                  }
+              ]
+}

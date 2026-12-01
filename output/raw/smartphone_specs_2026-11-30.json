@@ -1,0 +1,70 @@
+{
+  "group": "smartphone",
+  "collected_at": "2026-11-30T23:37:38+07:00",
+  "mode": "specs",
+  "items": [
+    {
+      "product_id": "6942675421114",
+      "Product_name": "OPPO Find X10 (12+512GB) Glow Coral 5G",
+      "Brand": "OPPO",
+      "Model": "Find X10 (12+512GB)",
+      "Group_id": "2",
+      "specs": {
+        "product_code": "6942675421114",
+        "chipset": "Dimensity 9600M",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.59,
+        "display_type": "Flexible AMOLED",
+        "refresh_rate_hz": 144,
+        "main_camera_mp": 200,
+        "front_camera_mp": 50,
+        "battery_mah": 8000,
+        "charging_w": 80,
+        "network_5g": true,
+        "os": "ColorOS 17"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/oppo-smartphone-find-x10-12512-glow-coral-5g-f-6942675421114_z7gy78"
+        ]
+      },
+      "notes": [
+        "Chip ตามหน้า BNN: \"MediaTek Dimensity 9600M\"; กล้องหลัง 200MP (Main) + 200MP (Tele) + 50MP (Ultra-wide)"
+      ]
+    },
+    {
+      "product_id": "6942675411931",
+      "Product_name": "OPPO Reno16 (12+512GB) Twilight Violet 5G",
+      "Brand": "OPPO",
+      "Model": "Reno16 (12+512GB)",
+      "Group_id": "2",
+      "specs": {
+        "product_code": "6942675411931",
+        "chipset": "Snapdragon 7 Gen 4",
+        "ram_gb": 12,
+        "storage_gb": 512,
+        "display_size_inch": 6.32,
+        "display_type": "AMOLED",
+        "refresh_rate_hz": 120,
+        "main_camera_mp": 50,
+        "front_camera_mp": 50,
+        "battery_mah": 6700,
+        "charging_w": 80,
+        "network_5g": true,
+        "os": "ColorOS 16"
+      },
+      "sources": {
+        "specs": [
+          "https://www.bnn.in.th/th/p/oppo-smartphone-reno16-12512-twilight-violet-5g-f-6942675411931_dynpww",
+          "https://www.oppo.com/th/smartphones/series-reno/reno16/specs/"
+        ]
+      },
+      "notes": [
+        "os: หน้า BNN ระบุ \"Android 16\" แต่หน้า oppo.com ระบุ \"ColorOS 16.0\" จึงใช้ ColorOS 16 ตามรูปแบบ schema",
+        "battery: 6700 mAh คือความจุแบบ typical (rated 6490 mAh ตาม oppo.com)"
+      ]
+    }
+  ],
+  "not_found": []
+}

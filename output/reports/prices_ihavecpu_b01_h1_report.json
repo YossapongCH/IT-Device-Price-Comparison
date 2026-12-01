@@ -1,0 +1,15 @@
+{
+  "data_file": "output/raw/prices_ihavecpu_b01_h1.json",
+  "checked_at": "2026-12-01T04:51:14+07:00",
+  "round": 1,
+  "passed": ["6942711307822", "199276134370", "199275064630", "199274168933", "199276663108", "199276028372", "4711636520683", "4711636520362", "4711636509060", "4711636219952", "4711636530651", "4711636535243", "4711377486040", "4711081468981", "8806099235369", "6942675411931", "199276663566", "821844723029", "199276028396", "196388335244", "199274109318", "821844103494", "199276133427", "199276055408", "4711636670982"],
+  "failed": [],
+  "unresolved": [],
+  "history": ["รอบ 1: ผ่านทั้งหมด 25 สินค้า (ราคาไม่ null 11 รายการ เปิดหน้าสินค้า ihavecpu.com ทุกหน้า ราคาและรหัสรุ่นตรงทั้งหมด)"],
+  "warnings": [
+    "All 11 prices confirmed on product pages (not just listings), sale price shown first: 83RR003VTA ฿29,990; 83VK004BTA ฿69,990; 83TC0051TA ฿42,990; PM3606CHA-MB0173WS ฿31,990; G815LW-SA270W ฿149,990; C1XMT-202THY ฿234,990; 83VK004CTA ฿69,990 (Glacier White); 15-GA0093TX ฿69,990 (Shadow Black); 83Q70069TA ฿63,990 (Eclipse Black); 83V7007HTA ฿29,990 (Luna Grey); FX610JM-TU036W ฿59,990 (Off Black). All marked 'มีสินค้า'.",
+    "4711377486040: title says '(STELLAR GRAY)' but model code C1XMT-202THY matches exactly and the page's own spec table lists 'Color PLATINUM GRAY' (= master). Accepted. Price ฿234,990 exceeds notebook sanity range (200,000) but is confirmed and matches IT City.",
+    "Smartphones marked not_sold: spot-check search 'oppo' on ihavecpu.com returned 0 items; accepted.",
+    "Other null prices (not_found / variant_missing) accepted on collector's documented search evidence; not individually re-opened this round."
+  ]
+}

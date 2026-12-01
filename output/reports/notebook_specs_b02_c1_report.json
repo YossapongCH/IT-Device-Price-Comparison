@@ -1,0 +1,15 @@
+{
+  "data_file": "output/raw/notebook_specs_b02_c1.json",
+  "checked_at": "2026-12-01T13:30:00+07:00",
+  "round": 1,
+  "passed": ["4711636494007", "199274108243", "4711636545112", "4711636595667", "4711636566650", "4711636648752", "9S7-262223-249", "199276133021"],
+  "failed": [],
+  "unresolved": [],
+  "history": ["รอบ 1: ผ่านทั้ง 8 สินค้า"],
+  "warnings": [
+    "cpu ใหม่กว่าไฟล์ reference/cpu_benchmark.csv (ไม่พบ Ryzen 7 260/250, Ryzen AI 9 465, Core Ultra 5 325/225H/9 386H/7 251HX ฯลฯ) -> ผ่านตามกติกา; รูปแบบการสะกดสอดคล้องกัน",
+    "เปิดเทียบ bnn: TUF A16 FA608UHI (Ryzen 7 260, RTX 5050, 1920x1200 144Hz, 2.2kg, 90Wh) และ Zenbook S14 (Core Ultra 9 386H, 32/512, 2880x1800, 1.2kg, 77Wh) ตรงทั้งหมด",
+    "LOQ 15AHP11 และ IdeaPad Slim 5 อ้าง Lenovo PSREF ซึ่งเปิดอ่านไม่ได้ (โหลดด้วย JS) จึงยืนยันไม่ได้โดยตรง",
+    "gpu ทุกรายการไม่มี VRAM, display_resolution ทุกรายการเป็น WIDTHxHEIGHT"
+  ]
+}

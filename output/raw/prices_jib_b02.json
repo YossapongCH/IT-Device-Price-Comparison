@@ -1,0 +1,592 @@
+﻿{
+    "collected_at":  "2026-12-01T00:00:00+07:00",
+    "shop":  "JIB",
+    "columns":  [
+                    "Jib_Price",
+                    "Jib_Stock_Availability"
+                ],
+    "items":  [
+                  {
+                      "Product_Code":  "4711636494007",
+                      "Jib_Price":  53990,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/84177",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/84177"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410347",
+                      "Jib_Price":  18999,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/88197",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/88197"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675410200",
+                      "Jib_Price":  18999,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/88196",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/88196"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675411986",
+                      "Jib_Price":  21999,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/88199",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/88199"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199274108243",
+                      "Jib_Price":  39990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/84957",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/84957"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636545112",
+                      "Jib_Price":  74990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85650",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/85650"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636595667",
+                      "Jib_Price":  65990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85306",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/85306"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636566650",
+                      "Jib_Price":  31990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86449",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/86449"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235376",
+                      "Jib_Price":  77900,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86599",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/86599"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636648752",
+                      "Jib_Price":  58990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86245",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/86245"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941764457263",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: no Realme 14 on jib.co.th"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6941764457324",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: no Realme 14 on jib.co.th"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932204546616",
+                      "Jib_Price":  24999,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/88806",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/88806"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "9S7-262223-249",
+                      "Jib_Price":  63990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85582",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/85582"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235321",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "variant_missing: JIB lists Z Fold 8 Ultra 12/512 and 16/1TB only (no 12/256)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099235444",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "variant_missing: JIB lists Z Fold 8 Ultra 12/512 and 16/1TB only (no 12/256)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675405176",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: no Oppo Find X9s on jib.co.th (2 searches)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942103195143",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: JIB has MatePad 11.5S only, no MatePad Mini"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412037",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    null
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119774",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: no Infinix GT 50 Pro on jib.co.th"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119798",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: no Infinix GT 50 Pro on jib.co.th"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4894947119811",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: no Infinix GT 50 Pro on jib.co.th"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276133021",
+                      "Jib_Price":  51990,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85868",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/85868"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276101686",
+                      "Jib_Price":  57990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85637",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/85637"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675411993",
+                      "Jib_Price":  21999,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/86860",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/86860"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412013",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: JIB Reno16 12/256 listed only in Twilight Violet"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520894451",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: no Honor MagicPad 4 on jib.co.th"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048501",
+                      "Jib_Price":  22999,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/87003",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/87003"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636163415",
+                      "Jib_Price":  31990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/79295",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/79295"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881131",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "variant_missing: JIB has S26 Ultra Black 12/256 and Sky Blue 12/512 only, no Black 12/512"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806097881629",
+                      "Jib_Price":  50900,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/83603",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/83603"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901613",
+                      "Jib_Price":  35990,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/83776",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/83776"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636399852",
+                      "Jib_Price":  43990,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/83031",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/83031"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474511447",
+                      "Jib_Price":  53990,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/78618",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/78618"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "199276246295",
+                      "Jib_Price":  26990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85204",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/85204"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "828132535951",
+                      "Jib_Price":  77990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/87596",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/87596"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "828143141226",
+                      "Jib_Price":  68990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/87750",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/87750"
+                                  },
+                      "notes":  [
+                                    "matched Product_Name code 83VK00B4TA (JIB 87750); Model column 83VK004BTA is a different JIB item (87823, 69990, out of stock)"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6936520893607",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: no Honor 600 Lite on jib.co.th"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474923240",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: JIB has Swift Air 16 SFA16-61M-R4R9 only, not R5MZ"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520713",
+                      "Jib_Price":  65990,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/84700",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/84700"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711636520690",
+                      "Jib_Price":  62990,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/84710",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/84710"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412006",
+                      "Jib_Price":  21999,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/88200",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/88200"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806099048068",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "variant_missing: JIB has A57 12/256 Gray and Navy only, no Lilac"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901729",
+                      "Jib_Price":  40990,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/83782",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/83782"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "4711474901668",
+                      "Jib_Price":  38990,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/83781",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/83781"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6942675412020",
+                      "Jib_Price":  24999,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/88201",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/88201"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932169396974",
+                      "Jib_Price":  14999,
+                      "Jib_Stock_Availability":  "Y",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/85981",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/85981"
+                                  },
+                      "notes":  [
+
+                                ]
+                  },
+                  {
+                      "Product_Code":  "6932169396981",
+                      "Jib_Price":  14999,
+                      "Jib_Stock_Availability":  "N",
+                      "sources":  {
+                                      "Jib_Price":  "https://www.jib.co.th/web/product/readProduct/87010",
+                                      "Jib_Stock_Availability":  "https://www.jib.co.th/web/product/readProduct/87010"
+                                  },
+                      "notes":  [
+                                    "out_of_stock"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599255",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: no Note 20 Ultra on jib.co.th"
+                                ]
+                  },
+                  {
+                      "Product_Code":  "8806090599392",
+                      "Jib_Price":  null,
+                      "Jib_Stock_Availability":  null,
+                      "sources":  {
+
+                                  },
+                      "notes":  [
+                                    "not_found: no Note 20 Ultra on jib.co.th"
+                                ]
+                  }
+              ]
+}

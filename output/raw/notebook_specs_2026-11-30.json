@@ -1,0 +1,91 @@
+{
+  "group": "notebook",
+  "collected_at": "2026-11-30T23:37:46+07:00",
+  "mode": "specs",
+  "items": [
+    {
+      "product_id": "199276055408",
+      "Product_name": "Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA Luna Grey",
+      "Brand": "Lenovo",
+      "Model": "IdeaPad Slim 5 16IMH10-83V7007HTA",
+      "Group_id": "1",
+      "specs": {
+        "product_code": "199276055408",
+        "cpu": "Intel Core Ultra 5 135H",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 16.0,
+        "gpu": "Intel Arc Graphics",
+        "storage_type": "SSD M.2 2242 PCIe 4.0x4 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": 60,
+        "weight_kg": 1.82,
+        "battery_wh": 60
+      },
+      "sources": {
+        "specs": ["https://www.bnn.in.th/th/p/lenovo-notebook-ideapad-slim-5i-16imh10-83v7007hta-luna-grey-199276055408_d2lwey"]
+      },
+      "notes": [
+        "BNN title spells colour 'Luna Gray'",
+        "CPU not present in reference/cpu_benchmark.csv; written in standard Intel naming"
+      ]
+    },
+    {
+      "product_id": "821844103494",
+      "Product_name": "HP HyperX OMEN 15-ga0093TX Black",
+      "Brand": "HP",
+      "Model": "HyperX OMEN 15-ga0093TX",
+      "Group_id": "1",
+      "specs": {
+        "product_code": "821844103494",
+        "cpu": "Intel Core i9-14900HX",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 15.3,
+        "gpu": "NVIDIA GeForce RTX 5070",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "2880x1800",
+        "refresh_rate_hz": 120,
+        "weight_kg": 2.21,
+        "battery_wh": 70
+      },
+      "sources": {
+        "specs": ["https://www.bnn.in.th/th/p/hp-notebook-hyperx-omen-15-ga0093tx-black-a-821844103494_dynq52"]
+      },
+      "notes": [
+        "Spec table Display row: 'OLED 3K (2880 x 1800) 120Hz'; refresh rate taken from that row",
+        "Spec table Storage row says only '512GB SSD M.2'; 'PCIe Gen4 NVMe' comes from the product feature text on the same page",
+        "Page marketing section heading mentions a different model '15-gb0045AX' (likely copy error); spec table matches title/SKU 15-ga0093TX",
+        "CPU not present in reference/cpu_benchmark.csv; written in standard Intel naming"
+      ]
+    },
+    {
+      "product_id": "4711636670982",
+      "Product_name": "Asus TUF Gaming 16 FX610JM-TU036W Off Black",
+      "Brand": "Asus",
+      "Model": "TUF Gaming 16 FX610JM-TU036W",
+      "Group_id": "1",
+      "specs": {
+        "product_code": "4711636670982",
+        "cpu": "Intel Core i7-14650HX",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "display_size_inch": 16.0,
+        "gpu": "NVIDIA GeForce RTX 5060 8GB GDDR7 Laptop",
+        "storage_type": "SSD M.2 PCIe 4.0 NVMe",
+        "display_resolution": "1920x1200",
+        "refresh_rate_hz": 144,
+        "weight_kg": 2.2,
+        "battery_wh": 63
+      },
+      "sources": {
+        "specs": ["https://www.bnn.in.th/th/p/asus-notebook-tuf-gaming-16-fx610jm-tu036w-off-black-4711636670982_d124jl"]
+      },
+      "notes": [
+        "Refresh rate 144Hz comes from the product description ('WUXGA 144Hz') on the same page; spec table has no refresh-rate row",
+        "CPU not present in reference/cpu_benchmark.csv; written in standard Intel naming"
+      ]
+    }
+  ],
+  "not_found": []
+}
