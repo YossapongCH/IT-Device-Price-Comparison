@@ -868,3 +868,323 @@ DC15250I5162,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Note
 8806099048068,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5459/Samsung-Galaxy-A57-5G-12-256G-Violet,colour TG=Violet vs Awesome Lilac (assumed same)
 6942675412020,Tgfone_Price,24999,https://www.tgfone.com/product/detail/5626/OPPO-Reno-16-5G-12-256GB-Twilight-Violet,out_of_stock
 6942675412020,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5626/OPPO-Reno-16-5G-12-256GB-Twilight-Violet,out_of_stock
+6932204521286,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v70-fe-12plus256gb-muse-purple,out_of_stock; no price shown
+8806099234898,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-samsung/samsung-galaxy-z-fold8-5g-12plus256gb-sm-f971blvdthl-lavender,out_of_stock; no price shown
+6932204521309,Advice_Price,14299,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v70-fe-12plus256gb-urban-silver,
+6932204521309,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v70-fe-12plus256gb-urban-silver,
+6932204520661,Advice_Price,14299,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v70-fe-12plus256gb-ocean-blue,
+6932204520661,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v70-fe-12plus256gb-ocean-blue,
+4711636497183,Advice_Price,32990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-d3407ka-oled511wa-matte-gray-,
+4711636497183,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-d3407ka-oled511wa-matte-gray-,
+6942675405282,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-x9-ultra-12plus512gb-canyon-orange,out_of_stock; no price shown
+6942675408207,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-find-x9-ultra-16plus1tb-tundra-umber,out_of_stock; no price shown
+195951413846,Advice_Price,98400,https://www.advice.co.th/product/iphone/iphone-18-pro/apple-iphone-18-pro-max-2tb-burgundy-mjy44zp-a-,online-only price
+195951413846,Advice_Stock_Availability,Y,https://www.advice.co.th/product/iphone/iphone-18-pro/apple-iphone-18-pro-max-2tb-burgundy-mjy44zp-a-,online-only price
+9S7-14T235-281,Advice_Price,71990,https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-prestige-14-flip-aiplus-the-starry-night-281thy-the-starry-night-,
+9S7-14T235-281,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-prestige-14-flip-aiplus-the-starry-night-281thy-the-starry-night-,
+9S7-15A341-232,Advice_Price,46490,https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-prestige-16-aiplus-evo-b2vmg-232th-stellar-gray-,
+9S7-15A341-232,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-prestige-16-aiplus-evo-b2vmg-232th-stellar-gray-,
+199275064623,Advice_Price,22490,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-3-15iwc11-83rr003uta-luna-grey-,
+199275064623,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-3-15iwc11-83rr003uta-luna-grey-,
+199276812964,Advice_Price,21990,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-3-14iwc11-83rq0078ta-luna-grey-,
+199276812964,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-lenovo/notebook-lenovo-ideapad-slim-3-14iwc11-83rq0078ta-luna-grey-,
+4711636685535,Advice_Price,33990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-f16-fx607vjr-tu297w-mecha-gray-,
+4711636685535,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-f16-fx607vjr-tu297w-mecha-gray-,
+4711636562027,Advice_Price,34990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s16-s3607aa-oled503wa-antrim-gray-,
+4711636562027,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s16-s3607aa-oled503wa-antrim-gray-,
+4711636219914,Advice_Price,40990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-expertbook-p5-p5405csa-nz0320ws-gentle-grey-,
+4711636219914,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-expertbook-p5-p5405csa-nz0320ws-gentle-grey-,
+4711636584173,Advice_Price,36990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-s5406sa-oled549wa-cool-silver-,
+4711636584173,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-s5406sa-oled549wa-cool-silver-,
+195951419473,Advice_Price,94500,https://www.advice.co.th/product/iphone/iphone-18-pro/apple-iphone-18-pro-2tb-silver-mjt44zp-a-,online-only price
+195951419473,Advice_Stock_Availability,Y,https://www.advice.co.th/product/iphone/iphone-18-pro/apple-iphone-18-pro-2tb-silver-mjt44zp-a-,online-only price
+4711636380713,Advice_Price,32990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-s3407ca-ly530wa-matte-gray-,
+4711636380713,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-s14-s3407ca-ly530wa-matte-gray-,
+4711474511478,Advice_Price,45990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-predator-helios-neo-16s-phn16s-71-529c-abyssal-black-,
+4711474511478,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-predator-helios-neo-16s-phn16s-71-529c-abyssal-black-,
+195950641103,Advice_Price,74800,https://www.advice.co.th/product/iphone/iphone-17/apple-iphone-17-pro-max-2tb-deep-blue-mg014zp-a-,online-only price
+195950641103,Advice_Stock_Availability,Y,https://www.advice.co.th/product/iphone/iphone-17/apple-iphone-17-pro-max-2tb-deep-blue-mg014zp-a-,online-only price
+195950640908,Advice_Price,74800,https://www.advice.co.th/product/iphone/iphone-17/apple-iphone-17-pro-max-2tb-cosmic-orange-mg004zp-a-,online-only price
+195950640908,Advice_Stock_Availability,Y,https://www.advice.co.th/product/iphone/iphone-17/apple-iphone-17-pro-max-2tb-cosmic-orange-mg004zp-a-,online-only price
+6932204547231,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v80-lite-5g-6plus256gb-emerald-green,out_of_stock; no price shown
+6932204547255,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v80-lite-5g-6plus256gb-dawn-black,out_of_stock; no price shown
+6932554426231,Advice_Price,19799,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17t-12plus512gb-black,
+6932554426231,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17t-12plus512gb-black,
+6932554426163,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17t-12plus512gb-opal-white,out_of_stock; no price shown
+4711721129500,Advice_Price,28990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-aspire-7-a715-59g-70yv-t002-titanium-black-,part number NH.DXUST.002 matches
+4711721129500,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-acer/notebook-acer-aspire-7-a715-59g-70yv-t002-titanium-black-,part number NH.DXUST.002 matches
+6932554424510,Advice_Price,19799,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17t-12plus512gb-violet,
+6932554424510,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-17t-12plus512gb-violet,
+6939093021422,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-xiaomi/xiaomi-redmi-note17-5g-8plus256gb-celestial-purple,out_of_stock; no price shown
+9S7-26VL11-002,Advice_Price,24990,https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-modern-a16-le-j1m-002thy-platinum-gray-,
+9S7-26VL11-002,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-msi/notebook-msi-modern-a16-le-j1m-002thy-platinum-gray-,
+4894947119781,Advice_Price,14899,https://www.advice.co.th/product/smartphone/smartphone-infinix/infinix-gt50-pro-5g-12plus256gb-silver-glacier,
+4894947119781,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-infinix/infinix-gt50-pro-5g-12plus256gb-silver-glacier,
+4894947119767,Advice_Price,14899,https://www.advice.co.th/product/smartphone/smartphone-infinix/infinix-gt50-pro-5g-12plus256gb-black-abyss,
+4894947119767,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-infinix/infinix-gt50-pro-5g-12plus256gb-black-abyss,
+6936520898947,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-honor/honor-600-pro-12plus512gb-orange,out_of_stock; no price shown
+199273713905,Advice_Price,36990,https://www.advice.co.th/product/notebook-2in1/notebook-2in1-lenovo/notebook-lenovo-ideapad-5-2-in-1-15agp11-83um0005ta-luna-grey-,
+199273713905,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-2in1/notebook-2in1-lenovo/notebook-lenovo-ideapad-5-2-in-1-15agp11-83um0005ta-luna-grey-,
+6942675417391,Advice_Price,20999,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-max-5g-8plus256gb-surfing-blue,
+6942675417391,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-max-5g-8plus256gb-surfing-blue,
+4711636494014,Advice_Price,46990,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a16-fa608umi-tu167w-jaeger-gray-,
+4711636494014,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-gaming/notebook-gaming-asus/notebook-asus-tuf-gaming-a16-fa608umi-tu167w-jaeger-gray-,
+4711636445979,Advice_Price,21990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-15-m1504fa-bq518wa-mixed-black-,
+4711636445979,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-15-m1504fa-bq518wa-mixed-black-,
+821844612798,Advice_Price,19990,https://www.advice.co.th/product/notebook/notebook-hp/notebook-hp-15-fd1578tu-natural-silver-,part number D95A3PA#AKL matches
+821844612798,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-hp/notebook-hp-15-fd1578tu-natural-silver-,part number D95A3PA#AKL matches
+6942675419272,Advice_Price,16399,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus256gb-surfing-blue,
+6942675419272,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus256gb-surfing-blue,
+6932204547248,Advice_Stock_Availability,N,https://www.advice.co.th/product/smartphone/smartphone-vivo/vivo-v80-lite-5g-6plus128gb-dawn-black,out_of_stock; no price shown
+4711636619516,Advice_Price,41990,https://www.advice.co.th/product/notebook-2in1/notebook-2in1-asus/notebook-asus-vivobook-14-flip-tp3407aa-sg778wa-matte-gray-,
+4711636619516,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook-2in1/notebook-2in1-asus/notebook-asus-vivobook-14-flip-tp3407aa-sg778wa-matte-gray-,
+6942675419326,Advice_Price,14599,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus128gb-shine-titanium,
+6942675419326,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus128gb-shine-titanium,
+4711636690690,Advice_Price,23990,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-15-x1504ma-bq3055wa-quiet-blue-,
+4711636690690,Advice_Stock_Availability,Y,https://www.advice.co.th/product/notebook/notebook-asus/notebook-asus-vivobook-15-x1504ma-bq3055wa-quiet-blue-,
+6942675419296,Advice_Price,16399,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus256gb-shine-titanium,
+6942675419296,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus256gb-shine-titanium,
+6942675419319,Advice_Price,14599,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus128gb-bloom-pink,
+6942675419319,Advice_Stock_Availability,Y,https://www.advice.co.th/product/smartphone/smartphone-oppo/oppo-a7-pro-5g-8plus128gb-bloom-pink,
+4711636497183,Ihavecpu_Price,29990,https://ihavecpu.com/product/50373/x,exact model D3407KA-OLED511WA; product page shows มีสินค้า
+4711636497183,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/50373/x,exact model D3407KA-OLED511WA; product page shows มีสินค้า
+4711636685535,Ihavecpu_Price,33990,https://ihavecpu.com/product/49325/x,exact model FX607VJR-TU297W; product page shows มีสินค้า
+4711636685535,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/49325/x,exact model FX607VJR-TU297W; product page shows มีสินค้า
+4711636584173,Ihavecpu_Price,33990,https://ihavecpu.com/product/48767/x,exact model S5406SA-OLED549WA; product page shows มีสินค้า
+4711636584173,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48767/x,exact model S5406SA-OLED549WA; product page shows มีสินค้า
+4711636380713,Ihavecpu_Price,31990,https://ihavecpu.com/product/46916/x,exact model S3407CA-LY530WA; product page shows มีสินค้า
+4711636380713,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/46916/x,exact model S3407CA-LY530WA; product page shows มีสินค้า
+4711474511478,Ihavecpu_Price,45990,https://ihavecpu.com/product/48503/x,exact model name PHN16S-71-529C; product page shows มีสินค้า
+4711474511478,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48503/x,exact model name PHN16S-71-529C; product page shows มีสินค้า
+4711721129500,Ihavecpu_Price,28990,https://ihavecpu.com/product/48848/x,exact model name A715-59G-70YV; product page shows มีสินค้า
+4711721129500,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48848/x,exact model name A715-59G-70YV; product page shows มีสินค้า
+4711636494014,Ihavecpu_Price,46990,https://ihavecpu.com/product/47124/x,exact model FA608UMI-TU167W; out_of_stock: product page shows สินค้าหมด (add-to-cart button text still present)
+4711636494014,Ihavecpu_Stock_Availability,N,https://ihavecpu.com/product/47124/x,exact model FA608UMI-TU167W; out_of_stock: product page shows สินค้าหมด (add-to-cart button text still present)
+4711636445979,Ihavecpu_Price,21990,https://ihavecpu.com/product/48820/x,exact model M1504FA-BQ518WA; product page shows มีสินค้า
+4711636445979,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48820/x,exact model M1504FA-BQ518WA; product page shows มีสินค้า
+821844612798,Ihavecpu_Price,19990,https://ihavecpu.com/product/48031/x,model name 15-fd1578TU matches (part number D95A3PA not shown on page); product page shows มีสินค้า
+821844612798,Ihavecpu_Stock_Availability,Y,https://ihavecpu.com/product/48031/x,model name 15-fd1578TU matches (part number D95A3PA not shown on page); product page shows มีสินค้า
+6932204521286,It_City_Price,16999,https://www.itcity.in.th/product/VIVO-V70-FE-200MP-7000mAh-AMOLED-120Hz_PRD202603011307,out_of_stock; 12+256 Muse Purple SKU CE1-007450
+6932204521286,It_City_Stock_Availability,N,https://www.itcity.in.th/product/VIVO-V70-FE-200MP-7000mAh-AMOLED-120Hz_PRD202603011307,out_of_stock; 12+256 Muse Purple SKU CE1-007450
+8806099234898,It_City_Price,61900,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-(12%2B256)(12%2B512GB)(16%2B1TB)-4800-mAh-50MP_PRD202607012022,out_of_stock; 12+256 Lavender SKU CE1-007670
+8806099234898,It_City_Stock_Availability,N,https://www.itcity.in.th/product/SAMSUNG-Galaxy-Z-Fold-8-(12%2B256)(12%2B512GB)(16%2B1TB)-4800-mAh-50MP_PRD202607012022,out_of_stock; 12+256 Lavender SKU CE1-007670
+6932204521309,It_City_Price,16999,https://www.itcity.in.th/product/VIVO-V70-FE-200MP-7000mAh-AMOLED-120Hz_PRD202603011307,out_of_stock; 12+256 Urban Silver SKU CE1-007449
+6932204521309,It_City_Stock_Availability,N,https://www.itcity.in.th/product/VIVO-V70-FE-200MP-7000mAh-AMOLED-120Hz_PRD202603011307,out_of_stock; 12+256 Urban Silver SKU CE1-007449
+6932204520661,It_City_Price,16999,https://www.itcity.in.th/product/VIVO-V70-FE-200MP-7000mAh-AMOLED-120Hz_PRD202603011307,out_of_stock; 12+256 Ocean Blue SKU CE1-007448
+6932204520661,It_City_Stock_Availability,N,https://www.itcity.in.th/product/VIVO-V70-FE-200MP-7000mAh-AMOLED-120Hz_PRD202603011307,out_of_stock; 12+256 Ocean Blue SKU CE1-007448
+6942675405282,It_City_Price,54999,https://www.itcity.in.th/product/OPPO-Find-X9-Ultra-(12%2B512GB)-6.82-200MP-7050-mAh_PRD202608012211,out_of_stock; 12+512 Canyon Orange SKU CE1-007457; product name in batch says 12+512GB
+6942675405282,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-Find-X9-Ultra-(12%2B512GB)-6.82-200MP-7050-mAh_PRD202608012211,out_of_stock; 12+512 Canyon Orange SKU CE1-007457; product name in batch says 12+512GB
+9S7-14T235-281,It_City_Price,71990,https://www.itcity.in.th/product/(Notebook)-MSI-Prestige-14-Flip-AI%2B-The-Starry-Night-281THY_PRD202609012512,out_of_stock
+9S7-14T235-281,It_City_Stock_Availability,N,https://www.itcity.in.th/product/(Notebook)-MSI-Prestige-14-Flip-AI%2B-The-Starry-Night-281THY_PRD202609012512,out_of_stock
+199276812964,It_City_Price,20490,https://www.itcity.in.th/product/(Notebook)-LENOVO-IDP-SLIM-3-14IWC11-83RQ0078TA_PRD202608012122,stock 5
+199276812964,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook)-LENOVO-IDP-SLIM-3-14IWC11-83RQ0078TA_PRD202608012122,stock 5
+4711636584173,It_City_Price,39990,https://www.itcity.in.th/product/(Notebook)-ASUS-Vivobook-S14-S5406SA-OLED549WA_PRD202607011979,stock 1
+4711636584173,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook)-ASUS-Vivobook-S14-S5406SA-OLED549WA_PRD202607011979,stock 1
+4711636380713,It_City_Price,34990,https://www.itcity.in.th/product/(Notebook)-ASUS-Vivobook-S14-S3407CA-LY530WA_PRD202602011149,stock 1
+4711636380713,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook)-ASUS-Vivobook-S14-S3407CA-LY530WA_PRD202602011149,stock 1
+6932204547231,It_City_Price,15999,https://www.itcity.in.th/product/VIVO-V80-Lite-6.83-50-MP-10000-mAh_PRD202609012495,out_of_stock; 6+256 Emerald Green SKU CE1-007806
+6932204547231,It_City_Stock_Availability,N,https://www.itcity.in.th/product/VIVO-V80-Lite-6.83-50-MP-10000-mAh_PRD202609012495,out_of_stock; 6+256 Emerald Green SKU CE1-007806
+6932204547255,It_City_Price,15999,https://www.itcity.in.th/product/VIVO-V80-Lite-6.83-50-MP-10000-mAh_PRD202609012495,6+256 Dawn Black SKU CE1-007805 stock 1
+6932204547255,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/VIVO-V80-Lite-6.83-50-MP-10000-mAh_PRD202609012495,6+256 Dawn Black SKU CE1-007805 stock 1
+6932554426231,It_City_Price,22999,https://www.itcity.in.th/product/Xiaomi-17T-(12%2B256GB512GB)-6.59-50MP-6500mAh_PRD202605011512,out_of_stock; 12+512 Black
+6932554426231,It_City_Stock_Availability,N,https://www.itcity.in.th/product/Xiaomi-17T-(12%2B256GB512GB)-6.59-50MP-6500mAh_PRD202605011512,out_of_stock; 12+512 Black
+6932554426163,It_City_Price,22999,https://www.itcity.in.th/product/Xiaomi-17T-(12%2B256GB512GB)-6.59-50MP-6500mAh_PRD202605011512,"out_of_stock; 12+512, shop labels colour 'White' (= Opal White)"
+6932554426163,It_City_Stock_Availability,N,https://www.itcity.in.th/product/Xiaomi-17T-(12%2B256GB512GB)-6.59-50MP-6500mAh_PRD202605011512,"out_of_stock; 12+512, shop labels colour 'White' (= Opal White)"
+4711721129500,It_City_Price,30990,https://www.itcity.in.th/product/(Notebook-Gaming)-ACER-Aspire-7-A715-59G-70YV_PRD202608012303,stock 2; shop names it Aspire 7 A715-59G-70YV
+4711721129500,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook-Gaming)-ACER-Aspire-7-A715-59G-70YV_PRD202608012303,stock 2; shop names it Aspire 7 A715-59G-70YV
+6932554424510,It_City_Price,22999,https://www.itcity.in.th/product/Xiaomi-17T-(12%2B256GB512GB)-6.59-50MP-6500mAh_PRD202605011512,out_of_stock; 12+512 Violet
+6932554424510,It_City_Stock_Availability,N,https://www.itcity.in.th/product/Xiaomi-17T-(12%2B256GB512GB)-6.59-50MP-6500mAh_PRD202605011512,out_of_stock; 12+512 Violet
+DX13260C5016,It_City_Price,43690,https://www.itcity.in.th/product/(Notebook)-DELL-XPS-13-DX13260-DX13260C5016_PRD202608012275,stock 1
+DX13260C5016,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook)-DELL-XPS-13-DX13260-DX13260C5016_PRD202608012275,stock 1
+6939093021422,It_City_Price,10999,https://www.itcity.in.th/product/XIAOMI-Redmi-Note-17-5G-6.99-120Hz-50MP-7700mAh_PRD202608012229,8+256 Purple (5G) stock 3
+6939093021422,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/XIAOMI-Redmi-Note-17-5G-6.99-120Hz-50MP-7700mAh_PRD202608012229,8+256 Purple (5G) stock 3
+9S7-26VL11-002,It_City_Price,24990,https://www.itcity.in.th/product/(Notebook)-MSI-Modern-A16-LE-J1M-002TH_PRD202608012232,stock 6; SKU CO6-011852; check: shop writes model as J1M-002TH (no trailing Y)
+9S7-26VL11-002,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/(Notebook)-MSI-Modern-A16-LE-J1M-002TH_PRD202608012232,stock 6; SKU CO6-011852; check: shop writes model as J1M-002TH (no trailing Y)
+4894947119781,It_City_Price,16999,https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494,12+256 Silver Glacier stock 3
+4894947119781,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494,12+256 Silver Glacier stock 3
+4894947119767,It_City_Price,16999,https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494,out_of_stock; 12+256 Black Abyss
+4894947119767,It_City_Stock_Availability,N,https://www.itcity.in.th/product/INFINIX-X6891-GT-50-Pro-5G-6.78-50MP-6500mAh_PRD202605011494,out_of_stock; 12+256 Black Abyss
+199273713905,It_City_Price,34990,https://www.itcity.in.th/product/By-Order-(Notebook)-LENOVO-IDP-5-2-in-1-15AGP11-83UM0005TA_PRD202607011748,preorder; [By Order] item; page also shows 'คงเหลือ 1'
+199273713905,It_City_Stock_Availability,N,https://www.itcity.in.th/product/By-Order-(Notebook)-LENOVO-IDP-5-2-in-1-15AGP11-83UM0005TA_PRD202607011748,preorder; [By Order] item; page also shows 'คงเหลือ 1'
+6942675417391,It_City_Price,21999,https://www.itcity.in.th/product/OPPO-A7-Pro-Max-5G-(8%2B256GB)-6.78-50MP-10000-mAh_PRD202609012472,out_of_stock; 8+256 Surfing Blue
+6942675417391,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-A7-Pro-Max-5G-(8%2B256GB)-6.78-50MP-10000-mAh_PRD202609012472,out_of_stock; 8+256 Surfing Blue
+6942675419272,It_City_Price,17999,https://www.itcity.in.th/product/OPPO-A7-Pro-5G-(8%2B256GB)-6.57-50MP-8000-mAh_PRD202609012471,8+256 Surfing Blue stock 1
+6942675419272,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/OPPO-A7-Pro-5G-(8%2B256GB)-6.57-50MP-8000-mAh_PRD202609012471,8+256 Surfing Blue stock 1
+6932204547248,It_City_Price,13999,https://www.itcity.in.th/product/VIVO-V80-Lite-6.83-50-MP-10000-mAh_PRD202609012495,out_of_stock; 6+128 Dawn Black SKU CE1-007808
+6932204547248,It_City_Stock_Availability,N,https://www.itcity.in.th/product/VIVO-V80-Lite-6.83-50-MP-10000-mAh_PRD202609012495,out_of_stock; 6+128 Dawn Black SKU CE1-007808
+6942675419326,It_City_Price,15999,https://www.itcity.in.th/product/OPPO-A7-Pro-5G-(8%2B128GB)-6.57-50MP-8000-mAh_PRD202609012470,8+128 Shine Titanium stock 1
+6942675419326,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/OPPO-A7-Pro-5G-(8%2B128GB)-6.57-50MP-8000-mAh_PRD202609012470,8+128 Shine Titanium stock 1
+4711636690690,It_City_Price,28990,https://www.itcity.in.th/product/By-order-(Notebook)-ASUS-Vivobook-15-X1504MA-BQ3055WA_PRD202611012998,preorder; [By order] item; page also shows 'คงเหลือ 1'
+4711636690690,It_City_Stock_Availability,N,https://www.itcity.in.th/product/By-order-(Notebook)-ASUS-Vivobook-15-X1504MA-BQ3055WA_PRD202611012998,preorder; [By order] item; page also shows 'คงเหลือ 1'
+6942675419296,It_City_Price,17999,https://www.itcity.in.th/product/OPPO-A7-Pro-5G-(8%2B256GB)-6.57-50MP-8000-mAh_PRD202609012471,out_of_stock; 8+256 Shine Titanium
+6942675419296,It_City_Stock_Availability,N,https://www.itcity.in.th/product/OPPO-A7-Pro-5G-(8%2B256GB)-6.57-50MP-8000-mAh_PRD202609012471,out_of_stock; 8+256 Shine Titanium
+6942675419319,It_City_Price,15999,https://www.itcity.in.th/product/OPPO-A7-Pro-5G-(8%2B128GB)-6.57-50MP-8000-mAh_PRD202609012470,8+128 Bloom Pink stock 1
+6942675419319,It_City_Stock_Availability,Y,https://www.itcity.in.th/product/OPPO-A7-Pro-5G-(8%2B128GB)-6.57-50MP-8000-mAh_PRD202609012470,8+128 Bloom Pink stock 1
+6932204520661,Jaymart_Price,16999,https://jaymartstore.com/products/3BQ5Mzz5uU068TUeZ1QUBJ1RYTa,colour shown on page: Ocean Blue
+6932204520661,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3BQ5Mzz5uU068TUeZ1QUBJ1RYTa,colour shown on page: Ocean Blue
+6942675408214,Jaymart_Price,67499,https://jaymartstore.com/products/3CeRMs1tkpNwUd8KQwGYDkywehL,"16/1TB page: 2 swatches (Tundra Umber selected, Canyon Orange listed in page spec), neither marked sold out"
+6942675408214,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3CeRMs1tkpNwUd8KQwGYDkywehL,"16/1TB page: 2 swatches (Tundra Umber selected, Canyon Orange listed in page spec), neither marked sold out"
+6942675408207,Jaymart_Price,67499,https://jaymartstore.com/products/3CeRMs1tkpNwUd8KQwGYDkywehL,"16/1TB page: 2 swatches (Tundra Umber selected, Canyon Orange listed in page spec), neither marked sold out"
+6942675408207,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3CeRMs1tkpNwUd8KQwGYDkywehL,"16/1TB page: 2 swatches (Tundra Umber selected, Canyon Orange listed in page spec), neither marked sold out"
+195951419473,Jaymart_Price,96900,https://jaymartstore.com/products/3J7Rl9fYOP5ilXHwryQtRtlVe8o,out_of_stock; colour Silver selected; all 4 swatches marked sold out
+195951419473,Jaymart_Stock_Availability,N,https://jaymartstore.com/products/3J7Rl9fYOP5ilXHwryQtRtlVe8o,out_of_stock; colour Silver selected; all 4 swatches marked sold out
+195950640908,Jaymart_Price,80900,https://jaymartstore.com/products/32XkUM9ug6pLqGRElAZXftTvDyP,out_of_stock; colour Cosmic Orange selected; all 3 swatches marked sold out
+195950640908,Jaymart_Stock_Availability,N,https://jaymartstore.com/products/32XkUM9ug6pLqGRElAZXftTvDyP,out_of_stock; colour Cosmic Orange selected; all 3 swatches marked sold out
+6932554426231,Jaymart_Price,22999,https://jaymartstore.com/products/3DbbDG8bwKGCvPAULmTMUnapYhm,colour shown on page: Black
+6932554426231,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3DbbDG8bwKGCvPAULmTMUnapYhm,colour shown on page: Black
+6939093021422,Jaymart_Price,11999,https://jaymartstore.com/products/3HiY5uQxx5E3781ULS5zTchyPBm,colour Celestial Purple selected; browser tab title says Pre-Order but page body has no pre-order text and shows normal add-to-cart
+6939093021422,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3HiY5uQxx5E3781ULS5zTchyPBm,colour Celestial Purple selected; browser tab title says Pre-Order but page body has no pre-order text and shows normal add-to-cart
+4894947119781,Jaymart_Price,16999,https://jaymartstore.com/products/3CSviD0bOIS1yHM2mB0zKgQ65mt,colour shown on page: Silver Glacier
+4894947119781,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3CSviD0bOIS1yHM2mB0zKgQ65mt,colour shown on page: Silver Glacier
+6942103180859,Jaymart_Price,16990,https://jaymartstore.com/products/39mUfHH0cxFD5wNmUVZufchllrG,"out_of_stock; preorder; 2 swatches (gray, green; 12/256 Wi-Fi), both marked sold out; page title says Pre-Order"
+6942103180859,Jaymart_Stock_Availability,N,https://jaymartstore.com/products/39mUfHH0cxFD5wNmUVZufchllrG,"out_of_stock; preorder; 2 swatches (gray, green; 12/256 Wi-Fi), both marked sold out; page title says Pre-Order"
+6942103181160,Jaymart_Price,16990,https://jaymartstore.com/products/39mUfHH0cxFD5wNmUVZufchllrG,"out_of_stock; preorder; 2 swatches (gray, green; 12/256 Wi-Fi), both marked sold out; page title says Pre-Order"
+6942103181160,Jaymart_Stock_Availability,N,https://jaymartstore.com/products/39mUfHH0cxFD5wNmUVZufchllrG,"out_of_stock; preorder; 2 swatches (gray, green; 12/256 Wi-Fi), both marked sold out; page title says Pre-Order"
+6942675417391,Jaymart_Price,21999,https://jaymartstore.com/products/3InZr4UU3LHAmIJSHFPP0LnyxGh,"2 swatches (page lists Surfing Blue, Lunar Black), none sold out"
+6942675417391,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3InZr4UU3LHAmIJSHFPP0LnyxGh,"2 swatches (page lists Surfing Blue, Lunar Black), none sold out"
+6942675419272,Jaymart_Price,17999,https://jaymartstore.com/products/3InZ4j67CwEiWSY3dpQC4Xw0thD,"3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out; page title says 8/256GB but its spec text says 8+128GB"
+6942675419272,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3InZ4j67CwEiWSY3dpQC4Xw0thD,"3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out; page title says 8/256GB but its spec text says 8+128GB"
+6942675419326,Jaymart_Price,15999,https://jaymartstore.com/products/3InYHLmLfje7sCSgfGeHNDzmU3J,"3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out"
+6942675419326,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3InYHLmLfje7sCSgfGeHNDzmU3J,"3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out"
+6942675419296,Jaymart_Price,17999,https://jaymartstore.com/products/3InZ4j67CwEiWSY3dpQC4Xw0thD,"3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out; page title says 8/256GB but its spec text says 8+128GB"
+6942675419296,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3InZ4j67CwEiWSY3dpQC4Xw0thD,"3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out; page title says 8/256GB but its spec text says 8+128GB"
+6942675419319,Jaymart_Price,15999,https://jaymartstore.com/products/3InYHLmLfje7sCSgfGeHNDzmU3J,"3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out"
+6942675419319,Jaymart_Stock_Availability,Y,https://jaymartstore.com/products/3InYHLmLfje7sCSgfGeHNDzmU3J,"3 swatches (Surfing Blue, Shine Titanium, Bloom Pink), none sold out"
+6932204521286,Jib_Price,16999,https://www.jib.co.th/web/product/readProduct/87039,out_of_stock
+6932204521286,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/87039,out_of_stock
+6932204521309,Jib_Price,16999,https://www.jib.co.th/web/product/readProduct/87040,
+6932204521309,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/87040,
+6932204520661,Jib_Price,16999,https://www.jib.co.th/web/product/readProduct/87038,out_of_stock
+6932204520661,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/87038,out_of_stock
+4711636497183,Jib_Price,32990,https://www.jib.co.th/web/product/readProduct/84538,
+4711636497183,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/84538,
+195951413846,Jib_Price,100900,https://www.jib.co.th/web/product/readProduct/87850,
+195951413846,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/87850,
+9S7-14T235-281,Jib_Price,71990,https://www.jib.co.th/web/product/readProduct/87808,
+9S7-14T235-281,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/87808,
+9S7-15A341-232,Jib_Price,46490,https://www.jib.co.th/web/product/readProduct/85790,
+9S7-15A341-232,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85790,
+199275064623,Jib_Price,27990,https://www.jib.co.th/web/product/readProduct/86282,
+199275064623,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/86282,
+199276812964,Jib_Price,29490,https://www.jib.co.th/web/product/readProduct/85721,
+199276812964,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85721,
+4711636685535,Jib_Price,33990,https://www.jib.co.th/web/product/readProduct/86868,
+4711636685535,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/86868,
+4711636562027,Jib_Price,34990,https://www.jib.co.th/web/product/readProduct/85599,
+4711636562027,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85599,
+4711636219914,Jib_Price,39990,https://www.jib.co.th/web/product/readProduct/80035,out_of_stock
+4711636219914,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/80035,out_of_stock
+4711636584173,Jib_Price,36990,https://www.jib.co.th/web/product/readProduct/85607,
+4711636584173,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85607,
+4711636380713,Jib_Price,31990,https://www.jib.co.th/web/product/readProduct/83145,
+4711636380713,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/83145,
+4711474511478,Jib_Price,45990,https://www.jib.co.th/web/product/readProduct/79731,out_of_stock
+4711474511478,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/79731,out_of_stock
+6932204547231,Jib_Price,15999,https://www.jib.co.th/web/product/readProduct/88310,
+6932204547231,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88310,
+6932204547255,Jib_Price,15999,https://www.jib.co.th/web/product/readProduct/88311,
+6932204547255,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88311,
+4711721129500,Jib_Price,28990,https://www.jib.co.th/web/product/readProduct/86863,
+4711721129500,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/86863,
+DX13260C5016,Jib_Price,43190,https://www.jib.co.th/web/product/readProduct/86740,
+DX13260C5016,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/86740,
+9S7-26VL11-002,Jib_Price,24990,https://www.jib.co.th/web/product/readProduct/87166,out_of_stock
+9S7-26VL11-002,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/87166,out_of_stock
+6942103180859,Jib_Price,16990,https://www.jib.co.th/web/product/readProduct/84844,
+6942103180859,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/84844,
+199273713905,Jib_Price,39990,https://www.jib.co.th/web/product/readProduct/85112,
+199273713905,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/85112,
+6942103181160,Jib_Price,16990,https://www.jib.co.th/web/product/readProduct/84845,
+6942103181160,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/84845,
+6942675417391,Jib_Price,21999,https://www.jib.co.th/web/product/readProduct/88203,
+6942675417391,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88203,
+4711636494014,Jib_Price,56990,https://www.jib.co.th/web/product/readProduct/84243,out_of_stock
+4711636494014,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/84243,out_of_stock
+4711636445979,Jib_Price,22990,https://www.jib.co.th/web/product/readProduct/84702,out_of_stock
+4711636445979,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/84702,out_of_stock
+821844612798,Jib_Price,23990,https://www.jib.co.th/web/product/readProduct/85193,out_of_stock
+821844612798,Jib_Stock_Availability,N,https://www.jib.co.th/web/product/readProduct/85193,out_of_stock
+6942675419272,Jib_Price,17999,https://www.jib.co.th/web/product/readProduct/88206,
+6942675419272,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88206,
+6932204547248,Jib_Price,13999,https://www.jib.co.th/web/product/readProduct/88309,
+6932204547248,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88309,
+6942675419326,Jib_Price,15999,https://www.jib.co.th/web/product/readProduct/88211,
+6942675419326,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88211,
+4711636690690,Jib_Price,23990,https://www.jib.co.th/web/product/readProduct/87357,
+4711636690690,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/87357,
+6942675419296,Jib_Price,17999,https://www.jib.co.th/web/product/readProduct/88208,
+6942675419296,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88208,
+6942675419319,Jib_Price,15999,https://www.jib.co.th/web/product/readProduct/88210,
+6942675419319,Jib_Stock_Availability,Y,https://www.jib.co.th/web/product/readProduct/88210,
+6932204520661,Speedcom_Price,16999,https://speedcom.co.th/products/6932204520661,out_of_stock
+6932204520661,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/6932204520661,out_of_stock
+4711636497183,Speedcom_Price,32990,https://speedcom.co.th/products/asus-d3407ka-oled511wa,
+4711636497183,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-d3407ka-oled511wa,
+9S7-14T235-281,Speedcom_Price,71990,https://speedcom.co.th/products/msi-prestige-14-flip-ai-281thy,out_of_stock
+9S7-14T235-281,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/msi-prestige-14-flip-ai-281thy,out_of_stock
+9S7-15A341-232,Speedcom_Price,46490,https://speedcom.co.th/products/msi-prestige-16-ai-evo-b2vmg-232th,out_of_stock
+9S7-15A341-232,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/msi-prestige-16-ai-evo-b2vmg-232th,out_of_stock
+199275064623,Speedcom_Price,22490,https://speedcom.co.th/products/lenovo-ideapad-slim-3-15-3-inch-laptop-15iwc11,
+199275064623,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/lenovo-ideapad-slim-3-15-3-inch-laptop-15iwc11,
+4711636562027,Speedcom_Price,34990,https://speedcom.co.th/products/asus-s3607aa-oled503wa,
+4711636562027,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-s3607aa-oled503wa,
+4711636219914,Speedcom_Price,37490,https://speedcom.co.th/products/asus-p5405csa-nz0320ws,
+4711636219914,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-p5405csa-nz0320ws,
+4711636380713,Speedcom_Price,31990,https://speedcom.co.th/products/asus-s3407ca-ly530wa,
+4711636380713,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-s3407ca-ly530wa,
+4711474511478,Speedcom_Price,45990,https://speedcom.co.th/products/acer-phn16s-71-529c,out_of_stock
+4711474511478,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/acer-phn16s-71-529c,out_of_stock
+4711721129500,Speedcom_Price,28990,https://speedcom.co.th/products/acer-a715-59g-70yv,
+4711721129500,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/acer-a715-59g-70yv,
+DX13260C5016,Speedcom_Price,43690,https://speedcom.co.th/products/dell-xps-dx13260c5016-sky,
+DX13260C5016,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/dell-xps-dx13260c5016-sky,
+9S7-26VL11-002,Speedcom_Price,24990,https://speedcom.co.th/products/msi-modern-a16-le-j1m-002thy,out_of_stock
+9S7-26VL11-002,Speedcom_Stock_Availability,N,https://speedcom.co.th/products/msi-modern-a16-le-j1m-002thy,out_of_stock
+199273713905,Speedcom_Price,34990,https://speedcom.co.th/products/lenovo-ip5-2-in-1-15agp11-83um0005ta,
+199273713905,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/lenovo-ip5-2-in-1-15agp11-83um0005ta,
+4711636494014,Speedcom_Price,56990,https://speedcom.co.th/products/asus-fa608umi-tu167w,
+4711636494014,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-fa608umi-tu167w,
+4711636445979,Speedcom_Price,21990,https://speedcom.co.th/products/asus-m1504fa-bq518wa,
+4711636445979,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/asus-m1504fa-bq518wa,
+821844612798,Speedcom_Price,20990,https://speedcom.co.th/products/hp-laptop-15-fd1578tu,
+821844612798,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/hp-laptop-15-fd1578tu,
+4711636619516,Speedcom_Price,41990,https://speedcom.co.th/products/%E0%B9%82%E0%B8%99%E0%B9%8A%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84-asus-vivobook-14-flip-tp3407aa-sg778wa,
+4711636619516,Speedcom_Stock_Availability,Y,https://speedcom.co.th/products/%E0%B9%82%E0%B8%99%E0%B9%8A%E0%B8%95%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84-asus-vivobook-14-flip-tp3407aa-sg778wa,
+195951413846,Studio7_Stock_Availability,Y,https://www.studio7thailand.com/th/p/apple-iphone-series/iphone-18-pro/apple-iphone-18-pro-max-2tb-burgundy-195951413846_dx91m1,"product page: SKU 195951413846, button หยิบใส่ตะกร้า"
+195951419473,Studio7_Stock_Availability,Y,https://www.studio7thailand.com/th/p/apple-iphone-series/iphone-18-pro/apple-iphone-18-pro-2tb-silver-195951419473_zj1p8v,"product page: SKU 195951419473, button หยิบใส่ตะกร้า"
+195950641103,Studio7_Stock_Availability,N,https://www.studio7thailand.com/th/p/apple-iphone-series/iphone-17-pro-series/apple-iphone-17-pro-max-2tb-deep-blue-195950641103_dx9n51,out_of_stock; product page: สินค้าหมด เตือนฉันเมื่อพร้อมจำหน่าย; ราคาเต็ม 80900
+195950640908,Studio7_Stock_Availability,N,https://www.studio7thailand.com/th/p/apple-iphone-series/iphone-17-pro-series/apple-iphone-17-pro-max-2tb-cosmic-orange-195950640908_d12lm5,out_of_stock; product page: สินค้าหมด เตือนฉันเมื่อพร้อมจำหน่าย; ราคาเต็ม 80900
+8806099234898,Tgfone_Price,61900,https://www.tgfone.com/product/detail/5671/Samsung-Galaxy-Z-Fold-8-5G-12-256GB-Lavender,
+8806099234898,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5671/Samsung-Galaxy-Z-Fold-8-5G-12-256GB-Lavender,
+6942675405282,Tgfone_Price,54999,https://www.tgfone.com/product/detail/5505/OPPO-Find-X9-Ultra-5G-12-512GB-Canyon-Orange,
+6942675405282,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5505/OPPO-Find-X9-Ultra-5G-12-512GB-Canyon-Orange,
+6942675408214,Tgfone_Price,69999,https://www.tgfone.com/product/detail/5507/OPPO-Find-X9-Ultra-5G-16-1TB-Canyon-Orange,
+6942675408214,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5507/OPPO-Find-X9-Ultra-5G-16-1TB-Canyon-Orange,
+195951413846,Tgfone_Price,100900,https://www.tgfone.com/product/detail/5875/Apple-iPhone-18-Pro-Max-2TB-Burgundy,preorder
+195951413846,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5875/Apple-iPhone-18-Pro-Max-2TB-Burgundy,preorder
+195951419473,Tgfone_Price,96900,https://www.tgfone.com/product/detail/5862/Apple-iPhone-18-Pro-2TB-Silver,preorder
+195951419473,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5862/Apple-iPhone-18-Pro-2TB-Silver,preorder
+6932204547231,Tgfone_Price,15999,https://www.tgfone.com/product/detail/5889/vivo-V80-lite-5G-6-256GB-Emerald-Green,
+6932204547231,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5889/vivo-V80-lite-5G-6-256GB-Emerald-Green,
+6932204547255,Tgfone_Price,15999,https://www.tgfone.com/product/detail/5890/vivo-V80-lite-5G-6-256GB-Dawn-Black,
+6932204547255,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5890/vivo-V80-lite-5G-6-256GB-Dawn-Black,
+6939093021422,Tgfone_Price,12999,https://www.tgfone.com/product/detail/5826/Xiaomi-Redmi-Note-17-5G-8-256GB-Celestial-Purple,
+6939093021422,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5826/Xiaomi-Redmi-Note-17-5G-8-256GB-Celestial-Purple,
+4894947119781,Tgfone_Price,16999,https://www.tgfone.com/product/detail/5597/infinix-GT-50-Pro-5G-12-256GB-SILVER-GLACIER,
+4894947119781,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5597/infinix-GT-50-Pro-5G-12-256GB-SILVER-GLACIER,
+4894947119767,Tgfone_Price,16999,https://www.tgfone.com/product/detail/5595/infinix-GT-50-Pro-5G-12-256GB-BLACK-ABYSS,
+4894947119767,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5595/infinix-GT-50-Pro-5G-12-256GB-BLACK-ABYSS,
+6936520898947,Tgfone_Price,29999,https://www.tgfone.com/product/detail/5540/HONOR-600-Pro-5G-12-512GB-Orange,
+6936520898947,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5540/HONOR-600-Pro-5G-12-512GB-Orange,
+6942675417391,Tgfone_Price,21999,https://www.tgfone.com/product/detail/5883/OPPO-A7-Pro-Max-5G-8-256GB-Surfing-Blue,
+6942675417391,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5883/OPPO-A7-Pro-Max-5G-8-256GB-Surfing-Blue,
+6942675419272,Tgfone_Price,17999,https://www.tgfone.com/product/detail/5880/OPPO-A7-Pro-5G-8-256GB-Surfing-Blue,
+6942675419272,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5880/OPPO-A7-Pro-5G-8-256GB-Surfing-Blue,
+6932204547248,Tgfone_Price,13999,https://www.tgfone.com/product/detail/5887/vivo-V80-lite-5G-6-128GB-Dawn-Black,out_of_stock
+6932204547248,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5887/vivo-V80-lite-5G-6-128GB-Dawn-Black,out_of_stock
+6942675419326,Tgfone_Price,15999,https://www.tgfone.com/product/detail/5879/OPPO-A7-Pro-5G-8-128GB-Shine-Titanium,out_of_stock
+6942675419326,Tgfone_Stock_Availability,N,https://www.tgfone.com/product/detail/5879/OPPO-A7-Pro-5G-8-128GB-Shine-Titanium,out_of_stock
+6942675419296,Tgfone_Price,17999,https://www.tgfone.com/product/detail/5881/OPPO-A7-Pro-5G-8-256GB-Shine-Titanium,
+6942675419296,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5881/OPPO-A7-Pro-5G-8-256GB-Shine-Titanium,
+6942675419319,Tgfone_Price,15999,https://www.tgfone.com/product/detail/5877/OPPO-A7-Pro-5G-8-128GB-Bloom-Pink,
+6942675419319,Tgfone_Stock_Availability,Y,https://www.tgfone.com/product/detail/5877/OPPO-A7-Pro-5G-8-128GB-Bloom-Pink,
