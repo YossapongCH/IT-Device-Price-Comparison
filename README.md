@@ -84,7 +84,6 @@ GitHub Desktop             Commit + Push = 1 เวอร์ชัน (ย้อ
 - ทุก commit = 1 เวอร์ชัน ดูได้ที่ปุ่ม **Commits** บนหน้า repo
 - ไฟล์ Excel ดูความต่างบน GitHub ไม่ได้ ให้ดู `output/csv/` แทน (เห็นทีละแถว)
 - ย้อนกลับ: GitHub Desktop → History → คลิกขวา commit → **Revert changes in commit**
-- `export_*.xlsx` (ไฟล์ภายในบริษัท) ถูกกันไว้ใน `.gitignore` ห้ามขึ้น repo
 
 ## ข้อจำกัดที่ควรรู้
 - การเก็บข้อมูลใช้ลิมิตของ subscription ทำทีละชุด และใช้ Sonnet เสมอ
