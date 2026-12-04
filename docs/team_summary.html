@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>สรุปงาน Price Agent</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm team report, conclusion first, every fact once
+   IDEA: a production line card from a workshop — stations, a return loop, a batch tally board
+   PICTURE: the 3-agent line with the "bounce back" loop + 8-slot batch board
+   COLOUR and TYPE: white, ink, ultramarine accent; Noto Serif Thai titles + IBM Plex Sans Thai
+   LAYOUT: one reading column, wide figure band, tables in .scroll / .stack */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#5d6170,#a3a6b8);
+--line:light-dark(#dfe1e8,#2a2c3d);--acc:light-dark(#1d2bd8,#8f99ff);--accbg:light-dark(#eef0ff,#181b3a);--warn:light-dark(#a4480a,#ffb27a);--ok:light-dark(#1d7a46,#6fd69b);--card:light-dark(#f6f7fa,#14162a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "IBM Plex Sans Thai",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+h1,h2{font-family:"Noto Serif Thai",serif;line-height:1.25;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(28px,4.4vw,44px)}h2{font-size:clamp(22px,2.6vw,28px);margin-top:.2em}
+h3{font-size:17px;margin:0 0 .3em}
+p{max-width:70ch;margin:.4em 0 .9em}.mute{color:var(--mute)}small{font-size:13.5px}
+.lede{font-size:18px;max-width:62ch}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0 8px}
+.kpi{border-top:3px solid var(--acc);padding:10px 2px}.kpi b{display:block;font-size:clamp(24px,3vw,32px);font-family:"Noto Serif Thai",serif;line-height:1.2;white-space:nowrap}
+.kpi span{font-size:14px;color:var(--mute)}
+.line{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr) 34px minmax(0,1fr) 34px minmax(0,.8fr);align-items:stretch;margin-top:26px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 14px 12px}
+.st.ag{background:var(--accbg);border-color:color-mix(in srgb,var(--acc) 35%,transparent)}
+.st .n{font-size:13px;color:var(--acc);font-weight:600}.st h3{margin-top:2px}.st p{font-size:14.5px;margin:0;line-height:1.55}
+.ar{display:flex;align-items:center;justify-content:center;color:var(--acc);font-size:22px}
+.loop{grid-column:1/4;margin-top:8px;border:2px dashed var(--acc);border-top:0;border-radius:0 0 12px 12px;height:22px;position:relative}
+.loop span{position:absolute;left:50%;bottom:-12px;transform:translateX(-50%);background:var(--bg);padding:0 8px;font-size:13.5px;color:var(--acc);white-space:nowrap}
+.board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin-top:40px}
+.slot{border:1px solid var(--line);border-radius:8px;padding:8px 6px;text-align:center;font-size:13.5px;line-height:1.35}
+.slot b{display:block;font-size:16px}.slot.done{background:var(--acc);color:#fff;border-color:var(--acc)}
+.slot.new{border-style:dashed;border-color:var(--warn)}
+.legend{font-size:13.5px;color:var(--mute);margin-top:8px}
+.agents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:14px}
+.agents article{border-top:2px solid var(--ink);padding-top:12px}
+ul{padding-inline-start:1.2em;margin:.3em 0 .8em}li{margin:.2em 0}
+.sub{font-weight:600;font-size:14px;color:var(--acc);margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0 6px}
+th,td{border-bottom:1px solid var(--line);padding:7px 10px;text-align:left}th{font-weight:600;color:var(--mute);font-size:14px}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.note{border-inline-start:3px solid var(--warn);padding:4px 0 4px 14px;margin:14px 0}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.88em;background:var(--card);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+hr{border:0;border-top:1px solid var(--line);margin:0}
+.scroll{overflow-x:auto}
+@media(max-width:860px){.agents,.two{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.line{grid-template-columns:minmax(0,1fr)}.ar{transform:rotate(90deg);height:30px}.loop{display:none}
+.board{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<section class="band"><div class="wrap">
+<h1>Price Agent เก็บข้อมูลครบ 159 สินค้าแล้ว ทั้ง 3 agent ทำงานครบวงจร</h1>
+<p class="lede">ระบบ agent 3 ตัวบน Claude Code (ใช้ subscription ไม่ใช้ API key) หาราคา สต็อก และ spec ของโน้ตบุ๊ก/มือถือจาก 8 ร้าน ตรวจทุกค่าก่อนลง Excel แล้วเก็บประวัติทุกเวอร์ชันบน GitHub ทีมกำหนดขอบเขตไว้ที่ 159 สินค้า ซึ่งทำเสร็จครบแล้ว</p>
+<div class="kpis">
+ <div class="kpi"><b>159</b><span>สินค้าที่ทำเสร็จ (ครบขอบเขต)</span></div>
+ <div class="kpi"><b>4 รอบ</b><span>ทดลอง + ชุด 1–3</span></div>
+ <div class="kpi"><b>886</b><span>ช่องราคา/สต็อกที่เติม</span></div>
+ <div class="kpi"><b>148</b><span>แถว spec (โน้ตบุ๊ก 71, มือถือ 77)</span></div>
+</div>
+
+<div class="line" aria-label="ขั้นตอนการทำงาน">
+ <div class="st ag"><div class="n">Agent 1</div><h3>price-collector</h3><p>เปิดหน้าสินค้าจริงทีละร้าน เก็บราคา สต็อก และ spec</p></div>
+ <div class="ar">→</div>
+ <div class="st ag"><div class="n">Agent 2</div><h3>data-validator</h3><p>ตรวจ 4 ชั้น ผ่านค่อยส่งต่อ ไม่ผ่านตีกลับ</p></div>
+ <div class="ar">→</div>
+ <div class="st ag"><div class="n">Agent 3</div><h3>db-loader</h3><p>ลงเฉพาะค่าที่ผ่าน + จดที่มา + CSV + CHANGELOG</p></div>
+ <div class="ar">→</div>
+ <div class="st"><div class="n">GitHub</div><h3>Commit + Push</h3><p>ทุกเวอร์ชันย้อนดูได้</p></div>
+ <div class="loop"><span>ตีกลับให้แก้ สูงสุด 3 รอบ</span></div>
+</div>
+
+</div></section>
+
+<hr>
+<section class="band"><div class="wrap">
+<h2>แต่ละ agent ทำอะไร และทำอะไรไปแล้ว</h2>
+<div class="agents">
+<article>
+ <h3>Agent 1 · price-collector</h3>
+ <p class="mute"><small>เก็บข้อมูลจากเว็บ อ่านอย่างเดียว ไม่ login ไม่กดตะกร้า</small></p>
+ <ul>
+  <li>แยก 1 agent ต่อร้าน: Advice, JIB, IT City, iHAVECPU, Speedcom, TG Fone, Jaymart, Studio7</li>
+  <li>ราคาและสต็อก (Y/N) ต้องมาจาก<b>หน้าสินค้าจริง</b> ไม่เอาจากหน้าผลค้นหา และต้องเป็นรุ่นย่อยตรงเป๊ะ</li>
+  <li>Spec อ่านจากหน้า BNN ก่อน ขาดค่อยหาเว็บอื่น</li>
+  <li>ข้ามร้านที่ไม่ขายหมวดนั้นทันที เช่น Studio7 ขายแต่ Apple</li>
+  <li>จด log การค้นหาทุกร้านทุกสินค้า รอบหน้าใช้ URL เดิมซ้ำได้</li>
+ </ul>
+ <div class="sub">เครื่องมือ</div>
+ <ul><li>Browser ในแอป: Advice, iHAVECPU, IT City, Speedcom, Jaymart</li><li>WebFetch: JIB, TG Fone, Studio7</li><li>WebSearch: หา URL หน้าสินค้า</li></ul>
+</article>
+<article>
+ <h3>Agent 2 · data-validator</h3>
+ <p class="mute"><small>ด่านตรวจก่อนลงไฟล์</small></p>
+ <ul>
+  <li>ชั้น 1–3 ตรวจทุกค่า: รูปแบบ ช่วงราคาสมเหตุสมผล รุ่นตรง</li>
+  <li>ชั้น 4 สุ่มเปิดเว็บเช็กเอง ≤10 หน้าต่อร้าน</li>
+  <li>ไม่ผ่าน → ตีกลับ collector ตัวเดิมพร้อมเหตุผล สูงสุด 3 รอบ</li>
+ </ul>
+ <div class="sub">ที่จับได้จริงแล้ว</div>
+ <ul>
+  <li>TG Fone 9 ราคาเอามาจากหน้าค้นหา ต่ำกว่าจริง → แก้แล้ว</li>
+  <li>iHAVECPU สต็อก 3 ตัวผิด Y → N</li>
+  <li>Legion 5 ร้านหนึ่งเป็นรุ่นย่อยผิด → ตั้งเป็นว่าง</li>
+  <li>IT City ราคา/สต็อกผิด 2 ตัว และชื่อ spec มือถือไม่ตรงมาตรฐาน 3 ตัว</li>
+ </ul>
+</article>
+<article>
+ <h3>Agent 3 · db-loader</h3>
+ <p class="mute"><small>ลงไฟล์ด้วยสคริปต์ ไม่แก้มือ</small></p>
+ <ul>
+  <li>ลงเฉพาะค่าที่ผ่านการตรวจใน <code>output/Product_List_filled.xlsx</code></li>
+  <li>ไฟล์หลักไม่ถูกแตะ</li>
+  <li>ราคาใหม่ทับราคาเก่าได้ จดค่าเดิมไว้ในชีต <code>price_sources</code> พร้อม URL ที่มา</li>
+  <li>ส่งออกทุกชีตเป็น CSV ให้ GitHub แสดงทีละแถวว่าค่าไหนเปลี่ยน</li>
+  <li>เขียน <code>CHANGELOG.md</code> ต่อท้ายให้เองทุกครั้งที่ลงไฟล์</li>
+  <li>มีชีต <code>ER_Diagram</code> แสดงตาราง PK/FK และผลตรวจคีย์</li>
+ </ul>
+</article>
+</div>
+</div></section>
+
+<hr>
+<section class="band"><div class="wrap">
+<h2>ผลแต่ละชุด</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>ชุด</th><th>วันที่</th><th class="r">ช่องราคา/สต็อก</th><th class="r">spec โน้ตบุ๊ก</th><th class="r">spec มือถือ</th><th class="r">สะสม</th></tr></thead>
+<tbody id="batches"></tbody></table></div>
+<p class="mute"><small>* รวมการเช็กสต็อกซ้ำ 60 สินค้า (140 ช่อง และอัปเดตราคาทับ 21 ช่อง) · ที่มา: CHANGELOG.md</small></p>
+
+<div class="two">
+<div>
+<h3>ชุด 2 แยกตามร้าน</h3>
+<div class="scroll"><table><thead><tr><th>ร้าน</th><th class="r">ราคา</th><th class="r">มีของ</th><th class="r">หมด</th></tr></thead><tbody id="s2"></tbody></table></div>
+</div>
+<div>
+<h3>ชุด 3 แยกตามร้าน</h3>
+<div class="scroll"><table><thead><tr><th>ร้าน</th><th class="r">ราคา</th><th class="r">มีของ</th><th class="r">หมด</th></tr></thead><tbody id="s3"></tbody></table></div>
+</div>
+</div>
+<p class="mute"><small>Studio7 ขายเฉพาะ Apple ชุดที่ไม่มี Apple จึงเป็น 0</small></p>
+</div></section>
+
+<hr>
+<section class="band"><div class="wrap two">
+<div>
+<h2>Version control บน GitHub</h2>
+<ul>
+ <li>Repo ส่วนตัว <code>IT-Device-Price-Comparison</code> ใช้ผ่าน GitHub Desktop</li>
+ <li>ทุก commit = 1 เวอร์ชัน ดูได้ที่ปุ่ม <b>Commits</b> ย้อนกลับได้ด้วย Revert</li>
+ <li><code>output/csv/</code> เห็นราคาที่เปลี่ยนทีละแถว ส่วน <code>CHANGELOG.md</code> สรุปทุกรอบเป็นภาษาคน</li>
+ <li>ไฟล์ export ภายในของบริษัท (<code>export_*.xlsx</code>) ถูกกันไม่ให้ขึ้น repo</li>
+</ul>
+<h2>ประหยัด token</h2>
+<ul>
+ <li>ทุก agent ใช้ Sonnet และเปิด session ใหม่ทุกชุด</li>
+ <li>รายงานครั้งเดียวต่อชุด ข้ามร้านที่ไม่ขายหมวดนั้น อ่าน spec จาก BNN หน้าเดียว</li>
+ <li>อ่านหน้าเว็บเป็นข้อความ ไม่ถ่าย screenshot</li>
+</ul>
+</div>
+<div>
+<h2>ถ้าจะเก็บข้อมูลเพิ่มในอนาคต</h2>
+<ol>
+ <li>ทุกคนใช้<b>บัญชี Claude ของตัวเอง</b> และ clone repo ด้วย GitHub Desktop</li>
+ <li>กด Pull ก่อน แล้วจองชุดใน <code>CHANGELOG.md</code> แล้ว push ทันที</li>
+ <li>เปิด session ใหม่ ตั้งโมเดลเป็น Sonnet แล้วพิมพ์ <code>อ่าน docs/RUNBOOK.md แล้วทำชุดที่ N</code></li>
+ <li>เจ้าของ repo คนเดียวเป็นคนลง Excel (Excel รวมงานที่แก้พร้อมกันไม่ได้)</li>
+</ol>
+<div class="note"><b>ขอบเขตงาน:</b> ทีมตัดสินค้าที่เหลือออก งานเก็บข้อมูลปิดที่ 159 สินค้า ไฟล์ชุด 4–8 ยังเก็บไว้ถ้าจะทำต่อ</div>
+</div>
+</div></section>
+
+<hr>
+<section class="band"><div class="wrap">
+<h2>เรื่องที่ต้องตัดสินใจ / แจ้งเจ้าของข้อมูล</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>เรื่อง</th><th>รายละเอียด</th></tr></thead>
+<tbody id="issues"></tbody></table></div>
+</div></section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const B=[["ทดลอง + 1","1 ธ.ค.","278*","30","19","60"],["2","1 ธ.ค.","288","21","29","110"],["3","2 ธ.ค.","320","20","29","159"]];
+document.getElementById('batches').innerHTML=B.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td>${r.slice(2).map(v=>`<td class="r">${esc(v)}</td>`).join('')}</tr>`).join('');
+const S2=[["Advice",35,33,2],["JIB",32,19,13],["IT City",28,14,14],["TG Fone",18,12,6],["Speedcom",14,7,7],["Jaymart",9,7,2],["iHAVECPU",8,5,3],["Studio7",0,"–","–"]];
+const S3=[["Advice",34,34,10],["JIB",33,25,8],["IT City",28,12,16],["Speedcom",17,12,5],["TG Fone",17,13,4],["Jaymart",15,11,4],["iHAVECPU",9,8,1],["Studio7",4,2,2]];
+const row=r=>`<tr><td>${esc(r[0])}</td>${r.slice(1).map(v=>`<td class="r">${esc(v)}</td>`).join('')}</tr>`;
+document.getElementById('s2').innerHTML=S2.map(row).join('');
+document.getElementById('s3').innerHTML=S3.map(row).join('');
+const I=[["Legion 5 (828143141226)","คอลัมน์ Model ในไฟล์หลักเป็น 83VK004BTA แต่รุ่นจริงคือ 83VK00B4TA (24GB)"],
+["199276134370","Model 83LT002YTA ไม่ตรงกับชื่อสินค้า 83LT009CTA"],
+["196388335244","เป็นคีย์บอร์ด แต่อยู่ในกลุ่ม Notebook"],
+["Product_Group_ID 3 (iPhone)","ยังไม่มีในชีต Product_Group ทำให้ FK อ้างอิงไม่ครบ"],
+["6901443045945","หา spec ไม่เจอ ชื่อสินค้าไม่ระบุ RAM/ความจุ"],
+["Benchmark","ไฟล์ benchmark เก่า จับคู่ CPU ได้ 4/75 และชิปมือถือ 12/83 ควรหาไฟล์ใหม่"]];
+document.getElementById('issues').innerHTML=I.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

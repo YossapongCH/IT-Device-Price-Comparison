@@ -164,6 +164,8 @@ def export_csv(wb):
     import csv
     CSV_DIR.mkdir(parents=True, exist_ok=True)
     for ws in wb.worksheets:
+        if ws.title == "ER_Diagram":
+            continue  # ชีตภาพ ไม่ใช่ข้อมูล
         with open(CSV_DIR / f"{ws.title.replace(' ', '_')}.csv", "w", newline="", encoding="utf-8-sig") as f:
             csv.writer(f).writerows(ws.iter_rows(values_only=True))
 

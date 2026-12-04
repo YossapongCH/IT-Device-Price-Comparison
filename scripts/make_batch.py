@@ -69,8 +69,12 @@ def main():
     if sys.argv[2] == "all":
         first = int(sys.argv[3])
         size = int(sys.argv[4]) if len(sys.argv) > 4 else 50
+        num = first
         for k in range(0, len(items), size):
-            write_batch(first + k // size, items[k:k + size])
+            while (BATCH_DIR / f"batch_{num:02d}.json").exists():
+                num += 1  # ข้ามเลขที่มีไฟล์แล้ว โดยไม่ทิ้งสินค้าชุดนี้ (บั๊กเดิมทำให้ 50 ตัวหลุด)
+            write_batch(num, items[k:k + size])
+            num += 1
     else:
         size = int(sys.argv[3]) if len(sys.argv) > 3 else 50
         write_batch(int(sys.argv[2]), items[:size])
