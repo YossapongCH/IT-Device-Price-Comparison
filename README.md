@@ -1,92 +1,93 @@
 # Price Agent: ระบบเก็บราคา Notebook / Smartphone
 
-ระบบ agentic AI ที่ทำงานใน **Claude Code** โดยไม่ต้องมี API key และไม่ต้องขึ้น cloud
-(ใช้ subscription ของ Claude ที่มีอยู่)
+ระบบ agentic AI ที่ทำงานใน **Claude Code** โดยใช้ subscription ของ Claude ที่มีอยู่ ไม่ต้องมี API key
+งานคือหา **ราคา สต็อก (Y/N) และ spec** ของสินค้าใน `Product_List.xlsx` จาก 8 ร้าน
+ตรวจทุกค่าก่อนลงไฟล์ และเก็บประวัติทุกเวอร์ชันบน GitHub
+
+**สถานะ:** ✅ เก็บข้อมูลเสร็จแล้ว **159 สินค้า** (รอบทดลอง + ชุด 1–3) ตามขอบเขตที่ทีมกำหนด
+ชุด 4–8 ยกเลิก (ทีมตัดสินค้าที่เหลือออก) · ประวัติดู [`CHANGELOG.md`](CHANGELOG.md)
 
 ## ระบบทำงานยังไง
 
 ```
-คุณพิมพ์สั่ง: "/collect-prices" + รายการสินค้า (product_id + ชื่อ) + mode (specs / prices / all)
+output/batches/batch_<NN>.json   (สินค้าชุดละ 50 ตัว แบ่งไว้แล้ว)
         │
         ▼
-Skill: collect-prices  (คุมขั้นตอนทั้งหมด)
-        │
-        ├─► Agent 1: price-collector   หา spec + ราคา 5 ร้าน (Advice, JIB, IT City, Jaymart, TG Phone)
-        │                              → output/raw/*.json
-        │
-        ├─► Agent 2: data-validator    ตรวจครบ/รูปแบบ/สมเหตุสมผล/ตรงหน้าเว็บ → output/reports/*_report.json
-        │        └─ ไม่ผ่าน → ตีกลับให้ Agent 1 หาใหม่ สูงสุด 3 รอบ (ไม่ผ่านจริง → unresolved)
-        │
-        └─► Agent 3: db-loader         บันทึกสินค้าที่ผ่าน → output/it_devices.db (+ it_devices.xlsx)
+Agent 1: price-collector   1 agent ต่อร้าน เปิดหน้าสินค้าจริง (อ่านอย่างเดียว)
+        │                  ราคา + สต็อก จาก 8 ร้าน · spec อ่านจากหน้า BNN ก่อน
+        │                  → output/raw/*.json  + log การค้นหา output/logs/
+        ▼
+Agent 2: data-validator    ตรวจ 4 ชั้น: รูปแบบ / ช่วงราคา / รุ่นตรง / สุ่มเปิดเว็บเช็ก ≤10 หน้า
+        │                  → output/reports/*_report.json
+        │   └─ ไม่ผ่าน → ตีกลับให้ Agent 1 แก้ สูงสุด 3 รอบ
+        ▼
+Agent 3: db-loader         scripts/fill_product_list.py ลงเฉพาะค่าที่ผ่าน
+        │                  → output/Product_List_filled.xlsx + output/csv/*.csv + CHANGELOG.md
+        ▼
+GitHub Desktop             Commit + Push = 1 เวอร์ชัน (ย้อนดู/ย้อนกลับได้)
 ```
 
-### ตารางในฐานข้อมูล
-```
-IT_Device_List (product_id, ชื่อ, แบรนด์, รุ่น, ราคา 5 ร้าน, Group_id)
-   ├── notebook_specs   (Group_id = "1")
-   └── smartphone_specs (Group_id = "2")
-```
-รายละเอียดทุกคอลัมน์อยู่ใน `schema.md`
+**ร้าน:** Advice, JIB, IT City, iHAVECPU, Speedcom, TG Fone, Jaymart, Studio7 (เฉพาะ Apple)
+**เครื่องมือ:** browser ในแอป (Advice, iHAVECPU, IT City, Speedcom, Jaymart) · WebFetch (JIB, TG Fone, Studio7) · WebSearch (หา URL)
 
-### ไฟล์อ้างอิง (`reference/`)
-| ไฟล์ | ใช้ทำอะไร |
-|---|---|
-| `cpu_benchmark.csv` | คะแนน CPU (PassMark, ถึงปี 2022) ใช้สะกดชื่อ `cpu` ให้ตรงกับ `cpuName` และดู `cpuMark` |
-| `smartphones.csv` | spec มือถือ (ตลาดอินเดีย ~2023) ใช้อ้างอิงชื่อชิป |
-| `cpu_r23.csv` | คะแนน Cinebench R23 ของ CPU (Kaggle + เติมรุ่นใหม่) จับคู่กับ `notebook_specs.cpu` ผ่านคอลัมน์ `map_name` |
-| `smartphone_cpu_stats.csv` | คะแนน Geekbench / AnTuTu ของชิปมือถือ (Kaggle + เติมรุ่นใหม่) จับคู่กับ `smartphone_specs.chipset` ผ่าน `map_name` |
+### กฎสำคัญ
+- ไฟล์หลัก `Product_List.xlsx` **ห้ามแก้** ผลลัพธ์ลงสำเนา `output/Product_List_filled.xlsx` เท่านั้น
+- ราคาที่ผ่านการตรวจทับราคาเก่าได้ ค่าเดิมและ URL ที่มาจดไว้ในชีต `price_sources`
+- ราคา/สต็อกต้องมาจากหน้าสินค้าของรุ่นย่อยที่ตรงเป๊ะ ไม่เอาจากหน้าผลค้นหา
+- agent ไม่ login ไม่กรอกฟอร์ม ไม่กดตะกร้า
 
-ทุกแถวในไฟล์คะแนนมีคอลัมน์ `source` (ลิงก์ที่มา) และ `note` ถ้าเป็นข้อมูลที่เติมเอง ต้องดู `geekbench_version` / `antutu_version` ก่อนเทียบคะแนน เพราะคนละเวอร์ชันเทียบกันตรง ๆ ไม่ได้
+## ชีตใน `output/Product_List_filled.xlsx`
+
+| ชีต | คืออะไร | คีย์ |
+|---|---|---|
+| `ER_Diagram` | แผนภาพตาราง + PK/FK + ผลตรวจคีย์ | – |
+| `Fact Table` | สินค้า + ราคา/สต็อกของทุกร้าน | PK `Product_Code`, FK `Product_Group_ID` |
+| `Product_Group` | กลุ่มสินค้า (1 Notebook, 2 Smartphone, 3 iPhone) | PK `Product_Group` |
+| `notebook_specs` / `smartphone_specs` | spec | PK+FK `product_code` |
+| `price_sources` | ที่มาของทุกค่าที่ agent เติม (log) | FK `Product_Code` |
+| `cpu_benchmark` / `smartphone_benchmark` | คะแนน CPU / ชิปมือถือ | PK `map_name` |
+
+ช่องสีเหลือง = ค่าที่ agent เติม · สร้างชีต ER ใหม่: `python scripts/make_er_sheet.py`
 
 ## ไฟล์แต่ละตัวคืออะไร
 
-| ไฟล์ | คืออะไร | แก้เมื่อไร |
-|---|---|---|
-| `.claude/skills/collect-prices/SKILL.md` | **คู่มือขั้นตอน** บอกว่าต้องทำอะไรก่อนหลัง เรียก agent ตัวไหน | อยากเปลี่ยนขั้นตอน |
-| `.claude/skills/collect-prices/schema.md` | **แบบฟอร์มข้อมูล** ว่าต้องเก็บช่องอะไรบ้าง ช่องไหนบังคับ | อยากเพิ่ม/ลดช่อง spec |
-| `.claude/agents/price-collector.md` | **Agent 1** บทบาท + วิธีเก็บข้อมูล | ปรับวิธีหาข้อมูล |
-| `.claude/agents/data-validator.md` | **Agent 2** เกณฑ์ตรวจ | ปรับเกณฑ์ เช่น ช่วงราคา |
-| `.claude/agents/db-loader.md` | **Agent 3** สั่งรันสคริปต์บันทึก | เปลี่ยนที่เก็บข้อมูล |
-| `scripts/save_to_db.py` | สคริปต์บันทึกลงฐานข้อมูล SQLite + ส่งออก Excel | เพิ่มช่องใน schema แล้วต้องเพิ่มคอลัมน์ตรงนี้ด้วย |
-| `output/it_devices.db` | **ผลลัพธ์** ฐานข้อมูล 3 ตาราง | ไม่ต้องแก้ |
-| `output/it_devices.xlsx` | สำเนาฐานข้อมูลสำหรับเปิดดูใน Excel (1 ชีตต่อ 1 ตาราง) | ไม่ต้องแก้ เปิดดูได้เลย |
-| `scripts/save_to_excel.py`, `output/products.xlsx` | ระบบเดิม (ก่อนเปลี่ยนเป็น 3 ตาราง) | เก็บไว้ดูเฉย ๆ |
+| ไฟล์ | คืออะไร |
+|---|---|
+| `docs/RUNBOOK.md` | **คู่มือทำชุดถัดไป** (Claude อ่านไฟล์นี้แล้วทำงานตาม) |
+| `docs/team_summary.html` | หน้าสรุปงานสำหรับทีม |
+| `.claude/agents/price-collector.md` | Agent 1: วิธีเก็บข้อมูล + log + ประหยัด token |
+| `.claude/agents/data-validator.md` | Agent 2: เกณฑ์ตรวจ |
+| `.claude/agents/db-loader.md` | Agent 3: วิธีลงไฟล์ |
+| `.claude/skills/collect-prices/schema.md` | ช่องข้อมูลที่ต้องเก็บ + ตารางร้านที่ข้ามได้ตามหมวด |
+| `scripts/make_batch.py` | แบ่งสินค้าเป็นชุด (แบ่งไว้แล้ว **ไม่ต้องรันซ้ำ**) |
+| `scripts/fill_product_list.py` | ลงข้อมูลที่ผ่านการตรวจ + ส่งออก CSV + เขียน CHANGELOG |
+| `scripts/make_er_sheet.py` | สร้างชีต ER_Diagram |
+| `reference/` | ไฟล์คะแนน benchmark (CPU, ชิปมือถือ) |
+| `output/batches/` | ไฟล์ชุด + `done.txt` (สินค้าที่ทำเสร็จ) |
+| `output/raw/`, `reports/`, `logs/` | ข้อมูลดิบ / ผลตรวจ / log การค้นหา ของแต่ละชุด |
+| `output/csv/` | ทุกชีตเป็น CSV ให้ GitHub แสดงว่าแถวไหนเปลี่ยน |
+| `scripts/save_to_db.py`, `save_to_excel.py`, `output/it_devices.*`, `products.xlsx` | ระบบรุ่นแรก เก็บไว้ดูเฉย ๆ |
 
-### ส่วนหัวของไฟล์ agent
-```
----
-name: data-validator          ← ชื่อ
-description: ...              ← ทำอะไร ใช้ตอนไหน (Claude อ่านตรงนี้เพื่อเลือกใช้)
-tools: Read, Write, Glob      ← เครื่องมือที่อนุญาต (จำกัดไว้ = ปลอดภัยกว่า)
-model: sonnet                 ← โมเดลที่ใช้ (haiku ประหยัดสุด / sonnet / opus เก่งสุด)
----
-(ด้านล่างคือคำสั่งและบทบาท เขียนภาษาไทยได้)
-```
+## วิธีใช้ (ถ้าจะเก็บข้อมูลเพิ่มในอนาคต)
 
-## วิธีใช้
+1. GitHub Desktop → **Fetch / Pull origin**
+2. จองชุดใน `CHANGELOG.md` เช่น `- ชุด 4: <ชื่อ> กำลังทำ` แล้ว **Commit + Push** ทันที (กันทำซ้ำกัน)
+3. เปิด **Claude Code** ที่โฟลเดอร์ repo นี้ ตั้งโมเดลเป็น **Sonnet** เปิด session ใหม่ แล้วพิมพ์
+   `อ่าน docs/RUNBOOK.md แล้วทำชุดที่ 4`
+4. เสร็จแล้ว push เฉพาะ `output/raw/`, `output/reports/`, `output/logs/` ของชุดตัวเอง
+5. **เจ้าของ repo คนเดียว** เป็นคนลง Excel (ต้องปิด Excel ก่อน):
+   `python scripts/fill_product_list.py "<path>\Product_List.xlsx" b04` แล้ว Commit + Push
 
-1. เปิด **Claude Code** แล้วเลือกโฟลเดอร์ `price-agent` นี้
-   (skill และ agent จะใช้ได้เฉพาะเมื่อเปิดโฟลเดอร์นี้)
-2. พิมพ์สั่ง เช่น
-   - `/collect-prices mode specs หมวด notebook รายการ: 199276055408 Lenovo IdeaPad Slim 5 16IMH10-83V7007HTA`
-   - `/collect-prices mode prices หมวด smartphone รายการ: (วางรายการ product_id + ชื่อ)`
-3. ดูผลที่ `output/it_devices.xlsx` (ปิดไฟล์ Excel ก่อนรันทุกครั้ง ไม่งั้น Excel ไม่อัปเดต)
+**ต้องมี:** Python + `pip install -r requirements.txt` · GitHub Desktop · บัญชี Claude ของตัวเอง (ห้ามใช้บัญชีร่วมกัน)
 
-**ต้องมี:** Python และ `pip install openpyxl`
-
-## วิธีแชร์ให้เพื่อนในทีม
-- zip โฟลเดอร์ `price-agent` ทั้งโฟลเดอร์ (รวมโฟลเดอร์ `.claude` ที่ซ่อนอยู่) ส่งให้เพื่อน
-- หรือเก็บไว้ใน GitHub เพื่อให้ทุกคนใช้เวอร์ชันเดียวกัน
-- ถ้าอยากให้ทุกคนเห็นผลลัพธ์ร่วมกัน: ย้ายโฟลเดอร์ `output` ไปไว้ใน OneDrive / Google Drive ที่แชร์กัน
-
-## วิธีปรับแต่ง (ไม่ต้องเขียนโค้ด)
-สั่ง Claude ได้เลย เช่น
-- "เพิ่มช่อง `keyboard_backlight` ใน schema notebook"
-- "ให้ data-validator ถือว่าราคา notebook ต่ำกว่า 8,000 บาทเป็นเรื่องน่าสงสัย"
-- "สร้าง agent ใหม่ชื่อ price-compare เอาไว้เทียบราคารุ่นเดียวกันข้ามร้าน"
+## Version control
+- ทุก commit = 1 เวอร์ชัน ดูได้ที่ปุ่ม **Commits** บนหน้า repo
+- ไฟล์ Excel ดูความต่างบน GitHub ไม่ได้ ให้ดู `output/csv/` แทน (เห็นทีละแถว)
+- ย้อนกลับ: GitHub Desktop → History → คลิกขวา commit → **Revert changes in commit**
+- `export_*.xlsx` (ไฟล์ภายในบริษัท) ถูกกันไว้ใน `.gitignore` ห้ามขึ้น repo
 
 ## ข้อจำกัดที่ควรรู้
-- เว็บบางร้านโหลดข้อมูลด้วย JavaScript ถ้าเครื่องมืออ่านเว็บอ่านไม่เจอ agent จะแจ้ง "ไม่มีข้อมูล" แทนการเดา
-  (ค่อยปรับไปใช้ browser ทีหลัง)
-- การเก็บข้อมูลแต่ละครั้งใช้ลิมิตของ subscription ควรเริ่มจากจำนวนน้อย ๆ
+- การเก็บข้อมูลใช้ลิมิตของ subscription ทำทีละชุด และใช้ Sonnet เสมอ
+- เว็บบางร้านอ่านด้วย WebFetch ไม่ได้ ต้องใช้ browser และรันพร้อมกันได้ไม่เกิน 3 ตัว
+- ไฟล์ benchmark ใน `reference/` เก่า จับคู่ CPU/ชิปรุ่นใหม่ได้น้อย
 - ควรเคารพเงื่อนไขการใช้งานของแต่ละเว็บ และไม่เก็บถี่เกินจำเป็น
