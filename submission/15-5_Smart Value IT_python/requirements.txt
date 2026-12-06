@@ -1,0 +1,6 @@
+pymysql
+certifi
+pandas
+matplotlib
+plotly
+ipywidgets
