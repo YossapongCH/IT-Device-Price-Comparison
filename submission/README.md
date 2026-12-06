@@ -5,6 +5,7 @@
 | `15-5_Smart Value IT_python.zip` | โค้ดโปรแกรมทั้งหมด (notebook, modules, SQL, กราฟ Insight, log) + วิธีใช้ (`README_วิธีใช้.txt`) |
 | `15-5_Smart Value IT_database.png` | ER Diagram ฐานข้อมูล 7 ตาราง |
 | `15-5_Smart Value IT_responsibility.pdf` | หน้าที่ของสมาชิก (ชื่อ บทบาท ไฟล์ ฟังก์ชัน และ Insight ที่รับผิดชอบ) |
+| `15-5_Smart Value IT_AI.pdf` | การใช้ Agentic AI และ Version Control |
 | `15-5_Smart Value IT_database.sql` | dump ฐานข้อมูล `it_price` (7 ตาราง 5 VIEW) · ตาราง log ของ CRUD อยู่ใน `sql/02_product_log.sql` ใน zip |
 
 ## สมาชิก
