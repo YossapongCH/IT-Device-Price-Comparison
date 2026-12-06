@@ -11,9 +11,9 @@
 ## สมาชิก
 | ชื่อ | รหัส | Insight |
 |---|---|---|
-| ณมน จงสุขสว่างจิต | 6910422009 | Insight 1: Storage-Price Inversion Analysis |
-| ยศพงศ์ โชติช่วง | 6910422033 | Insight 2: Stock Availability Intelligence |
-| กัญณพิชญ์ แซ่อึ่ง | 6910422024 | Insight 3: Price-Stock Trade-off Analysis |
+| ณมน จงสุขสว่างจิต | 6910422009
+| ยศพงศ์ โชติช่วง | 6910422033
+| กัญณพิชญ์ แซ่อึ่ง | 6910422024 
 
 ## วิธีรัน
 1. แตก `15-5_Smart Value IT_python.zip`
